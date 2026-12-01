@@ -32,6 +32,8 @@ let value: GetCharacterDetailsResponse = {
         "Spidey",
       ],
       gender: "male",
+      isRealPerson: false,
+      rightsStatus: null,
       birthday: "2001-08-10",
       race: "Human",
       birthPlace: "Queens, New York",

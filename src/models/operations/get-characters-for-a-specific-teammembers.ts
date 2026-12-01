@@ -5,6 +5,8 @@
 import * as z from "zod/v4-mini";
 import { remap as remap$ } from "../../lib/primitives.js";
 import { lazySchema as lazySchema$, safeParse } from "../../lib/schemas.js";
+import * as openEnums from "../../types/enums.js";
+import { OpenEnum } from "../../types/enums.js";
 import { Result as SafeParseResult } from "../../types/fp.js";
 import * as types from "../../types/primitives.js";
 import { SDKValidationError } from "../errors/sdk-validation-error.js";
@@ -46,6 +48,21 @@ export type GetCharactersForASpecificTeammembersImages = {
   fullLg?: string | undefined;
 };
 
+/**
+ * Who holds the character's rights when its publisher doesn't: the creator, a licensor, or no one (the public domain). Null when the publisher owns it.
+ */
+export const GetCharactersForASpecificTeammembersRightsStatus = {
+  CompanyLicensed: "company_licensed",
+  CreatorOwned: "creator_owned",
+  PublicDomain: "public_domain",
+} as const;
+/**
+ * Who holds the character's rights when its publisher doesn't: the creator, a licensor, or no one (the public domain). Null when the publisher owns it.
+ */
+export type GetCharactersForASpecificTeammembersRightsStatus = OpenEnum<
+  typeof GetCharactersForASpecificTeammembersRightsStatus
+>;
+
 export type GetCharactersForASpecificTeammembersNameI18n = {
   value: string;
   source: string;
@@ -70,6 +87,14 @@ export type GetCharactersForASpecificTeammembersData = {
   imageUrl: string | null;
   images: GetCharactersForASpecificTeammembersImages | null;
   appearancesCount: number;
+  /**
+   * True for a real person who appears in comics, not a fictional character.
+   */
+  isRealPerson: boolean;
+  /**
+   * Who holds the character's rights when its publisher doesn't: the creator, a licensor, or no one (the public domain). Null when the publisher owns it.
+   */
+  rightsStatus: GetCharactersForASpecificTeammembersRightsStatus | null;
   /**
    * Present when the character has a publisher.
    */
@@ -228,6 +253,13 @@ export function getCharactersForASpecificTeammembersImagesFromJSON(
 }
 
 /** @internal */
+export const GetCharactersForASpecificTeammembersRightsStatus$inboundSchema:
+  z.ZodMiniType<GetCharactersForASpecificTeammembersRightsStatus, unknown> =
+    /* @__PURE__ */ lazySchema$(() =>
+      openEnums.inboundSchema(GetCharactersForASpecificTeammembersRightsStatus)
+    );
+
+/** @internal */
 export const GetCharactersForASpecificTeammembersNameI18n$inboundSchema:
   z.ZodMiniType<GetCharactersForASpecificTeammembersNameI18n, unknown> =
     /* @__PURE__ */ lazySchema$(() =>
@@ -300,6 +332,10 @@ export const GetCharactersForASpecificTeammembersData$inboundSchema:
             GetCharactersForASpecificTeammembersImages$inboundSchema
           )),
           appearances_count: types.number(),
+          is_real_person: types.boolean(),
+          rights_status: types.nullable(
+            GetCharactersForASpecificTeammembersRightsStatus$inboundSchema,
+          ),
           publisher_name: z.optional(z.nullable(types.string())),
           name_i18n: z.record(
             z.string(),
@@ -324,6 +360,8 @@ export const GetCharactersForASpecificTeammembersData$inboundSchema:
             "real_name": "realName",
             "image_url": "imageUrl",
             "appearances_count": "appearancesCount",
+            "is_real_person": "isRealPerson",
+            "rights_status": "rightsStatus",
             "publisher_name": "publisherName",
             "name_i18n": "nameI18n",
             "aliases_i18n": "aliasesI18n",

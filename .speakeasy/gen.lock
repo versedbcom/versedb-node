@@ -1,19 +1,19 @@
 lockVersion: 2.0.0
 id: d54ae284-e171-41f5-99d0-d4027d6f02b4
 management:
-  docChecksum: 4c4913562a4705f9f0673e0faafbfc28
+  docChecksum: 918b82dd79038cb9d1f6c3ecadf7ce6c
   docVersion: 1.0.0
   speakeasyVersion: 1.813.1
   generationVersion: 2.969.4
-  releaseVersion: 3.0.25
-  configChecksum: e5758c97f1443c12b8579c6e4ff2bb95
+  releaseVersion: 3.0.26
+  configChecksum: 5eaeb67ab7924cc607f5a38391b217b4
   repoURL: https://github.com/versedbcom/versedb-node.git
   installationURL: https://github.com/versedbcom/versedb-node
   published: true
 persistentEdits:
-  generation_id: 61035ecd-4dd7-4cc9-9edf-4f05f2e2856c
-  pristine_commit_hash: 4c99f9071acfcae3fc0fd57d6b6456e1807e3400
-  pristine_tree_hash: 4d6fb827b84fa96fbce78b43150dd361d8b88ec9
+  generation_id: 426748e0-15db-44a1-8e9e-887047f33705
+  pristine_commit_hash: 22c11b2216aa824205e662aad11028453a4db2f1
+  pristine_tree_hash: bfa6a5af47882c3ed2e81a3bcf15b131490ebfc2
 features:
   typescript:
     additionalDependencies: 0.1.0
@@ -1735,8 +1735,8 @@ trackedFiles:
     pristine_git_object: 8a42e68c8a900c8ff3a13eda11052f51252f15bd
   docs/models/operations/get-character-details-data.md:
     id: c88ee2b64f6c
-    last_write_checksum: sha1:5579c67615ff047f98465b4f8f22553ea3cbb86a
-    pristine_git_object: e9db55fa301ea92a9107f2633049a1544cdb0efb
+    last_write_checksum: sha1:ddd64b368be755b7eed2d300e5e9cf58c3b22732
+    pristine_git_object: 2c2898c60e08f1812499ca8d20fb53a1f1a77b83
   docs/models/operations/get-character-details-images.md:
     id: 3236bc810715
     last_write_checksum: sha1:5c0cff16943d521880beffae7f2389dc4c729a71
@@ -1759,12 +1759,16 @@ trackedFiles:
     pristine_git_object: 11f606e4ac4125787c2fbbff3ecf12c93c122eb1
   docs/models/operations/get-character-details-response-body.md:
     id: f0de563259f3
-    last_write_checksum: sha1:15b4c1947737b49da884abf65d0c9692dc4b3c6b
-    pristine_git_object: 5733324e94e656c1dfd410148023fbb2eae4b2af
+    last_write_checksum: sha1:73c703ee05787531299b5df6b50557bea6f39a53
+    pristine_git_object: e17dbe2e35208eb92e550813e715b365672fb95b
   docs/models/operations/get-character-details-response.md:
     id: 2201771cdb49
-    last_write_checksum: sha1:82cda75623f1076bddbc71ce92b90ab61035c87e
-    pristine_git_object: 48d602cdc2bf69a37a03e335d942b09858bc10e0
+    last_write_checksum: sha1:58eeb042c5086a622fc43f2739bd34ed776811f8
+    pristine_git_object: 7dd7a562c1b63ba94625b13b7aa805b7dfa0c1e8
+  docs/models/operations/get-character-details-rights-status.md:
+    id: e449f737326a
+    last_write_checksum: sha1:7438df45ffc765a7f9cd05fa1a5c3f903c1527ac
+    pristine_git_object: f3a9a7e34091b1eac9968578e76f47de23f954c4
   docs/models/operations/get-character-issues-data.md:
     id: 5d53529c6910
     last_write_checksum: sha1:94c66d12f940d648e47a30bd3f5e69636e2cd9dc
@@ -1883,8 +1887,8 @@ trackedFiles:
     pristine_git_object: f301f06bf0b7bcaba316763422d02d44b156803c
   docs/models/operations/get-characters-for-a-specific-teammembers-data.md:
     id: 42daa5ab19ae
-    last_write_checksum: sha1:b9bd527eb69ea1e5ee5bc970591ade1e7cf40445
-    pristine_git_object: d52eeed8d90df7f296b3616bfb372cab93c3a06c
+    last_write_checksum: sha1:6921c58258087feacf95a3129a7d50b827eda9bd
+    pristine_git_object: 85feae7b7921144b034dde484d8d62d256562389
   docs/models/operations/get-characters-for-a-specific-teammembers-images.md:
     id: b977336048f0
     last_write_checksum: sha1:a125e9a27699f73fa83a13eb8db823bc18064144
@@ -1921,6 +1925,10 @@ trackedFiles:
     id: c49a11ef2632
     last_write_checksum: sha1:584ca271cd8013afb2623bec5610917841415823
     pristine_git_object: d4dca2cc95be316055d8cdf0c18663d39ba4a1cf
+  docs/models/operations/get-characters-for-a-specific-teammembers-rights-status.md:
+    id: db1837963c48
+    last_write_checksum: sha1:2df2a628a9f34f528d68581a00a17de3444a0862
+    pristine_git_object: 4535bbc66bf7459e7f30e13cac65012c39f905da
   docs/models/operations/get-creator-details-award.md:
     id: 468f94154e51
     last_write_checksum: sha1:d60eac431b0429e855fad71379dd0455c7bd32d8
@@ -3219,8 +3227,8 @@ trackedFiles:
     pristine_git_object: ec859a2d26a410d0c6a187e13e2ba6a556fbcdb7
   docs/models/operations/list-characters-data.md:
     id: 75949f893b02
-    last_write_checksum: sha1:6c5cc6ed2fcc4729b04165123757408b55e4e1da
-    pristine_git_object: 8fc837c206e90cc4736476defaf0684dd53519a8
+    last_write_checksum: sha1:50f413eb652fe6898e2e06fce004dd5311e6d0f6
+    pristine_git_object: b55b37513c895ab9d3e4e3698733545236e76848
   docs/models/operations/list-characters-images.md:
     id: 0ed1809bd9a3
     last_write_checksum: sha1:238e90269af39958869e5cc5d347bac670c8c3ce
@@ -3251,12 +3259,16 @@ trackedFiles:
     pristine_git_object: f4c69baefe05e88b2ac5f22bea8a20a9f6640641
   docs/models/operations/list-characters-response-body.md:
     id: 128467dcf1da
-    last_write_checksum: sha1:32a8bfff07dfb58926de3772474799d3304550f5
-    pristine_git_object: a4c14fd84cc31d59e2f77337960b54a175383a34
+    last_write_checksum: sha1:91c87515d5b6afeab6e56e5ab284287a7dea5ab9
+    pristine_git_object: efdfac7c042de5d1f9a2cecf5a19bc9972931da4
   docs/models/operations/list-characters-response.md:
     id: fae78a685358
-    last_write_checksum: sha1:7085b43fc3d48395fe40e46c37bfd7fcb61789ae
-    pristine_git_object: 2f507b666f8373d5d920c66b1a158b0bb5a8bffe
+    last_write_checksum: sha1:5403c2a3e853ced128a37794d329a5710c3ff1ee
+    pristine_git_object: 4bf10bfaa3174758b9fa308702c381dcc8f7e244
+  docs/models/operations/list-characters-rights-status.md:
+    id: 367252e6ddcf
+    last_write_checksum: sha1:04c83c80f3e3ad8b73e53addd8dbd19f5837843b
+    pristine_git_object: 8b2fb09515000d7524d0456d80fee8fad9ce875f
   docs/models/operations/list-collection-collectable.md:
     id: b5a231ee4cde
     last_write_checksum: sha1:c8b6b899ef8e531e7c7ba204a1195513b7cb8051
@@ -5247,12 +5259,12 @@ trackedFiles:
     pristine_git_object: ecffeb89ec7a40b74d527168b2ecf23d81f8cc94
   jsr.json:
     id: 7f6ab7767282
-    last_write_checksum: sha1:a264436eea5bd61ae31fbcc82f97dff3584850fc
-    pristine_git_object: c1a3e6e633ed513a0399e8a4acac1976bf4e8fe3
+    last_write_checksum: sha1:513be11cccb869fb5c5eae1ef61a3255e6c4b4c7
+    pristine_git_object: 7deb44b25fb02d1cafdc8e7ac0e11f5c6eb182e3
   package.json:
     id: 7030d0b2f71b
-    last_write_checksum: sha1:3b628d84c033361d9b687c8e72306cfa018853e8
-    pristine_git_object: 7761ce4ecc054529380cdf5085c9b631f0f010ec
+    last_write_checksum: sha1:5482a5b7e4a07400a09a42b7815b516e0b37573f
+    pristine_git_object: 2dc0bf6e4f24c89ccb06249d3f234be0abcc0080
   src/core.ts:
     id: f431fdbcd144
     last_write_checksum: sha1:ad0063bee03825028052e52cef3fa240c6101bdf
@@ -5687,8 +5699,8 @@ trackedFiles:
     pristine_git_object: 44be0eae8246521b230e8e711a88eff738fc015d
   src/lib/config.ts:
     id: 320761608fb3
-    last_write_checksum: sha1:9791bf4325843e781ed54f85e9c4c9efd929b3ae
-    pristine_git_object: dd6064a78b87bc994685454428632bb7b738fc34
+    last_write_checksum: sha1:d63d2ff77958b86401d2c9c920bb25851874a80a
+    pristine_git_object: 6e4850e6199c870c3caffda401a71c2d5ab58640
   src/lib/encodings.ts:
     id: 3bd8ead98afd
     last_write_checksum: sha1:d49408b88c0328b6ff59dc02466fc956dfd3c706
@@ -6267,8 +6279,8 @@ trackedFiles:
     pristine_git_object: f6056c197ae1c4f51fb25c863db90186bca420e5
   src/models/operations/get-character-details.ts:
     id: 9208f9e9388a
-    last_write_checksum: sha1:38e3cfe395636d3dc20b0a6930b8b06a649e47ce
-    pristine_git_object: 06e04a52f6b699880024d51df3ca4fcb02773896
+    last_write_checksum: sha1:e1662f9fc88303fdd7360ee1ef959bd32487258e
+    pristine_git_object: 23b18a5874490063d324dfb089b4dd3fb98961bb
   src/models/operations/get-character-issues.ts:
     id: 2e872cb0147f
     last_write_checksum: sha1:7f2cd59b1091a11c9093a8339aad79be862dcdc4
@@ -6283,8 +6295,8 @@ trackedFiles:
     pristine_git_object: a2e1e173fd9a7e8a014eeaaa4e2ca65f51f0275f
   src/models/operations/get-characters-for-a-specific-teammembers.ts:
     id: 8b64812f3726
-    last_write_checksum: sha1:318cbf6c2d1b3c70d47a5ccfea438c8b632144f2
-    pristine_git_object: 958b1d3e1c224e8fe8f051ad5b22093d32bcd9d3
+    last_write_checksum: sha1:d35fa1569377200001aa5d0e6aca0092e6e73ccb
+    pristine_git_object: fe689d8ad4d206a80547a68db11be909a49b32d5
   src/models/operations/get-creator-details.ts:
     id: 9e5ee988f9a1
     last_write_checksum: sha1:594d05b150d04087f4ff12a506455148985976e2
@@ -6419,8 +6431,8 @@ trackedFiles:
     pristine_git_object: 4b55764bdb0fea1a0bc8d654362e0536b0da4128
   src/models/operations/list-characters.ts:
     id: 0623b7cad14d
-    last_write_checksum: sha1:7afc1f9c2e13064f94ef915598fef2d0257d317b
-    pristine_git_object: a678ffd2b3ea6baa1d29dd5dcc849e8cc607f020
+    last_write_checksum: sha1:3b680df2b3504813d3af7cbf01794e8e0693a265
+    pristine_git_object: c46f36cb834d9dc31835afa7b37263048b80150a
   src/models/operations/list-collection.ts:
     id: 8508aa5d9b08
     last_write_checksum: sha1:cebef306751d351717f1a467cca3aa600f8d83b8
@@ -6906,7 +6918,7 @@ examples:
           page: 1
       responses:
         "200":
-          application/json: {"data": [{"id": 456, "name": "Spider-Man (Peter Parker)", "slug": "spider-man-peter-parker", "real_name": "Peter Parker", "aliases": ["Spidey", "Web-Head"], "race": "Human", "image_url": "https://...-full_lg.webp", "images": {"tile_sm": "https://...-tile_sm.webp", "profile_md": "https://...-profile_md.webp", "full_lg": "https://...-full_lg.webp"}, "appearances_count": 5400, "name_i18n": {"ja": {"value": "講談社", "source": "madb", "reading": "こうだんしゃ"}}, "aliases_i18n": {"en": ["Kodansha Comics"]}, "original_locale": "en", "real_name_i18n": {"ja": {"value": "講談社", "source": "madb", "reading": "こうだんしゃ"}}}], "links": {"first": "<value>", "last": "<value>", "prev": "<value>", "next": "<value>"}, "meta": {"current_page": 1, "from": 1, "last_page": 50, "links": [], "path": "/dev", "per_page": 20, "to": 20, "total": 1000}}
+          application/json: {"data": [{"id": 456, "name": "Spider-Man (Peter Parker)", "slug": "spider-man-peter-parker", "real_name": "Peter Parker", "aliases": ["Spidey", "Web-Head"], "race": "Human", "image_url": "https://...-full_lg.webp", "images": {"tile_sm": "https://...-tile_sm.webp", "profile_md": "https://...-profile_md.webp", "full_lg": "https://...-full_lg.webp"}, "appearances_count": 5400, "is_real_person": false, "rights_status": null, "name_i18n": {"ja": {"value": "講談社", "source": "madb", "reading": "こうだんしゃ"}}, "aliases_i18n": {"en": ["Kodansha Comics"]}, "original_locale": "en", "real_name_i18n": {"ja": {"value": "講談社", "source": "madb", "reading": "こうだんしゃ"}}}], "links": {"first": "<value>", "last": "<value>", "prev": "<value>", "next": "<value>"}, "meta": {"current_page": 1, "from": 1, "last_page": 50, "links": [], "path": "/dev", "per_page": 20, "to": 20, "total": 1000}}
         "401":
           application/json: {"message": "Unauthenticated."}
         "429":
@@ -6922,7 +6934,7 @@ examples:
           languages: "ja,ko"
       responses:
         "200":
-          application/json: {"data": {"id": 456, "name": "Spider-Man (Peter Parker)", "slug": "spider-man-peter-parker", "real_name": "Peter Parker", "aliases": ["Spidey", "Web-Head", "Webslinger"], "image_url": "https://...-full_lg.webp", "images": {"tile_sm": "https://...-tile_sm.webp", "profile_md": "https://...-profile_md.webp", "full_lg": "https://...-full_lg.webp"}, "alter_ego": ["Spidey"], "gender": "male", "birthday": "2001-08-10", "race": "Human", "birth_place": "Queens, New York", "occupation": "Photographer, Scientist", "height": "5'10\"", "weight": "167 lbs", "citizenship": "American", "education": "College", "appearances_count": 12500, "series_count": 320, "teams_count": 8, "story_arcs_count": 47, "eye_color": "Hazel", "hair_color": "Brown", "powers": ["Super strength", "Wall-crawling", "Spider-sense"], "weaknesses": ["Ethyl chloride"], "equipment": ["Web-shooters"], "abilities": ["Genius-level intellect"], "roles": ["Hero"], "publisher": {"id": 1, "name": "Marvel", "slug": "marvel"}, "name_i18n": {}, "aliases_i18n": {}, "original_locale": "en", "real_name_i18n": {}}}
+          application/json: {"data": {"id": 456, "name": "Spider-Man (Peter Parker)", "slug": "spider-man-peter-parker", "real_name": "Peter Parker", "aliases": ["Spidey", "Web-Head", "Webslinger"], "image_url": "https://...-full_lg.webp", "images": {"tile_sm": "https://...-tile_sm.webp", "profile_md": "https://...-profile_md.webp", "full_lg": "https://...-full_lg.webp"}, "alter_ego": ["Spidey"], "gender": "male", "is_real_person": false, "rights_status": null, "birthday": "2001-08-10", "race": "Human", "birth_place": "Queens, New York", "occupation": "Photographer, Scientist", "height": "5'10\"", "weight": "167 lbs", "citizenship": "American", "education": "College", "appearances_count": 12500, "series_count": 320, "teams_count": 8, "story_arcs_count": 47, "eye_color": "Hazel", "hair_color": "Brown", "powers": ["Super strength", "Wall-crawling", "Spider-sense"], "weaknesses": ["Ethyl chloride"], "equipment": ["Web-shooters"], "abilities": ["Genius-level intellect"], "roles": ["Hero"], "publisher": {"id": 1, "name": "Marvel", "slug": "marvel"}, "name_i18n": {}, "aliases_i18n": {}, "original_locale": "en", "real_name_i18n": {}}}
         "401":
           application/json: {"message": "Unauthenticated."}
         "404":
@@ -8172,7 +8184,7 @@ examples:
           page: 1
       responses:
         "200":
-          application/json: {"data": [{"id": 456, "name": "Captain America", "slug": "captain-america", "real_name": "Steve Rogers", "aliases": ["Cap", "Sentinel of Liberty"], "race": "Human", "image_url": "https://images.versedb.com/characters/captain-america/full_lg.webp", "images": {"tile_sm": "https://images.versedb.com/characters/captain-america/tile_sm.webp", "profile_md": "https://images.versedb.com/characters/captain-america/profile_md.webp", "full_lg": "https://images.versedb.com/characters/captain-america/full_lg.webp"}, "appearances_count": 980, "publisher_name": "Marvel Comics", "name_i18n": {"ja": {"value": "講談社", "source": "madb", "reading": "こうだんしゃ"}}, "aliases_i18n": {"en": ["Kodansha Comics"]}, "original_locale": "en", "real_name_i18n": {"ja": {"value": "講談社", "source": "madb", "reading": "こうだんしゃ"}}, "pivot_role": "Leader", "pivot_joined_date": "1963-09-01"}], "links": {"first": "<value>", "last": "<value>", "prev": "<value>", "next": "<value>"}, "meta": {"current_page": 1, "from": 1, "last_page": 4, "links": [{"url": "https://warmhearted-lamp.net/", "label": "<value>", "active": true}], "path": "/Network", "per_page": 20, "to": 20, "total": 67}}
+          application/json: {"data": [{"id": 456, "name": "Captain America", "slug": "captain-america", "real_name": "Steve Rogers", "aliases": ["Cap", "Sentinel of Liberty"], "race": "Human", "image_url": "https://images.versedb.com/characters/captain-america/full_lg.webp", "images": {"tile_sm": "https://images.versedb.com/characters/captain-america/tile_sm.webp", "profile_md": "https://images.versedb.com/characters/captain-america/profile_md.webp", "full_lg": "https://images.versedb.com/characters/captain-america/full_lg.webp"}, "appearances_count": 980, "is_real_person": false, "rights_status": null, "publisher_name": "Marvel Comics", "name_i18n": {"ja": {"value": "講談社", "source": "madb", "reading": "こうだんしゃ"}}, "aliases_i18n": {"en": ["Kodansha Comics"]}, "original_locale": "en", "real_name_i18n": {"ja": {"value": "講談社", "source": "madb", "reading": "こうだんしゃ"}}, "pivot_role": "Leader", "pivot_joined_date": "1963-09-01"}], "links": {"first": "<value>", "last": "<value>", "prev": "<value>", "next": "<value>"}, "meta": {"current_page": 1, "from": 1, "last_page": 4, "links": [{"url": "https://warmhearted-lamp.net/", "label": "<value>", "active": true}], "path": "/Network", "per_page": 20, "to": 20, "total": 67}}
         "401":
           application/json: {"message": "Unauthenticated."}
         "429":
@@ -8993,3 +9005,8 @@ examples:
         "429":
           application/json: {"message": "Too Many Attempts."}
 examplesVersion: 1.0.2
+releaseNotes: |
+  ## Typescript SDK Changes:
+  * `versedb.characters.listCharacters()`:  `response.data[]` **Changed**
+  * `versedb.characters.getCharacterDetails()`:  `response.data` **Changed**
+  * `versedb.teams.getCharactersForASpecificTeammembers()`:  `response.data[]` **Changed**

@@ -26,6 +26,8 @@ let value: ListCharactersResponseBody = {
         fullLg: "https://...-full_lg.webp",
       },
       appearancesCount: 5400,
+      isRealPerson: false,
+      rightsStatus: null,
       publisherName: "Marvel Comics",
       nameI18n: {
         "ja": {

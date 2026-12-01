@@ -5,6 +5,8 @@
 import * as z from "zod/v4-mini";
 import { remap as remap$ } from "../../lib/primitives.js";
 import { lazySchema as lazySchema$, safeParse } from "../../lib/schemas.js";
+import * as openEnums from "../../types/enums.js";
+import { OpenEnum } from "../../types/enums.js";
 import { Result as SafeParseResult } from "../../types/fp.js";
 import * as types from "../../types/primitives.js";
 import { SDKValidationError } from "../errors/sdk-validation-error.js";
@@ -50,6 +52,21 @@ export type ListCharactersImages = {
   fullLg?: string | undefined;
 };
 
+/**
+ * Who holds the character's rights when its publisher doesn't: the creator, a licensor, or no one (the public domain). Null when the publisher owns it.
+ */
+export const ListCharactersRightsStatus = {
+  CompanyLicensed: "company_licensed",
+  CreatorOwned: "creator_owned",
+  PublicDomain: "public_domain",
+} as const;
+/**
+ * Who holds the character's rights when its publisher doesn't: the creator, a licensor, or no one (the public domain). Null when the publisher owns it.
+ */
+export type ListCharactersRightsStatus = OpenEnum<
+  typeof ListCharactersRightsStatus
+>;
+
 export type ListCharactersNameI18n = {
   value: string;
   source: string;
@@ -74,6 +91,14 @@ export type ListCharactersData = {
   imageUrl: string | null;
   images: ListCharactersImages | null;
   appearancesCount: number;
+  /**
+   * True for a real person who appears in comics, not a fictional character.
+   */
+  isRealPerson: boolean;
+  /**
+   * Who holds the character's rights when its publisher doesn't: the creator, a licensor, or no one (the public domain). Null when the publisher owns it.
+   */
+  rightsStatus: ListCharactersRightsStatus | null;
   /**
    * Present when the character has a publisher.
    */
@@ -211,6 +236,14 @@ export function listCharactersImagesFromJSON(
 }
 
 /** @internal */
+export const ListCharactersRightsStatus$inboundSchema: z.ZodMiniType<
+  ListCharactersRightsStatus,
+  unknown
+> = /* @__PURE__ */ lazySchema$(() =>
+  openEnums.inboundSchema(ListCharactersRightsStatus)
+);
+
+/** @internal */
 export const ListCharactersNameI18n$inboundSchema: z.ZodMiniType<
   ListCharactersNameI18n,
   unknown
@@ -272,6 +305,8 @@ export const ListCharactersData$inboundSchema: z.ZodMiniType<
       image_url: types.nullable(types.string()),
       images: types.nullable(z.lazy(() => ListCharactersImages$inboundSchema)),
       appearances_count: types.number(),
+      is_real_person: types.boolean(),
+      rights_status: types.nullable(ListCharactersRightsStatus$inboundSchema),
       publisher_name: z.optional(z.nullable(types.string())),
       name_i18n: z.record(
         z.string(),
@@ -289,6 +324,8 @@ export const ListCharactersData$inboundSchema: z.ZodMiniType<
         "real_name": "realName",
         "image_url": "imageUrl",
         "appearances_count": "appearancesCount",
+        "is_real_person": "isRealPerson",
+        "rights_status": "rightsStatus",
         "publisher_name": "publisherName",
         "name_i18n": "nameI18n",
         "aliases_i18n": "aliasesI18n",

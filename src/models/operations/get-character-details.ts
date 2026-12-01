@@ -5,6 +5,8 @@
 import * as z from "zod/v4-mini";
 import { remap as remap$ } from "../../lib/primitives.js";
 import { lazySchema as lazySchema$, safeParse } from "../../lib/schemas.js";
+import * as openEnums from "../../types/enums.js";
+import { OpenEnum } from "../../types/enums.js";
 import { Result as SafeParseResult } from "../../types/fp.js";
 import * as types from "../../types/primitives.js";
 import { smartUnion } from "../../types/smart-union.js";
@@ -36,6 +38,21 @@ export type GetCharacterDetailsAlterEgo =
   | boolean
   | Array<any>
   | { [k: string]: any };
+
+/**
+ * Who holds the character's rights when its publisher doesn't: the creator, a licensor, or no one (the public domain). Null when the publisher owns it.
+ */
+export const GetCharacterDetailsRightsStatus = {
+  CompanyLicensed: "company_licensed",
+  CreatorOwned: "creator_owned",
+  PublicDomain: "public_domain",
+} as const;
+/**
+ * Who holds the character's rights when its publisher doesn't: the creator, a licensor, or no one (the public domain). Null when the publisher owns it.
+ */
+export type GetCharacterDetailsRightsStatus = OpenEnum<
+  typeof GetCharacterDetailsRightsStatus
+>;
 
 export type GetCharacterDetailsPublisher = {
   id: number;
@@ -76,6 +93,14 @@ export type GetCharacterDetailsData = {
     | { [k: string]: any }
     | null;
   gender: string | null;
+  /**
+   * True for a real person who appears in comics, not a fictional character.
+   */
+  isRealPerson: boolean;
+  /**
+   * Who holds the character's rights when its publisher doesn't: the creator, a licensor, or no one (the public domain). Null when the publisher owns it.
+   */
+  rightsStatus: GetCharacterDetailsRightsStatus | null;
   birthday: string | null;
   race: string | null;
   birthPlace: string | null;
@@ -235,6 +260,14 @@ export function getCharacterDetailsAlterEgoFromJSON(
 }
 
 /** @internal */
+export const GetCharacterDetailsRightsStatus$inboundSchema: z.ZodMiniType<
+  GetCharacterDetailsRightsStatus,
+  unknown
+> = /* @__PURE__ */ lazySchema$(() =>
+  openEnums.inboundSchema(GetCharacterDetailsRightsStatus)
+);
+
+/** @internal */
 export const GetCharacterDetailsPublisher$inboundSchema: z.ZodMiniType<
   GetCharacterDetailsPublisher,
   unknown
@@ -328,6 +361,10 @@ export const GetCharacterDetailsData$inboundSchema: z.ZodMiniType<
         ]),
       ),
       gender: types.nullable(types.string()),
+      is_real_person: types.boolean(),
+      rights_status: types.nullable(
+        GetCharacterDetailsRightsStatus$inboundSchema,
+      ),
       birthday: types.nullable(types.string()),
       race: types.nullable(types.string()),
       birth_place: types.nullable(types.string()),
@@ -366,6 +403,8 @@ export const GetCharacterDetailsData$inboundSchema: z.ZodMiniType<
         "real_name": "realName",
         "image_url": "imageUrl",
         "alter_ego": "alterEgo",
+        "is_real_person": "isRealPerson",
+        "rights_status": "rightsStatus",
         "birth_place": "birthPlace",
         "appearances_count": "appearancesCount",
         "series_count": "seriesCount",
