@@ -14,7 +14,7 @@ targets:
         sourceRevisionDigest: sha256:025156c41e3f1ecb12a5414894bce458597e433e081d685cae069f6ad834de34
         sourceBlobDigest: sha256:36f9ac897db71c2b5e13d08dd74bf23aa09af403ae77511c71964ad3fdf679d1
         codeSamplesNamespace: versedb-api-typescript-code-samples
-        codeSamplesRevisionDigest: sha256:af34cf4ef430980b80b41ad8466dd493c080e965602fbb9cc84c8971370ba6f8
+        codeSamplesRevisionDigest: sha256:4804dd3adf4779a2e40ab5534c1ac427777fb24776b1cb4bc59b158d3449d71b
 workflow:
     workflowVersion: 1.0.0
     speakeasyVersion: latest

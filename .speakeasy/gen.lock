@@ -5,15 +5,15 @@ management:
   docVersion: 1.0.0
   speakeasyVersion: 1.813.1
   generationVersion: 2.969.4
-  releaseVersion: 3.0.26
-  configChecksum: 5eaeb67ab7924cc607f5a38391b217b4
+  releaseVersion: 3.0.27
+  configChecksum: 05a3ddbce23d03dc6bc13e44a56b6955
   repoURL: https://github.com/versedbcom/versedb-node.git
   installationURL: https://github.com/versedbcom/versedb-node
   published: true
 persistentEdits:
-  generation_id: 426748e0-15db-44a1-8e9e-887047f33705
-  pristine_commit_hash: 22c11b2216aa824205e662aad11028453a4db2f1
-  pristine_tree_hash: bfa6a5af47882c3ed2e81a3bcf15b131490ebfc2
+  generation_id: aefaa2f9-6074-423b-aad1-e8171e73702d
+  pristine_commit_hash: 1d4240aeb1a396b63b53b47e47e7c811d65d26b5
+  pristine_tree_hash: 9408191860b602bc5a58f83c56dc0309a7388109
 features:
   typescript:
     additionalDependencies: 0.1.0
@@ -5259,12 +5259,12 @@ trackedFiles:
     pristine_git_object: ecffeb89ec7a40b74d527168b2ecf23d81f8cc94
   jsr.json:
     id: 7f6ab7767282
-    last_write_checksum: sha1:513be11cccb869fb5c5eae1ef61a3255e6c4b4c7
-    pristine_git_object: 7deb44b25fb02d1cafdc8e7ac0e11f5c6eb182e3
+    last_write_checksum: sha1:ae62982df1889e0ece4042d732b4592e98013eb1
+    pristine_git_object: 1f736110c3fcd05b3d45ae3f88e33e47684ac6b0
   package.json:
     id: 7030d0b2f71b
-    last_write_checksum: sha1:5482a5b7e4a07400a09a42b7815b516e0b37573f
-    pristine_git_object: 2dc0bf6e4f24c89ccb06249d3f234be0abcc0080
+    last_write_checksum: sha1:8cc7c393267304a527c3c07d0802b03bb6ace606
+    pristine_git_object: 1ea2982b6e8ef20da60caec62f96c60bbe5a509b
   src/core.ts:
     id: f431fdbcd144
     last_write_checksum: sha1:ad0063bee03825028052e52cef3fa240c6101bdf
@@ -5699,8 +5699,8 @@ trackedFiles:
     pristine_git_object: 44be0eae8246521b230e8e711a88eff738fc015d
   src/lib/config.ts:
     id: 320761608fb3
-    last_write_checksum: sha1:d63d2ff77958b86401d2c9c920bb25851874a80a
-    pristine_git_object: 6e4850e6199c870c3caffda401a71c2d5ab58640
+    last_write_checksum: sha1:135d5731c37d4b752122aec7a8a8e06ed0c10116
+    pristine_git_object: 10ec97d0e22e2987d3188773a1f01783b73bfad6
   src/lib/encodings.ts:
     id: 3bd8ead98afd
     last_write_checksum: sha1:d49408b88c0328b6ff59dc02466fc956dfd3c706
@@ -9005,8 +9005,3 @@ examples:
         "429":
           application/json: {"message": "Too Many Attempts."}
 examplesVersion: 1.0.2
-releaseNotes: |
-  ## Typescript SDK Changes:
-  * `versedb.characters.listCharacters()`:  `response.data[]` **Changed**
-  * `versedb.characters.getCharacterDetails()`:  `response.data` **Changed**
-  * `versedb.teams.getCharactersForASpecificTeammembers()`:  `response.data[]` **Changed**

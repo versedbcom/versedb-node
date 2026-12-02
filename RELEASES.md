@@ -1040,3 +1040,13 @@ Based on:
 - [typescript v3.0.26] .
 ### Releases
 - [NPM v3.0.26] https://www.npmjs.com/package/@versedbcom/sdk/v/3.0.26 - .
+
+## 2026-12-02 00:50:43
+### Changes
+Based on:
+- OpenAPI Doc  
+- Speakeasy CLI 1.813.1 (2.969.4) https://github.com/speakeasy-api/speakeasy
+### Generated
+- [typescript v3.0.27] .
+### Releases
+- [NPM v3.0.27] https://www.npmjs.com/package/@versedbcom/sdk/v/3.0.27 - .
