@@ -24,6 +24,10 @@ export type LookupByDistributorCodeMatchVariant = {
   variantId: number | null;
   variantName: string;
   coverUrl: string | null;
+  /**
+   * The cover shown is flagged NSFW: a variant's own image by its own flag, one showing the issue's image by the issue's.
+   */
+  isNsfw: boolean;
   upc: string | null;
   lunarCode: string | null;
   universalCode: string | null;
@@ -36,6 +40,10 @@ export type LookupByDistributorCodeMatch = {
   seriesId: number | null;
   issueNumber: string | null;
   coverUrl: string | null;
+  /**
+   * The issue's own cover is flagged NSFW.
+   */
+  isNsfw: boolean;
   variantName: any | null;
   suggestedVariantId: number | null;
   variants: Array<LookupByDistributorCodeMatchVariant>;
@@ -299,6 +307,10 @@ export type LookupByDistributorCodeVariant = {
   variantId: number | null;
   variantName: string;
   coverUrl: string | null;
+  /**
+   * The cover shown is flagged NSFW: a variant's own image by its own flag, one showing the issue's image by the issue's.
+   */
+  isNsfw: boolean;
   upc: string | null;
   lunarCode: string | null;
   universalCode: string | null;
@@ -356,6 +368,7 @@ export const LookupByDistributorCodeMatchVariant$inboundSchema: z.ZodMiniType<
       variant_id: types.nullable(types.number()),
       variant_name: types.string(),
       cover_url: types.nullable(types.string()),
+      is_nsfw: types.boolean(),
       upc: types.nullable(types.string()),
       lunar_code: types.nullable(types.string()),
       universal_code: types.nullable(types.string()),
@@ -366,6 +379,7 @@ export const LookupByDistributorCodeMatchVariant$inboundSchema: z.ZodMiniType<
         "variant_id": "variantId",
         "variant_name": "variantName",
         "cover_url": "coverUrl",
+        "is_nsfw": "isNsfw",
         "lunar_code": "lunarCode",
         "universal_code": "universalCode",
         "diamond_code": "diamondCode",
@@ -397,6 +411,7 @@ export const LookupByDistributorCodeMatch$inboundSchema: z.ZodMiniType<
       series_id: types.nullable(types.number()),
       issue_number: types.nullable(types.string()),
       cover_url: types.nullable(types.string()),
+      is_nsfw: types.boolean(),
       variant_name: types.nullable(z.any()),
       suggested_variant_id: types.nullable(types.number()),
       variants: z.array(
@@ -413,6 +428,7 @@ export const LookupByDistributorCodeMatch$inboundSchema: z.ZodMiniType<
         "series_id": "seriesId",
         "issue_number": "issueNumber",
         "cover_url": "coverUrl",
+        "is_nsfw": "isNsfw",
         "variant_name": "variantName",
         "suggested_variant_id": "suggestedVariantId",
         "publisher_name": "publisherName",
@@ -1286,6 +1302,7 @@ export const LookupByDistributorCodeVariant$inboundSchema: z.ZodMiniType<
       variant_id: types.nullable(types.number()),
       variant_name: types.string(),
       cover_url: types.nullable(types.string()),
+      is_nsfw: types.boolean(),
       upc: types.nullable(types.string()),
       lunar_code: types.nullable(types.string()),
       universal_code: types.nullable(types.string()),
@@ -1296,6 +1313,7 @@ export const LookupByDistributorCodeVariant$inboundSchema: z.ZodMiniType<
         "variant_id": "variantId",
         "variant_name": "variantName",
         "cover_url": "coverUrl",
+        "is_nsfw": "isNsfw",
         "lunar_code": "lunarCode",
         "universal_code": "universalCode",
         "diamond_code": "diamondCode",

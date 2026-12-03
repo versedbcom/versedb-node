@@ -11,6 +11,7 @@ let value: LookupByUPCMatch = {
   seriesId: 123,
   issueNumber: "1",
   coverUrl: "https://...",
+  isNsfw: false,
   variantName: "<value>",
   suggestedVariantId: null,
   variants: [
@@ -18,6 +19,7 @@ let value: LookupByUPCMatch = {
       variantId: 789,
       variantName: "Cover B",
       coverUrl: "https://...",
+      isNsfw: false,
       upc: "75960608936700121",
       lunarCode: "0518MA0102",
       universalCode: "DC10251017",
@@ -39,6 +41,7 @@ let value: LookupByUPCMatch = {
 | `seriesId`                                                                                     | *number*                                                                                       | :heavy_check_mark:                                                                             | N/A                                                                                            | 123                                                                                            |
 | `issueNumber`                                                                                  | *string*                                                                                       | :heavy_check_mark:                                                                             | N/A                                                                                            | 1                                                                                              |
 | `coverUrl`                                                                                     | *string*                                                                                       | :heavy_check_mark:                                                                             | N/A                                                                                            | https://...                                                                                    |
+| `isNsfw`                                                                                       | *boolean*                                                                                      | :heavy_check_mark:                                                                             | The issue's own cover is flagged NSFW.                                                         | false                                                                                          |
 | `variantName`                                                                                  | *any*                                                                                          | :heavy_check_mark:                                                                             | N/A                                                                                            |                                                                                                |
 | `suggestedVariantId`                                                                           | *number*                                                                                       | :heavy_check_mark:                                                                             | N/A                                                                                            | null                                                                                           |
 | `variants`                                                                                     | [operations.LookupByUPCMatchVariant](../../models/operations/lookup-by-upc-match-variant.md)[] | :heavy_check_mark:                                                                             | N/A                                                                                            |                                                                                                |

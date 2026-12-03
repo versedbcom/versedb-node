@@ -219,6 +219,7 @@ let value: LookupByUPCResponse = {
         variantId: 789,
         variantName: "Cover B",
         coverUrl: "https://...",
+        isNsfw: false,
         upc: "75960608936700121",
         lunarCode: "0518MA0102",
         universalCode: "DC10251017",

@@ -21,6 +21,7 @@ let value: BrowseSystemListsResponseBody = {
       isSmart: false,
       isRanked: true,
       isPrivate: false,
+      status: "published",
       itemsCount: 25,
       savesCount: 89,
       likesCount: 150,

@@ -1,19 +1,19 @@
 lockVersion: 2.0.0
 id: d54ae284-e171-41f5-99d0-d4027d6f02b4
 management:
-  docChecksum: 918b82dd79038cb9d1f6c3ecadf7ce6c
+  docChecksum: 76fd23602d8e31980b44e0ceb52fe1a8
   docVersion: 1.0.0
   speakeasyVersion: 1.813.1
   generationVersion: 2.969.4
-  releaseVersion: 3.0.27
-  configChecksum: 05a3ddbce23d03dc6bc13e44a56b6955
+  releaseVersion: 3.0.28
+  configChecksum: a8ffaa54678918dc181fd502aa7bed42
   repoURL: https://github.com/versedbcom/versedb-node.git
   installationURL: https://github.com/versedbcom/versedb-node
   published: true
 persistentEdits:
-  generation_id: aefaa2f9-6074-423b-aad1-e8171e73702d
-  pristine_commit_hash: 1d4240aeb1a396b63b53b47e47e7c811d65d26b5
-  pristine_tree_hash: 9408191860b602bc5a58f83c56dc0309a7388109
+  generation_id: 890fc325-8c5a-4687-9801-01352014db79
+  pristine_commit_hash: 988d3b8010a8f22492626e61f68ca9bb55a98b55
+  pristine_tree_hash: 712cb73893445100b285abb6bd917fdb7c5c4205
 features:
   typescript:
     additionalDependencies: 0.1.0
@@ -1107,8 +1107,8 @@ trackedFiles:
     pristine_git_object: 1c9175a4c2a5d55d720ee75e4737b61d26556ace
   docs/models/operations/browse-lists-data.md:
     id: b99f248be03d
-    last_write_checksum: sha1:2d0e91cdad53303bf35ee952df1ca4eb9e0eb6fc
-    pristine_git_object: 2a08ac05b3d6ad6a6e53a239e569219a7bf5128f
+    last_write_checksum: sha1:1e2ca228d9ab963963d62b02c67ba91ad2870475
+    pristine_git_object: 6f6cc66f78b722dde0fd448e8070955df78b8ab3
   docs/models/operations/browse-lists-link.md:
     id: 3afe48eca200
     last_write_checksum: sha1:10941317757de5f41d78f326d780801c8da42f4b
@@ -1135,16 +1135,16 @@ trackedFiles:
     pristine_git_object: f2211016bcef4957bbdec971b4b04dcba12926f2
   docs/models/operations/browse-lists-response.md:
     id: 057bbeba0a22
-    last_write_checksum: sha1:5310fd70417b3cd93b950e62c06a8f8d8198a96a
-    pristine_git_object: 34a50aff95606875ab6fcab9ef4bb356a62883f1
+    last_write_checksum: sha1:c8af15816d4e96a666e7a91cdd1efc5a81c9b24b
+    pristine_git_object: 2d0885101b3046461720eea755e02e858a2aafff
   docs/models/operations/browse-lists-user.md:
     id: 6f91a7872319
     last_write_checksum: sha1:cb9b49a69a873a617c6043627919eb158de0ddf6
     pristine_git_object: d435acad2ec39668c81949df698a9f26334ed4ab
   docs/models/operations/browse-system-lists-data.md:
     id: d59827588bb1
-    last_write_checksum: sha1:55786e82a0c03f412039e7aa2fab6235cb7fa067
-    pristine_git_object: c616bd6709536d364e2678596bfe26c43abcd80a
+    last_write_checksum: sha1:11ee6ad55e770af4d33dbf8d870a2f2b96a7b08e
+    pristine_git_object: a140d01cc2dee795e3e7ecfff0745a12c4556dff
   docs/models/operations/browse-system-lists-link.md:
     id: 2e2c48f82b31
     last_write_checksum: sha1:6ecef04676427f2b3c9ce6d72f8c19ec24a142a0
@@ -1167,12 +1167,12 @@ trackedFiles:
     pristine_git_object: 3bd3c1a7a1e7c87b769e25a33f21115a187cb682
   docs/models/operations/browse-system-lists-response-body.md:
     id: 66188cca7023
-    last_write_checksum: sha1:de1ecdd394672051172e968797ac064a30e53650
-    pristine_git_object: 43017ef7fe04184ef5c693c99af1c62a81d96563
+    last_write_checksum: sha1:ebd0064aa12a6157e942f1f6361e4da6ba9c83e7
+    pristine_git_object: 3a14c2ce3e714737a338c8dd9ed1e3bb3e015e17
   docs/models/operations/browse-system-lists-response.md:
     id: 83551f9c669c
-    last_write_checksum: sha1:74e5b48f73698a7e7884125b70c25a3461780064
-    pristine_git_object: 46ce8b5363b7a95fc61ac6eddd8548e0867652f5
+    last_write_checksum: sha1:765e52aac6a7ef58ead6be3be8356d1b0b15675e
+    pristine_git_object: 5995c2ea21fd994d8617862bef4f2ec1cce0cc69
   docs/models/operations/browse-system-lists-user.md:
     id: e3e0a5c96108
     last_write_checksum: sha1:db8c0eea03f78b70df55a41a8e8e83d2ebb66016
@@ -2891,8 +2891,8 @@ trackedFiles:
     pristine_git_object: 2c41c410d8e517dec1d50d3e848109e4d034ba95
   docs/models/operations/get-users-lists-data.md:
     id: 086d88ed9a59
-    last_write_checksum: sha1:dcda0ae395c6304246443725822031e4f1bc957b
-    pristine_git_object: 43f49bd27865585a23bf1237abd237604a96d87c
+    last_write_checksum: sha1:166d67b4dae851f4adb74b238a3ebb4227d3036a
+    pristine_git_object: a934bb00b8291c470a1d55975e7d71cbfe6f4e61
   docs/models/operations/get-users-lists-link.md:
     id: 9805afed8fcc
     last_write_checksum: sha1:1f8e62acd358953b04a8a219e0d5bbaccd26d4cc
@@ -3903,12 +3903,12 @@ trackedFiles:
     pristine_git_object: 46a3600983572761691c2c6efad2dce4061c4f8e
   docs/models/operations/lookup-by-distributor-code-match-variant.md:
     id: d721873756ac
-    last_write_checksum: sha1:70f30b741b804cf0126e9e7d54b0b7189008c3cb
-    pristine_git_object: ccb0a9aea6308d8b207aa4965fa8f76e7ef26cfd
+    last_write_checksum: sha1:8cdbd2fb6b292fa7a6d169e4e1b8fbf7a9f49179
+    pristine_git_object: a121fad9e1642f6f911535183e1f4a9333df467f
   docs/models/operations/lookup-by-distributor-code-match.md:
     id: c2b439a0003f
-    last_write_checksum: sha1:1176ce996c892e0f50aa90487a92c4b018dc406f
-    pristine_git_object: c42ea7e740bf40d8e59c0f8f70b2d2f8110d4845
+    last_write_checksum: sha1:70070a7018f1b239cdf522f726abb10789979ad8
+    pristine_git_object: 9afe7bf2b71887776823453f69effbd43826e631
   docs/models/operations/lookup-by-distributor-code-name-i18n.md:
     id: 5ba7af968393
     last_write_checksum: sha1:0adb9be6cc5c5c4d5c9c5c93325c4992c3ecb92a
@@ -3927,8 +3927,8 @@ trackedFiles:
     pristine_git_object: 9087b641ea66509fd71848515dcabf8f97a82410
   docs/models/operations/lookup-by-distributor-code-response.md:
     id: 5306c93448d4
-    last_write_checksum: sha1:17e3b193e20dded9a0911c67fd29adf2fff1c33c
-    pristine_git_object: 3375baa25b9c49c2c4285eec6985758d00f8777a
+    last_write_checksum: sha1:ae91a564567d7f2238db8a2bef1df72df8bfac79
+    pristine_git_object: 4846ad5088691e48b2061a322f3986f4daf82af8
   docs/models/operations/lookup-by-distributor-code-series-imprint.md:
     id: 629721a39e8d
     last_write_checksum: sha1:cbdc7ba2a03f8d172e23fa8dd8be7094b933ed11
@@ -3963,8 +3963,8 @@ trackedFiles:
     pristine_git_object: 2bce1992c1e386947e00b7323d2b21c3f940bb91
   docs/models/operations/lookup-by-distributor-code-variant.md:
     id: 16c54daf0f5a
-    last_write_checksum: sha1:14d7946b9495d346ced49e7aac554e32c49d683d
-    pristine_git_object: ebbae84349ab145f88d993150cd04f0eb5b230bf
+    last_write_checksum: sha1:afd8cc58e7905cc990f07165cecd4cead7c0889b
+    pristine_git_object: cd5864338936452ff09a17f963fadb446d35c530
   docs/models/operations/lookup-by-isbn-availability.md:
     id: 9c78fab108c5
     last_write_checksum: sha1:d8a0d5417c74451e00f3e1aa14ba78e7e889bb44
@@ -4131,12 +4131,12 @@ trackedFiles:
     pristine_git_object: 528414ef06ef83cad52cfd2995b835775892c842
   docs/models/operations/lookup-by-upc-match-variant.md:
     id: 08b92b3a21ef
-    last_write_checksum: sha1:b6fa8b52c3ccca1f49f179a5e573f6869e3961c2
-    pristine_git_object: f206fda68bd427049611d409070c0b1b4a09b434
+    last_write_checksum: sha1:6e933ad2d1e5f8b663a24b2b56600daca49c6c2b
+    pristine_git_object: 4f9729af8d0e86d89937b3a8d6ea1a837ed3052a
   docs/models/operations/lookup-by-upc-match.md:
     id: d8d2e5ba39e5
-    last_write_checksum: sha1:544df9b722f424588064c54d7ed59d0e84a775ee
-    pristine_git_object: c5a8f5e2d6661f3a1efeebf8d34d5e0c5196888b
+    last_write_checksum: sha1:229aa29680b501638ae474ca1868e0c71542d9db
+    pristine_git_object: 6764cdf49319eb1e26f614be7086173c54177dc1
   docs/models/operations/lookup-by-upc-name-i18n.md:
     id: 95dbd9fa0255
     last_write_checksum: sha1:40ce416ec259b7beab5eeb0abe3519de4c14be21
@@ -4151,12 +4151,12 @@ trackedFiles:
     pristine_git_object: 9de90c0046b483bd19d5a7986ad89888a7a65b3b
   docs/models/operations/lookup-by-upc-response-body.md:
     id: b9f7617c4d82
-    last_write_checksum: sha1:d0c138b50cdcb1769c06ae60c8216616f2329ed2
-    pristine_git_object: 17c015a2989f901ae3dc8ed1a9fa0c55ea515674
+    last_write_checksum: sha1:a3ddcb9e8f78ecae66cffcde7b40bd180b7b81ee
+    pristine_git_object: 29c7a7e0872c6383786933cb5ca1393217e85643
   docs/models/operations/lookup-by-upc-response.md:
     id: e549262163d4
-    last_write_checksum: sha1:f039ce26f18b7a03b74a1966f0ebc6a3240a17a9
-    pristine_git_object: f36199469897c37de1fe67518d033a9825880461
+    last_write_checksum: sha1:6bed91adc56c4fde602d91d7b8e55d5b26275026
+    pristine_git_object: 74b4feea2d1ca55e54e1297a85460eea6164312e
   docs/models/operations/lookup-by-upc-series-imprint.md:
     id: f8d4007d3438
     last_write_checksum: sha1:bdf37bfcc7bfd27ce6dc2fd92dba558569414ecf
@@ -4191,8 +4191,8 @@ trackedFiles:
     pristine_git_object: 45f3c60dc13a2705cb7ba6b8cfcf88c819d2d0b8
   docs/models/operations/lookup-by-upc-variant.md:
     id: c53990dfb7bd
-    last_write_checksum: sha1:e3526bd67d2966c7207966d0587af8614825b607
-    pristine_git_object: f671efd5cf251da4b9430979ed900571bda5ba4c
+    last_write_checksum: sha1:7f755a64122861d0cec12cedf919daedd3f82a84
+    pristine_git_object: 73421b32cc302c64ca6616c98179c8dde391f241
   docs/models/operations/mark-as-read-request-body.md:
     id: 9b3ab479739b
     last_write_checksum: sha1:82822aa3c16c99cbe940e169e994aa2f289a110a
@@ -5259,12 +5259,12 @@ trackedFiles:
     pristine_git_object: ecffeb89ec7a40b74d527168b2ecf23d81f8cc94
   jsr.json:
     id: 7f6ab7767282
-    last_write_checksum: sha1:ae62982df1889e0ece4042d732b4592e98013eb1
-    pristine_git_object: 1f736110c3fcd05b3d45ae3f88e33e47684ac6b0
+    last_write_checksum: sha1:516003f4989af47282d4c92c8782740c9fd36ede
+    pristine_git_object: 73cc861e0fb0fb66f59c1578db45720439e80414
   package.json:
     id: 7030d0b2f71b
-    last_write_checksum: sha1:8cc7c393267304a527c3c07d0802b03bb6ace606
-    pristine_git_object: 1ea2982b6e8ef20da60caec62f96c60bbe5a509b
+    last_write_checksum: sha1:bff6df1b9ed331bcb1a92b5698c042180f659738
+    pristine_git_object: 6bfc2883c863d6ede5c93950bff7893834602f72
   src/core.ts:
     id: f431fdbcd144
     last_write_checksum: sha1:ad0063bee03825028052e52cef3fa240c6101bdf
@@ -5699,8 +5699,8 @@ trackedFiles:
     pristine_git_object: 44be0eae8246521b230e8e711a88eff738fc015d
   src/lib/config.ts:
     id: 320761608fb3
-    last_write_checksum: sha1:135d5731c37d4b752122aec7a8a8e06ed0c10116
-    pristine_git_object: 10ec97d0e22e2987d3188773a1f01783b73bfad6
+    last_write_checksum: sha1:18acbfb9ba5be113a3e726281c073af55510d160
+    pristine_git_object: 0049d2903d4b9209d202ab10cba1f583207445d2
   src/lib/encodings.ts:
     id: 3bd8ead98afd
     last_write_checksum: sha1:d49408b88c0328b6ff59dc02466fc956dfd3c706
@@ -6207,12 +6207,12 @@ trackedFiles:
     pristine_git_object: 5af8d40bec5fe38f94f48c1340c3f413caae72f9
   src/models/operations/browse-lists.ts:
     id: 5d87154ed73c
-    last_write_checksum: sha1:e68de37bd00334e7ec22b938c5d98086cd1b97c2
-    pristine_git_object: 7fe23f7d689c074bf9f88de3ce50e54db317935e
+    last_write_checksum: sha1:150a76216955438689cc5aa6227a321cc04a644a
+    pristine_git_object: fc9eb53981b9154414306cafb3531e8c17ba460b
   src/models/operations/browse-system-lists.ts:
     id: 0d6e7319e6ce
-    last_write_checksum: sha1:3ae3f863f481a06311ef19cb76aa081b7155ab75
-    pristine_git_object: 0ba11fca7a972e52f37d44ec2eeaee6e1ecdca90
+    last_write_checksum: sha1:3b7c8409f096ab3db7135878cd9d115f7364dfbc
+    pristine_git_object: c8fb93abe9c90883aedd9612a378d95753fcc43e
   src/models/operations/check-follow-status.ts:
     id: b2554770cf86
     last_write_checksum: sha1:825cbb6d3aa70f634e7a6b34991a0b76269e2864
@@ -6395,8 +6395,8 @@ trackedFiles:
     pristine_git_object: 436cf296d5ee247141eab3eb1c255d8069a3c20d
   src/models/operations/get-users-lists.ts:
     id: 0245b0c42919
-    last_write_checksum: sha1:d1c4acfbac0f8dea187e523e205bb138d13790cc
-    pristine_git_object: 19072df165ee2a4266fa06cef09c57139eab379e
+    last_write_checksum: sha1:69a78c0b0588445d74ef7b970b7233fbae38a801
+    pristine_git_object: b895c2c68d5dc48f99b3a60045d70ad8495706ea
   src/models/operations/get-variant-details.ts:
     id: c7b9992ed5f0
     last_write_checksum: sha1:99ae19ed915ffb5ddb1a07d1ea87a23dd80eb0f1
@@ -6495,16 +6495,16 @@ trackedFiles:
     pristine_git_object: f34eb5ad0d91328e1baaa0d189fb0e2c8c13ab8c
   src/models/operations/lookup-by-distributor-code.ts:
     id: a4f7bcc1efb8
-    last_write_checksum: sha1:cfe4ef5ba001cb717a7cce6617989a40467eb490
-    pristine_git_object: 1e1bbd603d4517dad9c934f69c276284138a63fa
+    last_write_checksum: sha1:60ab98349a16eaa63534f6ace7bd7363f243550c
+    pristine_git_object: 639e1cdbd2520713c1044717db0713bf8b51c940
   src/models/operations/lookup-by-isbn.ts:
     id: 2eb40b79c9e0
     last_write_checksum: sha1:78e77f2cfc46004f92dd6184c45788c5936e1d5d
     pristine_git_object: 6fdfe512e21b433c28a46d40c12564fd07caced2
   src/models/operations/lookup-by-upc.ts:
     id: 753ed03197b5
-    last_write_checksum: sha1:43b2bbd9b5a95c6a3c3b807434d2cd05ae60800c
-    pristine_git_object: e88dc063340e47b51b22b7dc7d56a2c40b4d2f73
+    last_write_checksum: sha1:66ea70fbcb2e07bb2bac619b29750ed922e843df
+    pristine_git_object: 2c8a449de78972fca5ace86609a00665f218d049
   src/models/operations/mark-as-read.ts:
     id: 41b3f5fd0a72
     last_write_checksum: sha1:8161c6447ec023b620d985a73a1140826ff6ca16
@@ -6870,7 +6870,7 @@ examples:
           languages: "ja,ko"
       responses:
         "200":
-          application/json: {"data": {"id": 5432, "slug": "amazing-spider-man-1", "series_id": 123, "issue_number": "1", "name": "The Amazing Spider-Man #1", "solicitation": "THE AMAZING SPIDER-MAN #1 ... the publisher's own solicitation text, verbatim, or null", "release_date": "2018-07-11", "foc_date": "2018-06-18", "cover_date": "2018-09-01", "is_unreleased": true, "cover_url": "https://...", "images": {"thumb": "https://...-thumb.webp", "cover_sm": "https://...-cover_sm.webp", "cover_md": "https://...-cover_md.webp", "cover_lg": "https://...-cover_lg.webp"}, "is_reprint": false, "content_rating_label": "Teen", "min_age": 13, "is_nsfw": false, "page_count": 32, "price": "4.99", "currency_code": "USD", "formatted_price": "USD $4.99", "isbn": "9781302912345", "upc": "75960608936700111", "lunar_code": "0518MA0101", "universal_code": null, "diamond_code": "MAY180901", "ean": "9781302912345", "issn": "1234-5678", "is_anthology": true, "is_tie_in": true, "adapted_from": "anime", "print_run": 12000, "locations": "Gotham", "sku": "SKU-1", "variant_count": 4, "reads_count": 120, "average_rating": 4.5, "review_count": 12, "title": {"id": 1, "name": "The Amazing Spider-Man", "slug": "the-amazing-spider-man"}, "series": {"id": 123, "name": "Amazing Spider-Man", "slug": "amazing-spider-man-2018", "start_year": 2018, "end_year": 2022, "volume_number": 5, "status": "Ongoing", "publication_type": "regular_series", "cached_issues_count": 93, "medium": "comic", "format": "Standard", "content_rating_label": "Teen", "min_age": 13, "is_nsfw": true, "original_language": "en", "language": "en", "genres": [], "aliases": ["<value 1>", "<value 2>"], "imprint": {"id": 7, "name": "Marvel Knights"}, "foreign_edition_of": [{"id": 1, "name": "<value>", "slug": "slug", "language": "<value>"}], "foreign_editions": []}, "publisher": {"id": 1, "name": "Marvel", "slug": "marvel"}, "imprint": {"id": 7, "name": "Marvel Knights"}, "awards": [{"id": 3, "name": "Eisner Award", "category": "Best Single Issue", "year": 2019}], "creators": [{"id": 81, "name": "Nick Spencer", "slug": "nick-spencer", "photo_url": "https://...-profile_md.webp", "images": {"tile_sm": "https://...-tile_sm.webp", "profile_md": "https://...-profile_md.webp", "full_lg": "https://...-full_lg.webp"}, "role": "Writer", "sort_order": 1}], "characters": [{"id": 1, "name": "Spider-Man", "slug": "spider-man", "real_name": "Peter Parker", "image_url": "https://...-profile_md.webp", "images": {"tile_sm": "https://...-tile_sm.webp", "profile_md": "https://...-profile_md.webp", "full_lg": "https://...-full_lg.webp"}, "sort_order": 1}], "teams": [{"id": 1, "name": "The Avengers", "slug": "avengers", "headquarters": "Avengers Tower", "image_url": "https://...-tile_sm.webp", "images": {"tile_sm": "https://...-tile_sm.webp", "profile_md": "https://...-profile_md.webp", "full_lg": "https://...-full_lg.webp"}, "sort_order": 1}], "story_arcs": [{"id": 24, "name": "Civil War", "slug": "civil-war", "image_url": "https://...-cover_md.webp", "images": {"cover_sm": "https://...-cover_sm.webp", "cover_md": "https://...-cover_md.webp", "cover_lg": "https://...-cover_lg.webp"}, "sort_order": 1}], "universes": [{"id": 1, "name": "Earth-616"}], "comic_events": [{"id": 1, "name": "San Diego Comic-Con", "slug": "sdcc", "type": "exclusive", "notes": "Signed", "display_order": 1}], "key_issue_reasons": [{"id": 1, "name": "1st Appearance", "category": "appearance", "notes": "Cameo"}], "availabilities": [{"id": 10, "provider": "midtown_comics", "provider_label": "Midtown Comics", "kind": "buy", "store_name": "Midtown Comics", "custom_name": "Signed edition", "display_name": "Midtown Comics", "store_logo": "/images/brands/midtown.png", "url": "https://www.midtowncomics.com/...", "external_id": "12345", "price": 19.99, "formatted_price": "$19.99", "currency": "USD", "is_digital": null, "is_affiliate": false, "is_synthesized": false, "verified_at": "2026-01-01T00:00:00+00:00"}], "name_i18n": {"ja": {"value": "講談社", "source": "madb", "reading": "こうだんしゃ"}}}, "suggested_variant_id": 789, "variants": [{"variant_id": null, "variant_name": "Cover A", "cover_url": "https://...", "upc": "75960608936700111", "lunar_code": "0518MA0101", "universal_code": null, "diamond_code": "MAY180901"}, {"variant_id": 789, "variant_name": "Cover B", "cover_url": "https://...", "upc": "75960608936700121", "lunar_code": "0518MA0102", "universal_code": null, "diamond_code": "MAY180902"}]}
+          application/json: {"data": {"id": 5432, "slug": "amazing-spider-man-1", "series_id": 123, "issue_number": "1", "name": "The Amazing Spider-Man #1", "solicitation": "THE AMAZING SPIDER-MAN #1 ... the publisher's own solicitation text, verbatim, or null", "release_date": "2018-07-11", "foc_date": "2018-06-18", "cover_date": "2018-09-01", "is_unreleased": true, "cover_url": "https://...", "images": {"thumb": "https://...-thumb.webp", "cover_sm": "https://...-cover_sm.webp", "cover_md": "https://...-cover_md.webp", "cover_lg": "https://...-cover_lg.webp"}, "is_reprint": false, "content_rating_label": "Teen", "min_age": 13, "is_nsfw": false, "page_count": 32, "price": "4.99", "currency_code": "USD", "formatted_price": "USD $4.99", "isbn": "9781302912345", "upc": "75960608936700111", "lunar_code": "0518MA0101", "universal_code": null, "diamond_code": "MAY180901", "ean": "9781302912345", "issn": "1234-5678", "is_anthology": true, "is_tie_in": true, "adapted_from": "anime", "print_run": 12000, "locations": "Gotham", "sku": "SKU-1", "variant_count": 4, "reads_count": 120, "average_rating": 4.5, "review_count": 12, "title": {"id": 1, "name": "The Amazing Spider-Man", "slug": "the-amazing-spider-man"}, "series": {"id": 123, "name": "Amazing Spider-Man", "slug": "amazing-spider-man-2018", "start_year": 2018, "end_year": 2022, "volume_number": 5, "status": "Ongoing", "publication_type": "regular_series", "cached_issues_count": 93, "medium": "comic", "format": "Standard", "content_rating_label": "Teen", "min_age": 13, "is_nsfw": true, "original_language": "en", "language": "en", "genres": [], "aliases": ["<value 1>", "<value 2>"], "imprint": {"id": 7, "name": "Marvel Knights"}, "foreign_edition_of": [{"id": 1, "name": "<value>", "slug": "slug", "language": "<value>"}], "foreign_editions": []}, "publisher": {"id": 1, "name": "Marvel", "slug": "marvel"}, "imprint": {"id": 7, "name": "Marvel Knights"}, "awards": [{"id": 3, "name": "Eisner Award", "category": "Best Single Issue", "year": 2019}], "creators": [{"id": 81, "name": "Nick Spencer", "slug": "nick-spencer", "photo_url": "https://...-profile_md.webp", "images": {"tile_sm": "https://...-tile_sm.webp", "profile_md": "https://...-profile_md.webp", "full_lg": "https://...-full_lg.webp"}, "role": "Writer", "sort_order": 1}], "characters": [{"id": 1, "name": "Spider-Man", "slug": "spider-man", "real_name": "Peter Parker", "image_url": "https://...-profile_md.webp", "images": {"tile_sm": "https://...-tile_sm.webp", "profile_md": "https://...-profile_md.webp", "full_lg": "https://...-full_lg.webp"}, "sort_order": 1}], "teams": [{"id": 1, "name": "The Avengers", "slug": "avengers", "headquarters": "Avengers Tower", "image_url": "https://...-tile_sm.webp", "images": {"tile_sm": "https://...-tile_sm.webp", "profile_md": "https://...-profile_md.webp", "full_lg": "https://...-full_lg.webp"}, "sort_order": 1}], "story_arcs": [{"id": 24, "name": "Civil War", "slug": "civil-war", "image_url": "https://...-cover_md.webp", "images": {"cover_sm": "https://...-cover_sm.webp", "cover_md": "https://...-cover_md.webp", "cover_lg": "https://...-cover_lg.webp"}, "sort_order": 1}], "universes": [{"id": 1, "name": "Earth-616"}], "comic_events": [{"id": 1, "name": "San Diego Comic-Con", "slug": "sdcc", "type": "exclusive", "notes": "Signed", "display_order": 1}], "key_issue_reasons": [{"id": 1, "name": "1st Appearance", "category": "appearance", "notes": "Cameo"}], "availabilities": [{"id": 10, "provider": "midtown_comics", "provider_label": "Midtown Comics", "kind": "buy", "store_name": "Midtown Comics", "custom_name": "Signed edition", "display_name": "Midtown Comics", "store_logo": "/images/brands/midtown.png", "url": "https://www.midtowncomics.com/...", "external_id": "12345", "price": 19.99, "formatted_price": "$19.99", "currency": "USD", "is_digital": null, "is_affiliate": false, "is_synthesized": false, "verified_at": "2026-01-01T00:00:00+00:00"}], "name_i18n": {"ja": {"value": "講談社", "source": "madb", "reading": "こうだんしゃ"}}}, "suggested_variant_id": 789, "variants": [{"variant_id": null, "variant_name": "Cover A", "cover_url": "https://...", "is_nsfw": false, "upc": "75960608936700111", "lunar_code": "0518MA0101", "universal_code": null, "diamond_code": "MAY180901"}, {"variant_id": 789, "variant_name": "Cover B", "cover_url": "https://...", "is_nsfw": false, "upc": "75960608936700121", "lunar_code": "0518MA0102", "universal_code": null, "diamond_code": "MAY180902"}]}
         "401":
           application/json: {"message": "Unauthenticated."}
         "403":
@@ -6878,7 +6878,7 @@ examples:
         "404":
           application/json: {"message": "No issue found with UPC: 75960608936700111"}
         "409":
-          application/json: {"message": "Multiple issues share UPC: 075960608936. Pick one below.", "count": 3, "total_count": 3, "matches": [{"issue_id": 5432, "series_name": "Amazing Spider-Man", "series_id": 123, "issue_number": "1", "cover_url": "https://...", "variant_name": null, "suggested_variant_id": null, "variants": [{"variant_id": null, "variant_name": "Cover A", "cover_url": "https://...", "upc": "75960608936700111", "lunar_code": null, "universal_code": null, "diamond_code": null}], "publisher_name": "Marvel", "release_date": "1990-04-01", "start_year": 1963}]}
+          application/json: {"message": "Multiple issues share UPC: 075960608936. Pick one below.", "count": 3, "total_count": 3, "matches": [{"issue_id": 5432, "series_name": "Amazing Spider-Man", "series_id": 123, "issue_number": "1", "cover_url": "https://...", "is_nsfw": false, "variant_name": null, "suggested_variant_id": null, "variants": [{"variant_id": null, "variant_name": "Cover A", "cover_url": "https://...", "is_nsfw": false, "upc": "75960608936700111", "lunar_code": null, "universal_code": null, "diamond_code": null}], "publisher_name": "Marvel", "release_date": "1990-04-01", "start_year": 1963}]}
         "429":
           application/json: {"message": "Too Many Attempts."}
         "422":
@@ -7491,7 +7491,7 @@ examples:
           page: 1
       responses:
         "200":
-          application/json: {"data": [{"id": 101, "title": "Best Spider-Man Stories", "slug": "best-spider-man-stories", "entity_type": "issues", "list_type": "custom", "entity_type_label": "Issues", "is_curated": false, "is_smart": false, "is_ranked": true, "is_private": false, "items_count": 25, "saves_count": 89, "likes_count": 150, "created_at": "2024-01-15T10:30:00+00:00", "updated_at": "2024-01-15T10:30:00+00:00", "user": {"id": 123, "username": "comic_fan", "avatar": "https://..."}, "preview_items": [{"id": 1, "image_url": "https://...", "is_nsfw": false}]}], "links": {"first": "<value>", "last": "<value>", "prev": "<value>", "next": "<value>"}, "meta": {"current_page": 1, "from": 1, "last_page": 5, "links": [{"url": "https://needy-characterization.info/", "label": "<value>", "active": true}], "path": "/dev", "per_page": 20, "to": 20, "total": 100}}
+          application/json: {"data": [{"id": 101, "title": "Best Spider-Man Stories", "slug": "best-spider-man-stories", "entity_type": "issues", "list_type": "custom", "entity_type_label": "Issues", "is_curated": false, "is_smart": false, "is_ranked": true, "is_private": false, "status": "published", "items_count": 25, "saves_count": 89, "likes_count": 150, "created_at": "2024-01-15T10:30:00+00:00", "updated_at": "2024-01-15T10:30:00+00:00", "user": {"id": 123, "username": "comic_fan", "avatar": "https://..."}, "preview_items": [{"id": 1, "image_url": "https://...", "is_nsfw": false}]}], "links": {"first": "<value>", "last": "<value>", "prev": "<value>", "next": "<value>"}, "meta": {"current_page": 1, "from": 1, "last_page": 5, "links": [{"url": "https://needy-characterization.info/", "label": "<value>", "active": true}], "path": "/dev", "per_page": 20, "to": 20, "total": 100}}
         "401":
           application/json: {"message": "Unauthenticated."}
         "429":
@@ -7525,7 +7525,7 @@ examples:
           page: 1
       responses:
         "200":
-          application/json: {"data": [{"id": 1, "title": "Essential Batman Reading Order", "slug": "best-spider-man-stories", "entity_type": "issues", "list_type": "custom", "entity_type_label": "Issues", "is_curated": false, "is_smart": false, "is_ranked": true, "is_private": false, "items_count": 50, "saves_count": 89, "likes_count": 500, "created_at": "2024-01-15T10:30:00+00:00", "updated_at": "2024-01-15T10:30:00+00:00", "user": null, "preview_items": [{"id": 1, "image_url": "https://...", "is_nsfw": false}]}], "links": {"first": "<value>", "last": "<value>", "prev": "<value>", "next": "<value>"}, "meta": {"current_page": 1, "from": 1, "last_page": 2, "links": [], "path": "/lib", "per_page": 20, "to": 20, "total": 30}}
+          application/json: {"data": [{"id": 1, "title": "Essential Batman Reading Order", "slug": "best-spider-man-stories", "entity_type": "issues", "list_type": "custom", "entity_type_label": "Issues", "is_curated": false, "is_smart": false, "is_ranked": true, "is_private": false, "status": "published", "items_count": 50, "saves_count": 89, "likes_count": 500, "created_at": "2024-01-15T10:30:00+00:00", "updated_at": "2024-01-15T10:30:00+00:00", "user": null, "preview_items": [{"id": 1, "image_url": "https://...", "is_nsfw": false}]}], "links": {"first": "<value>", "last": "<value>", "prev": "<value>", "next": "<value>"}, "meta": {"current_page": 1, "from": 1, "last_page": 2, "links": [], "path": "/lib", "per_page": 20, "to": 20, "total": 30}}
         "401":
           application/json: {"message": "Unauthenticated."}
         "429":
@@ -7596,7 +7596,7 @@ examples:
           page: 1
       responses:
         "200":
-          application/json: {"data": [{"id": 101, "title": "My Reading List", "slug": "best-spider-man-stories", "entity_type": "issues", "list_type": "custom", "entity_type_label": "Issues", "is_curated": false, "is_smart": false, "is_ranked": true, "is_private": false, "items_count": 15, "saves_count": 89, "likes_count": 150, "created_at": "2024-01-15T10:30:00+00:00", "updated_at": "2024-01-15T10:30:00+00:00", "user": {"id": 123, "username": "comic_fan", "avatar": "https://...-profile_md.webp"}}], "links": {"first": "<value>", "last": "<value>", "prev": "<value>", "next": "<value>"}, "meta": {"current_page": 1, "from": 1, "last_page": 1, "links": [{"url": "https://dapper-role.biz", "label": "<value>", "active": false}], "path": "/root", "per_page": 20, "to": 20, "total": 5}}
+          application/json: {"data": [{"id": 101, "title": "My Reading List", "slug": "best-spider-man-stories", "entity_type": "issues", "list_type": "custom", "entity_type_label": "Issues", "is_curated": false, "is_smart": false, "is_ranked": true, "is_private": false, "status": "published", "items_count": 15, "saves_count": 89, "likes_count": 150, "created_at": "2024-01-15T10:30:00+00:00", "updated_at": "2024-01-15T10:30:00+00:00", "user": {"id": 123, "username": "comic_fan", "avatar": "https://...-profile_md.webp"}}], "links": {"first": "<value>", "last": "<value>", "prev": "<value>", "next": "<value>"}, "meta": {"current_page": 1, "from": 1, "last_page": 1, "links": [{"url": "https://dapper-role.biz", "label": "<value>", "active": false}], "path": "/root", "per_page": 20, "to": 20, "total": 5}}
         "401":
           application/json: {"message": "Unauthenticated."}
         "429":
@@ -8918,7 +8918,7 @@ examples:
           languages: "ja,ko"
       responses:
         "200":
-          application/json: {"data": {"id": 5432, "slug": "absolute-batman-15", "series_id": 123, "issue_number": "15", "name": "Absolute Batman #15", "solicitation": "The publisher's own solicitation text, verbatim, or null", "release_date": "2026-01-28", "foc_date": "2018-06-18", "cover_date": "2018-09-01", "is_unreleased": true, "cover_url": "https://...", "images": {"thumb": "https://...-thumb.webp", "cover_sm": "https://...-cover_sm.webp", "cover_md": "https://...-cover_md.webp", "cover_lg": "https://...-cover_lg.webp"}, "is_reprint": true, "content_rating_label": "Teen", "min_age": 13, "is_nsfw": true, "page_count": 32, "price": "4.99", "currency_code": "USD", "formatted_price": "USD $4.99", "isbn": "9781302912345", "upc": "76194138441201511", "lunar_code": "1125DC0151", "universal_code": "DC10251016", "diamond_code": null, "ean": "9781302912345", "issn": "1234-5678", "is_anthology": null, "is_tie_in": false, "adapted_from": "anime", "print_run": 12000, "locations": "Gotham", "sku": "SKU-1", "variant_count": 4, "reads_count": 120, "average_rating": 4.5, "review_count": 12, "title": {"id": 1, "name": "The Amazing Spider-Man", "slug": "the-amazing-spider-man"}, "series": {"id": 123, "name": "Absolute Batman", "slug": "absolute-batman-2024", "start_year": 2024, "end_year": 2022, "volume_number": 1, "status": "Ongoing", "publication_type": "regular_series", "cached_issues_count": 93, "medium": "comic", "format": "Standard", "content_rating_label": "Teen", "min_age": 13, "is_nsfw": false, "original_language": "en", "language": "en", "genres": [{"id": 3, "name": "Superhero", "slug": "<value>"}], "aliases": ["<value 1>", "<value 2>"], "imprint": {"id": 7, "name": "Marvel Knights"}, "foreign_edition_of": [], "foreign_editions": [{"id": 1, "name": "<value>", "slug": "slug", "language": "<value>"}]}, "publisher": {"id": 2, "name": "DC Comics", "slug": "dc-comics"}, "imprint": {"id": 7, "name": "Marvel Knights"}, "awards": [{"id": 3, "name": "Eisner Award", "category": "Best Single Issue", "year": 2019}], "creators": [{"id": 81, "name": "Nick Spencer", "slug": "nick-spencer", "photo_url": "https://...-profile_md.webp", "images": {"tile_sm": "https://...-tile_sm.webp", "profile_md": "https://...-profile_md.webp", "full_lg": "https://...-full_lg.webp"}, "role": "Writer", "sort_order": 1}], "characters": [{"id": 1, "name": "Spider-Man", "slug": "spider-man", "real_name": "Peter Parker", "image_url": "https://...-profile_md.webp", "images": {"tile_sm": "https://...-tile_sm.webp", "profile_md": "https://...-profile_md.webp", "full_lg": "https://...-full_lg.webp"}, "sort_order": 1}], "teams": [{"id": 1, "name": "The Avengers", "slug": "avengers", "headquarters": "Avengers Tower", "image_url": "https://...-tile_sm.webp", "images": {"tile_sm": "https://...-tile_sm.webp", "profile_md": "https://...-profile_md.webp", "full_lg": "https://...-full_lg.webp"}, "sort_order": 1}], "story_arcs": [{"id": 24, "name": "Civil War", "slug": "civil-war", "image_url": "https://...-cover_md.webp", "images": {"cover_sm": "https://...-cover_sm.webp", "cover_md": "https://...-cover_md.webp", "cover_lg": "https://...-cover_lg.webp"}, "sort_order": 1}], "universes": [{"id": 1, "name": "Earth-616"}], "comic_events": [{"id": 1, "name": "San Diego Comic-Con", "slug": "sdcc", "type": "exclusive", "notes": "Signed", "display_order": 1}], "key_issue_reasons": [{"id": 1, "name": "1st Appearance", "category": "appearance", "notes": "Cameo"}], "availabilities": [], "name_i18n": {"ja": {"value": "講談社", "source": "madb", "reading": "こうだんしゃ"}}}, "suggested_variant_id": 789, "variants": [{"variant_id": null, "variant_name": "Cover A", "cover_url": "https://...", "upc": "76194138441201511", "lunar_code": "1125DC0151", "universal_code": "DC10251016", "diamond_code": null}, {"variant_id": 789, "variant_name": "Cover B", "cover_url": "https://...", "upc": "76194138441201521", "lunar_code": "1125DC0152", "universal_code": "DC10251017", "diamond_code": null}]}
+          application/json: {"data": {"id": 5432, "slug": "absolute-batman-15", "series_id": 123, "issue_number": "15", "name": "Absolute Batman #15", "solicitation": "The publisher's own solicitation text, verbatim, or null", "release_date": "2026-01-28", "foc_date": "2018-06-18", "cover_date": "2018-09-01", "is_unreleased": true, "cover_url": "https://...", "images": {"thumb": "https://...-thumb.webp", "cover_sm": "https://...-cover_sm.webp", "cover_md": "https://...-cover_md.webp", "cover_lg": "https://...-cover_lg.webp"}, "is_reprint": true, "content_rating_label": "Teen", "min_age": 13, "is_nsfw": true, "page_count": 32, "price": "4.99", "currency_code": "USD", "formatted_price": "USD $4.99", "isbn": "9781302912345", "upc": "76194138441201511", "lunar_code": "1125DC0151", "universal_code": "DC10251016", "diamond_code": null, "ean": "9781302912345", "issn": "1234-5678", "is_anthology": null, "is_tie_in": false, "adapted_from": "anime", "print_run": 12000, "locations": "Gotham", "sku": "SKU-1", "variant_count": 4, "reads_count": 120, "average_rating": 4.5, "review_count": 12, "title": {"id": 1, "name": "The Amazing Spider-Man", "slug": "the-amazing-spider-man"}, "series": {"id": 123, "name": "Absolute Batman", "slug": "absolute-batman-2024", "start_year": 2024, "end_year": 2022, "volume_number": 1, "status": "Ongoing", "publication_type": "regular_series", "cached_issues_count": 93, "medium": "comic", "format": "Standard", "content_rating_label": "Teen", "min_age": 13, "is_nsfw": false, "original_language": "en", "language": "en", "genres": [{"id": 3, "name": "Superhero", "slug": "<value>"}], "aliases": ["<value 1>", "<value 2>"], "imprint": {"id": 7, "name": "Marvel Knights"}, "foreign_edition_of": [], "foreign_editions": [{"id": 1, "name": "<value>", "slug": "slug", "language": "<value>"}]}, "publisher": {"id": 2, "name": "DC Comics", "slug": "dc-comics"}, "imprint": {"id": 7, "name": "Marvel Knights"}, "awards": [{"id": 3, "name": "Eisner Award", "category": "Best Single Issue", "year": 2019}], "creators": [{"id": 81, "name": "Nick Spencer", "slug": "nick-spencer", "photo_url": "https://...-profile_md.webp", "images": {"tile_sm": "https://...-tile_sm.webp", "profile_md": "https://...-profile_md.webp", "full_lg": "https://...-full_lg.webp"}, "role": "Writer", "sort_order": 1}], "characters": [{"id": 1, "name": "Spider-Man", "slug": "spider-man", "real_name": "Peter Parker", "image_url": "https://...-profile_md.webp", "images": {"tile_sm": "https://...-tile_sm.webp", "profile_md": "https://...-profile_md.webp", "full_lg": "https://...-full_lg.webp"}, "sort_order": 1}], "teams": [{"id": 1, "name": "The Avengers", "slug": "avengers", "headquarters": "Avengers Tower", "image_url": "https://...-tile_sm.webp", "images": {"tile_sm": "https://...-tile_sm.webp", "profile_md": "https://...-profile_md.webp", "full_lg": "https://...-full_lg.webp"}, "sort_order": 1}], "story_arcs": [{"id": 24, "name": "Civil War", "slug": "civil-war", "image_url": "https://...-cover_md.webp", "images": {"cover_sm": "https://...-cover_sm.webp", "cover_md": "https://...-cover_md.webp", "cover_lg": "https://...-cover_lg.webp"}, "sort_order": 1}], "universes": [{"id": 1, "name": "Earth-616"}], "comic_events": [{"id": 1, "name": "San Diego Comic-Con", "slug": "sdcc", "type": "exclusive", "notes": "Signed", "display_order": 1}], "key_issue_reasons": [{"id": 1, "name": "1st Appearance", "category": "appearance", "notes": "Cameo"}], "availabilities": [], "name_i18n": {"ja": {"value": "講談社", "source": "madb", "reading": "こうだんしゃ"}}}, "suggested_variant_id": 789, "variants": [{"variant_id": null, "variant_name": "Cover A", "cover_url": "https://...", "is_nsfw": false, "upc": "76194138441201511", "lunar_code": "1125DC0151", "universal_code": "DC10251016", "diamond_code": null}, {"variant_id": 789, "variant_name": "Cover B", "cover_url": "https://...", "is_nsfw": false, "upc": "76194138441201521", "lunar_code": "1125DC0152", "universal_code": "DC10251017", "diamond_code": null}]}
         "401":
           application/json: {"message": "Unauthenticated."}
         "403":
@@ -8926,7 +8926,7 @@ examples:
         "404":
           application/json: {"message": "No issue found with Lunar code: 1125DC0151"}
         "409":
-          application/json: {"message": "Multiple issues share Lunar code: 1125DC0151. Pick one below.", "count": 2, "total_count": 2, "matches": [{"issue_id": 5432, "series_name": "Absolute Batman", "series_id": 123, "issue_number": "15", "cover_url": "https://...", "variant_name": null, "suggested_variant_id": null, "variants": [{"variant_id": null, "variant_name": "Cover A", "cover_url": "https://...", "upc": "76194138441201511", "lunar_code": "1125DC0151", "universal_code": null, "diamond_code": null}], "publisher_name": "DC Comics", "release_date": "2026-01-28", "start_year": 2024}]}
+          application/json: {"message": "Multiple issues share Lunar code: 1125DC0151. Pick one below.", "count": 2, "total_count": 2, "matches": [{"issue_id": 5432, "series_name": "Absolute Batman", "series_id": 123, "issue_number": "15", "cover_url": "https://...", "is_nsfw": false, "variant_name": null, "suggested_variant_id": null, "variants": [{"variant_id": null, "variant_name": "Cover A", "cover_url": "https://...", "is_nsfw": false, "upc": "76194138441201511", "lunar_code": "1125DC0151", "universal_code": null, "diamond_code": null}], "publisher_name": "DC Comics", "release_date": "2026-01-28", "start_year": 2024}]}
         "422":
           application/json: {"message": "Invalid code. Expected a Lunar code like 0126IM0451 or a Universal code like DC10251016."}
         "429":
@@ -9005,3 +9005,4 @@ examples:
         "429":
           application/json: {"message": "Too Many Attempts."}
 examplesVersion: 1.0.2
+releaseNotes: "## Typescript SDK Changes:\n* `versedb.lists.browseLists()`:  `response.data[].status` **Added**\n* `versedb.lists.browseSystemLists()`:  `response.data[].status` **Added**\n* `versedb.lists.getUsersLists()`:  `response.data[].status` **Added**\n* `versedb.barcodeLookup.lookupByUpc()`: \n  *  `response.variants[].isNsfw` **Added**\n  *  `error.matches[]` **Changed**\n* `versedb.barcodeLookup.lookupByDistributorCode()`: \n  *  `response.variants[].isNsfw` **Added**\n  *  `error.matches[]` **Changed**\n"

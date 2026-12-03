@@ -70,6 +70,10 @@ export type BrowseSystemListsData = {
   isSmart: boolean;
   isRanked: boolean;
   isPrivate: boolean;
+  /**
+   * published or draft; only the owner sees a draft.
+   */
+  status: string;
   itemsCount: number;
   savesCount: number;
   likesCount: number;
@@ -230,6 +234,7 @@ export const BrowseSystemListsData$inboundSchema: z.ZodMiniType<
       is_smart: types.boolean(),
       is_ranked: types.boolean(),
       is_private: types.boolean(),
+      status: types.string(),
       items_count: types.number(),
       saves_count: types.number(),
       likes_count: types.number(),
