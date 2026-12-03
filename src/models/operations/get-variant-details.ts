@@ -37,6 +37,25 @@ export type GetVariantDetailsShop = {
   slug: string | null;
 };
 
+export type GetVariantDetailsComicEvent = {
+  id: number;
+  name: string;
+  slug: string | null;
+  /**
+   * exclusive, featured, debut, signing_edition, limited_edition, promotion or other.
+   */
+  type: string | null;
+  /**
+   * The convention and the type in English.
+   */
+  label: string;
+  /**
+   * This cover's print run.
+   */
+  printRun: number | null;
+  notes: string | null;
+};
+
 export type GetVariantDetailsCreator = {
   id: number;
   name: string | null;
@@ -81,6 +100,38 @@ export type GetVariantDetailsData = {
    * The comic shops a retailer exclusive was made for, in display order. On the variants list and the variant page.
    */
   shops?: Array<GetVariantDetailsShop> | undefined;
+  /**
+   * This cover's UPC barcode, with its add-on digits.
+   */
+  upc: string | null;
+  /**
+   * This edition's ISBN-13.
+   */
+  isbn: string | null;
+  /**
+   * The publisher's or distributor's SKU for this cover.
+   */
+  sku: string | null;
+  /**
+   * Lunar Distribution's order code.
+   */
+  lunarCode: string | null;
+  /**
+   * Universal Distribution's order code.
+   */
+  universalCode: string | null;
+  /**
+   * Diamond Comic Distributors' order code.
+   */
+  diamondCode: string | null;
+  /**
+   * Which printing this edition is (2 for a second printing). Null when no source states it.
+   */
+  printing: number | null;
+  /**
+   * The conventions this cover was made for, such as a convention exclusive.
+   */
+  comicEvents: Array<GetVariantDetailsComicEvent>;
   creators: Array<GetVariantDetailsCreator>;
   /**
    * One name per language, keyed by BCP 47 tag.
@@ -190,6 +241,39 @@ export function getVariantDetailsShopFromJSON(
 }
 
 /** @internal */
+export const GetVariantDetailsComicEvent$inboundSchema: z.ZodMiniType<
+  GetVariantDetailsComicEvent,
+  unknown
+> = /* @__PURE__ */ lazySchema$(() =>
+  z.pipe(
+    z.object({
+      id: types.number(),
+      name: types.string(),
+      slug: types.nullable(types.string()),
+      type: types.nullable(types.string()),
+      label: types.string(),
+      print_run: types.nullable(types.number()),
+      notes: types.nullable(types.string()),
+    }),
+    z.transform((v) => {
+      return remap$(v, {
+        "print_run": "printRun",
+      });
+    }),
+  )
+);
+
+export function getVariantDetailsComicEventFromJSON(
+  jsonString: string,
+): SafeParseResult<GetVariantDetailsComicEvent, SDKValidationError> {
+  return safeParse(
+    jsonString,
+    (x) => GetVariantDetailsComicEvent$inboundSchema.parse(JSON.parse(x)),
+    `Failed to parse 'GetVariantDetailsComicEvent' from JSON`,
+  );
+}
+
+/** @internal */
 export const GetVariantDetailsCreator$inboundSchema: z.ZodMiniType<
   GetVariantDetailsCreator,
   unknown
@@ -271,6 +355,16 @@ export const GetVariantDetailsData$inboundSchema: z.ZodMiniType<
       shops: types.optional(
         z.array(z.lazy(() => GetVariantDetailsShop$inboundSchema)),
       ),
+      upc: types.nullable(types.string()),
+      isbn: types.nullable(types.string()),
+      sku: types.nullable(types.string()),
+      lunar_code: types.nullable(types.string()),
+      universal_code: types.nullable(types.string()),
+      diamond_code: types.nullable(types.string()),
+      printing: types.nullable(types.number()),
+      comic_events: z.array(
+        z.lazy(() => GetVariantDetailsComicEvent$inboundSchema),
+      ),
       creators: z.array(z.lazy(() => GetVariantDetailsCreator$inboundSchema)),
       variant_name_i18n: z.record(
         z.string(),
@@ -288,6 +382,10 @@ export const GetVariantDetailsData$inboundSchema: z.ZodMiniType<
         "release_date": "releaseDate",
         "print_run": "printRun",
         "cover_letter": "coverLetter",
+        "lunar_code": "lunarCode",
+        "universal_code": "universalCode",
+        "diamond_code": "diamondCode",
+        "comic_events": "comicEvents",
         "variant_name_i18n": "variantNameI18n",
       });
     }),

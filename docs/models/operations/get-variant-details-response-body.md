@@ -35,16 +35,25 @@ let value: GetVariantDetailsResponseBody = {
         slug: "third-eye-comics",
       },
     ],
-    creators: [
+    upc: "75960620863700211",
+    isbn: "9781534399921",
+    sku: "SAGA-1-B",
+    lunarCode: "0525IM0001",
+    universalCode: "UC12345",
+    diamondCode: "MAY250001",
+    printing: 2,
+    comicEvents: [
       {
-        id: 101,
-        name: "J. Scott Campbell",
-        slug: "j-scott-campbell",
-        photoUrl: "https://...-profile_md.webp",
-        role: "Cover Artist",
-        isUncredited: true,
+        id: 7,
+        name: "San Diego Comic-Con",
+        slug: "sdcc",
+        type: "exclusive",
+        label: "San Diego Comic-Con exclusive",
+        printRun: 500,
+        notes: "Limited to 500 copies",
       },
     ],
+    creators: [],
     variantNameI18n: {
       "ja": {
         value: "講談社",

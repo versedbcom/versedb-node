@@ -207,6 +207,124 @@ export type GetIssueDetailsAvailability = {
   verifiedAt: string | null;
 };
 
+export type CollectImages = {
+  thumb?: string | undefined;
+  coverSm?: string | undefined;
+  coverMd?: string | undefined;
+  coverLg?: string | undefined;
+};
+
+export type CollectNameI18n = {
+  value: string;
+  source: string;
+  reading?: string | undefined;
+  sort?: string | undefined;
+};
+
+export type CollectSeriesImages = {
+  coverSm?: string | undefined;
+  coverMd?: string | undefined;
+  coverLg?: string | undefined;
+};
+
+export type CollectSeries = {
+  id: number;
+  name: string | null;
+  slug: string | null;
+  startYear: number | null;
+  endYear: number | null;
+  volumeNumber: number | null;
+  publicationType: string | null;
+  format: string | null;
+  cachedIssuesCount: number | null;
+  coverUrl: string | null;
+  images: CollectSeriesImages | null;
+  publisherName: string | null;
+};
+
+export type Collect = {
+  id: number;
+  slug: string | null;
+  seriesId: number | null;
+  issueNumber: string | null;
+  name: string | null;
+  coverDate: string | null;
+  releaseDate: string | null;
+  focDate: string | null;
+  isUnreleased: boolean;
+  coverUrl: string | null;
+  images: CollectImages | null;
+  isReprint: boolean;
+  contentRatingLabel: string | null;
+  minAge: number | null;
+  isNsfw: boolean;
+  averageRating: number | null;
+  /**
+   * One name per language, keyed by BCP 47 tag.
+   */
+  nameI18n: { [k: string]: CollectNameI18n };
+  series?: CollectSeries | null | undefined;
+};
+
+export type CollectedInImages = {
+  thumb?: string | undefined;
+  coverSm?: string | undefined;
+  coverMd?: string | undefined;
+  coverLg?: string | undefined;
+};
+
+export type CollectedInNameI18n = {
+  value: string;
+  source: string;
+  reading?: string | undefined;
+  sort?: string | undefined;
+};
+
+export type CollectedInSeriesImages = {
+  coverSm?: string | undefined;
+  coverMd?: string | undefined;
+  coverLg?: string | undefined;
+};
+
+export type CollectedInSeries = {
+  id: number;
+  name: string | null;
+  slug: string | null;
+  startYear: number | null;
+  endYear: number | null;
+  volumeNumber: number | null;
+  publicationType: string | null;
+  format: string | null;
+  cachedIssuesCount: number | null;
+  coverUrl: string | null;
+  images: CollectedInSeriesImages | null;
+  publisherName: string | null;
+};
+
+export type CollectedIn = {
+  id: number;
+  slug: string | null;
+  seriesId: number | null;
+  issueNumber: string | null;
+  name: string | null;
+  coverDate: string | null;
+  releaseDate: string | null;
+  focDate: string | null;
+  isUnreleased: boolean;
+  coverUrl: string | null;
+  images: CollectedInImages | null;
+  isReprint: boolean;
+  contentRatingLabel: string | null;
+  minAge: number | null;
+  isNsfw: boolean;
+  averageRating: number | null;
+  /**
+   * One name per language, keyed by BCP 47 tag.
+   */
+  nameI18n: { [k: string]: CollectedInNameI18n };
+  series?: CollectedInSeries | null | undefined;
+};
+
 export type GetIssueDetailsNameI18n = {
   value: string;
   source: string;
@@ -265,6 +383,14 @@ export type GetIssueDetailsData = {
   comicEvents: Array<GetIssueDetailsComicEvent>;
   keyIssueReasons: Array<GetIssueDetailsKeyIssueReason>;
   availabilities: Array<GetIssueDetailsAvailability>;
+  /**
+   * The issues this one collects, for a trade paperback, hardcover or omnibus: in the order the edition prints them, each with its series. At most 500. Empty for an issue that collects none.
+   */
+  collects: Array<Collect>;
+  /**
+   * The collected editions that reprint this issue, oldest release first, each with its series. At most 500.
+   */
+  collectedIn: Array<CollectedIn>;
   /**
    * One name per language, keyed by BCP 47 tag.
    */
@@ -985,6 +1111,386 @@ export function getIssueDetailsAvailabilityFromJSON(
 }
 
 /** @internal */
+export const CollectImages$inboundSchema: z.ZodMiniType<
+  CollectImages,
+  unknown
+> = /* @__PURE__ */ lazySchema$(() =>
+  z.pipe(
+    z.object({
+      thumb: types.optional(types.string()),
+      cover_sm: types.optional(types.string()),
+      cover_md: types.optional(types.string()),
+      cover_lg: types.optional(types.string()),
+    }),
+    z.transform((v) => {
+      return remap$(v, {
+        "cover_sm": "coverSm",
+        "cover_md": "coverMd",
+        "cover_lg": "coverLg",
+      });
+    }),
+  )
+);
+
+export function collectImagesFromJSON(
+  jsonString: string,
+): SafeParseResult<CollectImages, SDKValidationError> {
+  return safeParse(
+    jsonString,
+    (x) => CollectImages$inboundSchema.parse(JSON.parse(x)),
+    `Failed to parse 'CollectImages' from JSON`,
+  );
+}
+
+/** @internal */
+export const CollectNameI18n$inboundSchema: z.ZodMiniType<
+  CollectNameI18n,
+  unknown
+> = /* @__PURE__ */ lazySchema$(() =>
+  z.object({
+    value: types.string(),
+    source: types.string(),
+    reading: types.optional(types.string()),
+    sort: types.optional(types.string()),
+  })
+);
+
+export function collectNameI18nFromJSON(
+  jsonString: string,
+): SafeParseResult<CollectNameI18n, SDKValidationError> {
+  return safeParse(
+    jsonString,
+    (x) => CollectNameI18n$inboundSchema.parse(JSON.parse(x)),
+    `Failed to parse 'CollectNameI18n' from JSON`,
+  );
+}
+
+/** @internal */
+export const CollectSeriesImages$inboundSchema: z.ZodMiniType<
+  CollectSeriesImages,
+  unknown
+> = /* @__PURE__ */ lazySchema$(() =>
+  z.pipe(
+    z.object({
+      cover_sm: types.optional(types.string()),
+      cover_md: types.optional(types.string()),
+      cover_lg: types.optional(types.string()),
+    }),
+    z.transform((v) => {
+      return remap$(v, {
+        "cover_sm": "coverSm",
+        "cover_md": "coverMd",
+        "cover_lg": "coverLg",
+      });
+    }),
+  )
+);
+
+export function collectSeriesImagesFromJSON(
+  jsonString: string,
+): SafeParseResult<CollectSeriesImages, SDKValidationError> {
+  return safeParse(
+    jsonString,
+    (x) => CollectSeriesImages$inboundSchema.parse(JSON.parse(x)),
+    `Failed to parse 'CollectSeriesImages' from JSON`,
+  );
+}
+
+/** @internal */
+export const CollectSeries$inboundSchema: z.ZodMiniType<
+  CollectSeries,
+  unknown
+> = /* @__PURE__ */ lazySchema$(() =>
+  z.pipe(
+    z.object({
+      id: types.number(),
+      name: types.nullable(types.string()),
+      slug: types.nullable(types.string()),
+      start_year: types.nullable(types.number()),
+      end_year: types.nullable(types.number()),
+      volume_number: types.nullable(types.number()),
+      publication_type: types.nullable(types.string()),
+      format: types.nullable(types.string()),
+      cached_issues_count: types.nullable(types.number()),
+      cover_url: types.nullable(types.string()),
+      images: types.nullable(z.lazy(() => CollectSeriesImages$inboundSchema)),
+      publisher_name: types.nullable(types.string()),
+    }),
+    z.transform((v) => {
+      return remap$(v, {
+        "start_year": "startYear",
+        "end_year": "endYear",
+        "volume_number": "volumeNumber",
+        "publication_type": "publicationType",
+        "cached_issues_count": "cachedIssuesCount",
+        "cover_url": "coverUrl",
+        "publisher_name": "publisherName",
+      });
+    }),
+  )
+);
+
+export function collectSeriesFromJSON(
+  jsonString: string,
+): SafeParseResult<CollectSeries, SDKValidationError> {
+  return safeParse(
+    jsonString,
+    (x) => CollectSeries$inboundSchema.parse(JSON.parse(x)),
+    `Failed to parse 'CollectSeries' from JSON`,
+  );
+}
+
+/** @internal */
+export const Collect$inboundSchema: z.ZodMiniType<Collect, unknown> =
+  /* @__PURE__ */ lazySchema$(() =>
+    z.pipe(
+      z.object({
+        id: types.number(),
+        slug: types.nullable(types.string()),
+        series_id: types.nullable(types.number()),
+        issue_number: types.nullable(types.string()),
+        name: types.nullable(types.string()),
+        cover_date: types.nullable(types.string()),
+        release_date: types.nullable(types.string()),
+        foc_date: types.nullable(types.string()),
+        is_unreleased: types.boolean(),
+        cover_url: types.nullable(types.string()),
+        images: types.nullable(z.lazy(() => CollectImages$inboundSchema)),
+        is_reprint: types.boolean(),
+        content_rating_label: types.nullable(types.string()),
+        min_age: types.nullable(types.number()),
+        is_nsfw: types.boolean(),
+        average_rating: types.nullable(types.number()),
+        name_i18n: z.record(
+          z.string(),
+          z.lazy(() => CollectNameI18n$inboundSchema),
+        ),
+        series: z.optional(
+          z.nullable(z.lazy(() => CollectSeries$inboundSchema)),
+        ),
+      }),
+      z.transform((v) => {
+        return remap$(v, {
+          "series_id": "seriesId",
+          "issue_number": "issueNumber",
+          "cover_date": "coverDate",
+          "release_date": "releaseDate",
+          "foc_date": "focDate",
+          "is_unreleased": "isUnreleased",
+          "cover_url": "coverUrl",
+          "is_reprint": "isReprint",
+          "content_rating_label": "contentRatingLabel",
+          "min_age": "minAge",
+          "is_nsfw": "isNsfw",
+          "average_rating": "averageRating",
+          "name_i18n": "nameI18n",
+        });
+      }),
+    )
+  );
+
+export function collectFromJSON(
+  jsonString: string,
+): SafeParseResult<Collect, SDKValidationError> {
+  return safeParse(
+    jsonString,
+    (x) => Collect$inboundSchema.parse(JSON.parse(x)),
+    `Failed to parse 'Collect' from JSON`,
+  );
+}
+
+/** @internal */
+export const CollectedInImages$inboundSchema: z.ZodMiniType<
+  CollectedInImages,
+  unknown
+> = /* @__PURE__ */ lazySchema$(() =>
+  z.pipe(
+    z.object({
+      thumb: types.optional(types.string()),
+      cover_sm: types.optional(types.string()),
+      cover_md: types.optional(types.string()),
+      cover_lg: types.optional(types.string()),
+    }),
+    z.transform((v) => {
+      return remap$(v, {
+        "cover_sm": "coverSm",
+        "cover_md": "coverMd",
+        "cover_lg": "coverLg",
+      });
+    }),
+  )
+);
+
+export function collectedInImagesFromJSON(
+  jsonString: string,
+): SafeParseResult<CollectedInImages, SDKValidationError> {
+  return safeParse(
+    jsonString,
+    (x) => CollectedInImages$inboundSchema.parse(JSON.parse(x)),
+    `Failed to parse 'CollectedInImages' from JSON`,
+  );
+}
+
+/** @internal */
+export const CollectedInNameI18n$inboundSchema: z.ZodMiniType<
+  CollectedInNameI18n,
+  unknown
+> = /* @__PURE__ */ lazySchema$(() =>
+  z.object({
+    value: types.string(),
+    source: types.string(),
+    reading: types.optional(types.string()),
+    sort: types.optional(types.string()),
+  })
+);
+
+export function collectedInNameI18nFromJSON(
+  jsonString: string,
+): SafeParseResult<CollectedInNameI18n, SDKValidationError> {
+  return safeParse(
+    jsonString,
+    (x) => CollectedInNameI18n$inboundSchema.parse(JSON.parse(x)),
+    `Failed to parse 'CollectedInNameI18n' from JSON`,
+  );
+}
+
+/** @internal */
+export const CollectedInSeriesImages$inboundSchema: z.ZodMiniType<
+  CollectedInSeriesImages,
+  unknown
+> = /* @__PURE__ */ lazySchema$(() =>
+  z.pipe(
+    z.object({
+      cover_sm: types.optional(types.string()),
+      cover_md: types.optional(types.string()),
+      cover_lg: types.optional(types.string()),
+    }),
+    z.transform((v) => {
+      return remap$(v, {
+        "cover_sm": "coverSm",
+        "cover_md": "coverMd",
+        "cover_lg": "coverLg",
+      });
+    }),
+  )
+);
+
+export function collectedInSeriesImagesFromJSON(
+  jsonString: string,
+): SafeParseResult<CollectedInSeriesImages, SDKValidationError> {
+  return safeParse(
+    jsonString,
+    (x) => CollectedInSeriesImages$inboundSchema.parse(JSON.parse(x)),
+    `Failed to parse 'CollectedInSeriesImages' from JSON`,
+  );
+}
+
+/** @internal */
+export const CollectedInSeries$inboundSchema: z.ZodMiniType<
+  CollectedInSeries,
+  unknown
+> = /* @__PURE__ */ lazySchema$(() =>
+  z.pipe(
+    z.object({
+      id: types.number(),
+      name: types.nullable(types.string()),
+      slug: types.nullable(types.string()),
+      start_year: types.nullable(types.number()),
+      end_year: types.nullable(types.number()),
+      volume_number: types.nullable(types.number()),
+      publication_type: types.nullable(types.string()),
+      format: types.nullable(types.string()),
+      cached_issues_count: types.nullable(types.number()),
+      cover_url: types.nullable(types.string()),
+      images: types.nullable(
+        z.lazy(() => CollectedInSeriesImages$inboundSchema),
+      ),
+      publisher_name: types.nullable(types.string()),
+    }),
+    z.transform((v) => {
+      return remap$(v, {
+        "start_year": "startYear",
+        "end_year": "endYear",
+        "volume_number": "volumeNumber",
+        "publication_type": "publicationType",
+        "cached_issues_count": "cachedIssuesCount",
+        "cover_url": "coverUrl",
+        "publisher_name": "publisherName",
+      });
+    }),
+  )
+);
+
+export function collectedInSeriesFromJSON(
+  jsonString: string,
+): SafeParseResult<CollectedInSeries, SDKValidationError> {
+  return safeParse(
+    jsonString,
+    (x) => CollectedInSeries$inboundSchema.parse(JSON.parse(x)),
+    `Failed to parse 'CollectedInSeries' from JSON`,
+  );
+}
+
+/** @internal */
+export const CollectedIn$inboundSchema: z.ZodMiniType<CollectedIn, unknown> =
+  /* @__PURE__ */ lazySchema$(() =>
+    z.pipe(
+      z.object({
+        id: types.number(),
+        slug: types.nullable(types.string()),
+        series_id: types.nullable(types.number()),
+        issue_number: types.nullable(types.string()),
+        name: types.nullable(types.string()),
+        cover_date: types.nullable(types.string()),
+        release_date: types.nullable(types.string()),
+        foc_date: types.nullable(types.string()),
+        is_unreleased: types.boolean(),
+        cover_url: types.nullable(types.string()),
+        images: types.nullable(z.lazy(() => CollectedInImages$inboundSchema)),
+        is_reprint: types.boolean(),
+        content_rating_label: types.nullable(types.string()),
+        min_age: types.nullable(types.number()),
+        is_nsfw: types.boolean(),
+        average_rating: types.nullable(types.number()),
+        name_i18n: z.record(
+          z.string(),
+          z.lazy(() => CollectedInNameI18n$inboundSchema),
+        ),
+        series: z.optional(
+          z.nullable(z.lazy(() => CollectedInSeries$inboundSchema)),
+        ),
+      }),
+      z.transform((v) => {
+        return remap$(v, {
+          "series_id": "seriesId",
+          "issue_number": "issueNumber",
+          "cover_date": "coverDate",
+          "release_date": "releaseDate",
+          "foc_date": "focDate",
+          "is_unreleased": "isUnreleased",
+          "cover_url": "coverUrl",
+          "is_reprint": "isReprint",
+          "content_rating_label": "contentRatingLabel",
+          "min_age": "minAge",
+          "is_nsfw": "isNsfw",
+          "average_rating": "averageRating",
+          "name_i18n": "nameI18n",
+        });
+      }),
+    )
+  );
+
+export function collectedInFromJSON(
+  jsonString: string,
+): SafeParseResult<CollectedIn, SDKValidationError> {
+  return safeParse(
+    jsonString,
+    (x) => CollectedIn$inboundSchema.parse(JSON.parse(x)),
+    `Failed to parse 'CollectedIn' from JSON`,
+  );
+}
+
+/** @internal */
 export const GetIssueDetailsNameI18n$inboundSchema: z.ZodMiniType<
   GetIssueDetailsNameI18n,
   unknown
@@ -1074,6 +1580,8 @@ export const GetIssueDetailsData$inboundSchema: z.ZodMiniType<
       availabilities: z.array(
         z.lazy(() => GetIssueDetailsAvailability$inboundSchema),
       ),
+      collects: z.array(z.lazy(() => Collect$inboundSchema)),
+      collected_in: z.array(z.lazy(() => CollectedIn$inboundSchema)),
       name_i18n: z.record(
         z.string(),
         z.lazy(() => GetIssueDetailsNameI18n$inboundSchema),
@@ -1109,6 +1617,7 @@ export const GetIssueDetailsData$inboundSchema: z.ZodMiniType<
         "story_arcs": "storyArcs",
         "comic_events": "comicEvents",
         "key_issue_reasons": "keyIssueReasons",
+        "collected_in": "collectedIn",
         "name_i18n": "nameI18n",
       });
     }),

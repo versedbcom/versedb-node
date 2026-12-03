@@ -15,6 +15,7 @@ import { Imprints } from "./imprints.lazy.js";
 import { Issues } from "./issues.lazy.js";
 import { KeyIssueReasons } from "./key-issue-reasons.lazy.js";
 import { Lists } from "./lists.lazy.js";
+import { MarketData } from "./market-data.lazy.js";
 import { Podcasts } from "./podcasts.lazy.js";
 import { Publishers } from "./publishers.lazy.js";
 import { Reading } from "./reading.lazy.js";
@@ -119,6 +120,11 @@ export class VerseDB extends ClientSDK {
   private _discovery?: Discovery;
   get discovery(): Discovery {
     return (this._discovery ??= new Discovery(this._options));
+  }
+
+  private _marketData?: MarketData;
+  get marketData(): MarketData {
+    return (this._marketData ??= new MarketData(this._options));
   }
 
   private _coverLookup?: CoverLookup;

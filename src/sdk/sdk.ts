@@ -15,6 +15,7 @@ import { Imprints } from "./imprints.js";
 import { Issues } from "./issues.js";
 import { KeyIssueReasons } from "./key-issue-reasons.js";
 import { Lists } from "./lists.js";
+import { MarketData } from "./market-data.js";
 import { Podcasts } from "./podcasts.js";
 import { Publishers } from "./publishers.js";
 import { Reading } from "./reading.js";
@@ -119,6 +120,11 @@ export class VerseDB extends ClientSDK {
   private _discovery?: Discovery;
   get discovery(): Discovery {
     return (this._discovery ??= new Discovery(this._options));
+  }
+
+  private _marketData?: MarketData;
+  get marketData(): MarketData {
+    return (this._marketData ??= new MarketData(this._options));
   }
 
   private _coverLookup?: CoverLookup;

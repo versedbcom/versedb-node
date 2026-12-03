@@ -178,6 +178,8 @@ let value: GetIssueDetailsResponse = {
       ],
       keyIssueReasons: [],
       availabilities: [],
+      collects: [],
+      collectedIn: [],
       nameI18n: {
         "ja": {
           value: "講談社",

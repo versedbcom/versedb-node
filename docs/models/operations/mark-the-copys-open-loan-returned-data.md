@@ -76,51 +76,13 @@ let value: MarkTheCopysOpenLoanReturnedData = {
   forTrade: true,
   soldAt: "2024-01-15T00:00:00.000000Z",
   priceSold: "150.00",
-  isPublic: null,
+  isPublic: true,
   coverScanUrl: "https://...-cover_md.webp",
   coverScanUrlLg: "https://...-cover_lg.webp",
   coverScanUploadedAt: "2024-01-15T10:30:00.000000Z",
   createdAt: "2024-01-15T10:30:00.000000Z",
   updatedAt: "2024-01-15T10:30:00.000000Z",
-  collectable: {
-    id: 5432,
-    slug: "amazing-spider-man-1",
-    seriesId: 123,
-    issueNumber: "1",
-    name: "The Chameleon Strikes!",
-    coverDate: "2018-09-01",
-    releaseDate: "2018-07-11",
-    focDate: "2018-06-18",
-    isUnreleased: true,
-    coverUrl: "https://...-cover_lg.webp",
-    images: null,
-    isReprint: false,
-    contentRatingLabel: "Teen",
-    minAge: 13,
-    isNsfw: true,
-    averageRating: 4.5,
-    nameI18n: {
-      "en": "Library One",
-    },
-    series: {
-      id: 123,
-      name: "The Amazing Spider-Man",
-      slug: "the-amazing-spider-man-2018",
-      startYear: 2018,
-      endYear: 2022,
-      volumeNumber: 5,
-      publicationType: "regular_series",
-      format: "Standard",
-      cachedIssuesCount: 93,
-      coverUrl: "https://...-cover_lg.webp",
-      images: {
-        coverSm: "https://...-cover_sm.webp",
-        coverMd: "https://...-cover_md.webp",
-        coverLg: "https://...-cover_lg.webp",
-      },
-      publisherName: "Marvel",
-    },
-  },
+  collectable: null,
 };
 ```
 
@@ -174,7 +136,7 @@ let value: MarkTheCopysOpenLoanReturnedData = {
 | `forTrade`                                                                                                                                                                                                          | *boolean*                                                                                                                                                                                                           | :heavy_check_mark:                                                                                                                                                                                                  | N/A                                                                                                                                                                                                                 |                                                                                                                                                                                                                     |
 | `soldAt`                                                                                                                                                                                                            | *string*                                                                                                                                                                                                            | :heavy_minus_sign:                                                                                                                                                                                                  | Left out for a `read:showcase` token.                                                                                                                                                                               | 2024-01-15T00:00:00.000000Z                                                                                                                                                                                         |
 | `priceSold`                                                                                                                                                                                                         | *string*                                                                                                                                                                                                            | :heavy_minus_sign:                                                                                                                                                                                                  | Left out for a `read:showcase` token.                                                                                                                                                                               | 150.00                                                                                                                                                                                                              |
-| `isPublic`                                                                                                                                                                                                          | *boolean*                                                                                                                                                                                                           | :heavy_check_mark:                                                                                                                                                                                                  | N/A                                                                                                                                                                                                                 |                                                                                                                                                                                                                     |
+| ~~`isPublic`~~                                                                                                                                                                                                      | *boolean*                                                                                                                                                                                                           | :heavy_check_mark:                                                                                                                                                                                                  | :warning: **DEPRECATED**: This will be removed in a future release, please migrate away from it as soon as possible.<br/><br/>Always true.                                                                          | true                                                                                                                                                                                                                |
 | `coverScanUrl`                                                                                                                                                                                                      | *string*                                                                                                                                                                                                            | :heavy_check_mark:                                                                                                                                                                                                  | N/A                                                                                                                                                                                                                 | https://...-cover_md.webp                                                                                                                                                                                           |
 | `coverScanUrlLg`                                                                                                                                                                                                    | *string*                                                                                                                                                                                                            | :heavy_check_mark:                                                                                                                                                                                                  | N/A                                                                                                                                                                                                                 | https://...-cover_lg.webp                                                                                                                                                                                           |
 | `coverScanUploadedAt`                                                                                                                                                                                               | *string*                                                                                                                                                                                                            | :heavy_check_mark:                                                                                                                                                                                                  | N/A                                                                                                                                                                                                                 | 2024-01-15T10:30:00.000000Z                                                                                                                                                                                         |

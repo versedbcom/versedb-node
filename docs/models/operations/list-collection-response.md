@@ -6,7 +6,11 @@
 import { ListCollectionResponse } from "@versedbcom/sdk/models/operations";
 
 let value: ListCollectionResponse = {
-  headers: {},
+  headers: {
+    "key": [
+      "<value 1>",
+    ],
+  },
   result: {
     data: [
       {
@@ -99,7 +103,7 @@ let value: ListCollectionResponse = {
           isReprint: true,
           contentRatingLabel: "Teen",
           minAge: 13,
-          isNsfw: true,
+          isNsfw: false,
           averageRating: 4.5,
           nameI18n: {
             "ja": {

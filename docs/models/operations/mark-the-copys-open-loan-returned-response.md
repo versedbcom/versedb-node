@@ -102,7 +102,12 @@ let value: MarkTheCopysOpenLoanReturnedResponse = {
         focDate: "2018-06-18",
         isUnreleased: true,
         coverUrl: "https://...-cover_lg.webp",
-        images: null,
+        images: {
+          thumb: "https://...-thumb.webp",
+          coverSm: "https://...-cover_sm.webp",
+          coverMd: "https://...-cover_md.webp",
+          coverLg: "https://...-cover_lg.webp",
+        },
         isReprint: false,
         contentRatingLabel: "Teen",
         minAge: 13,

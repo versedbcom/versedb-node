@@ -94,7 +94,7 @@ let value: AddIssueToCollectionResponseBody = {
       coverDate: "2018-09-01",
       releaseDate: "2018-07-11",
       focDate: "2018-06-18",
-      isUnreleased: false,
+      isUnreleased: true,
       coverUrl: "https://...-cover_lg.webp",
       images: {
         thumb: "https://...-thumb.webp",
@@ -105,7 +105,7 @@ let value: AddIssueToCollectionResponseBody = {
       isReprint: false,
       contentRatingLabel: "Teen",
       minAge: 13,
-      isNsfw: false,
+      isNsfw: true,
       averageRating: 4.5,
       nameI18n: {
         "en": "Library One",
