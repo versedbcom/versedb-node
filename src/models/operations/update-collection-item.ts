@@ -154,12 +154,6 @@ export type UpdateCollectionItemRequestBody = {
    */
   forTrade?: boolean | undefined;
   /**
-   * Always true; ignored on input.
-   *
-   * @deprecated field: This will be removed in a future release, please migrate away from it as soon as possible.
-   */
-  isPublic?: boolean | undefined;
-  /**
    * Whether the issue has been read.
    */
   isRead?: boolean | undefined;
@@ -433,12 +427,6 @@ export type UpdateCollectionItemData = {
    * Left out for a `read:showcase` token.
    */
   priceSold?: string | null | undefined;
-  /**
-   * Always true.
-   *
-   * @deprecated field: This will be removed in a future release, please migrate away from it as soon as possible.
-   */
-  isPublic: boolean;
   coverScanUrl: string | null;
   coverScanUrlLg: string | null;
   coverScanUploadedAt: string | null;
@@ -499,7 +487,6 @@ export type UpdateCollectionItemRequestBody$Outbound = {
   sold_at?: string | null | undefined;
   price_sold?: number | null | undefined;
   for_trade?: boolean | undefined;
-  is_public?: boolean | undefined;
   is_read?: boolean | undefined;
   read_at?: string | null | undefined;
   read_undated?: boolean | undefined;
@@ -547,7 +534,6 @@ export const UpdateCollectionItemRequestBody$outboundSchema: z.ZodMiniType<
       soldAt: z.optional(z.nullable(z.string())),
       priceSold: z.optional(z.nullable(z.number())),
       forTrade: z.optional(z.boolean()),
-      isPublic: z.optional(z.boolean()),
       isRead: z.optional(z.boolean()),
       readAt: z.optional(z.nullable(z.string())),
       readUndated: z.optional(z.boolean()),
@@ -583,7 +569,6 @@ export const UpdateCollectionItemRequestBody$outboundSchema: z.ZodMiniType<
         soldAt: "sold_at",
         priceSold: "price_sold",
         forTrade: "for_trade",
-        isPublic: "is_public",
         isRead: "is_read",
         readAt: "read_at",
         readUndated: "read_undated",
@@ -1042,7 +1027,6 @@ export const UpdateCollectionItemData$inboundSchema: z.ZodMiniType<
       for_trade: types.nullable(types.boolean()),
       sold_at: z.optional(z.nullable(types.string())),
       price_sold: z.optional(z.nullable(types.string())),
-      is_public: types.boolean(),
       cover_scan_url: types.nullable(types.string()),
       cover_scan_url_lg: types.nullable(types.string()),
       cover_scan_uploaded_at: types.nullable(types.string()),
@@ -1091,7 +1075,6 @@ export const UpdateCollectionItemData$inboundSchema: z.ZodMiniType<
         "for_trade": "forTrade",
         "sold_at": "soldAt",
         "price_sold": "priceSold",
-        "is_public": "isPublic",
         "cover_scan_url": "coverScanUrl",
         "cover_scan_url_lg": "coverScanUrlLg",
         "cover_scan_uploaded_at": "coverScanUploadedAt",

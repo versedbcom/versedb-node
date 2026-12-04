@@ -96,7 +96,6 @@ let value: CheckIssueInCollectionResponseBody = {
     forTrade: true,
     soldAt: "2024-01-15T00:00:00.000000Z",
     priceSold: "150.00",
-    isPublic: true,
     coverScanUrl: "https://...-cover_md.webp",
     coverScanUrlLg: "https://...-cover_lg.webp",
     coverScanUploadedAt: "2024-01-15T10:30:00.000000Z",

@@ -326,12 +326,6 @@ export type ListCollectionData = {
    * Left out for a `read:showcase` token.
    */
   priceSold?: string | null | undefined;
-  /**
-   * Always true.
-   *
-   * @deprecated field: This will be removed in a future release, please migrate away from it as soon as possible.
-   */
-  isPublic: boolean;
   coverScanUrl: string | null;
   coverScanUrlLg: string | null;
   coverScanUploadedAt: string | null;
@@ -847,7 +841,6 @@ export const ListCollectionData$inboundSchema: z.ZodMiniType<
       for_trade: types.nullable(types.boolean()),
       sold_at: z.optional(z.nullable(types.string())),
       price_sold: z.optional(z.nullable(types.string())),
-      is_public: types.boolean(),
       cover_scan_url: types.nullable(types.string()),
       cover_scan_url_lg: types.nullable(types.string()),
       cover_scan_uploaded_at: types.nullable(types.string()),
@@ -896,7 +889,6 @@ export const ListCollectionData$inboundSchema: z.ZodMiniType<
         "for_trade": "forTrade",
         "sold_at": "soldAt",
         "price_sold": "priceSold",
-        "is_public": "isPublic",
         "cover_scan_url": "coverScanUrl",
         "cover_scan_url_lg": "coverScanUrlLg",
         "cover_scan_uploaded_at": "coverScanUploadedAt",

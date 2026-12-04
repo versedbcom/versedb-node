@@ -1,19 +1,19 @@
 lockVersion: 2.0.0
 id: d54ae284-e171-41f5-99d0-d4027d6f02b4
 management:
-  docChecksum: ce97864b733f6898daf0d76141ef2131
+  docChecksum: d9ee3460470ac0ac04e5a52647b8d4dd
   docVersion: 1.0.0
   speakeasyVersion: 1.813.4
   generationVersion: 2.969.7
-  releaseVersion: 3.0.29
-  configChecksum: 39fe44cbc61b495897f0aea3f081a058
+  releaseVersion: 3.0.30
+  configChecksum: 419d800a6edf197f420f0bc02ee8f812
   repoURL: https://github.com/versedbcom/versedb-node.git
   installationURL: https://github.com/versedbcom/versedb-node
   published: true
 persistentEdits:
-  generation_id: 8168c9b8-cd20-4e16-8150-ab52a2fdff24
-  pristine_commit_hash: 41a1c0d4f74513aaebbab4de2f197ce75c55ca66
-  pristine_tree_hash: d4e547b9b5a23aebac40d96e9acbcebf08c7a466
+  generation_id: 9f2e53c0-9b4c-45f9-ae45-b969880f3d75
+  pristine_commit_hash: 5c1a0b94118c99711cc8aeaad41b7c08a11f80ed
+  pristine_tree_hash: 6a7d9121d9d5b7cf42e22577cc8f1eb3dcfc940d
 features:
   typescript:
     additionalDependencies: 0.1.0
@@ -967,8 +967,8 @@ trackedFiles:
     pristine_git_object: 7bcb50a8654671b8becf9983f148054553ac491f
   docs/models/operations/add-issue-to-collection-data.md:
     id: 9244629a132b
-    last_write_checksum: sha1:f22471a5c512ee199478cf556001d4b9ea3bc6e6
-    pristine_git_object: a3fc2cee362118a6cefe5e0f9b645488ead2e6e5
+    last_write_checksum: sha1:7d5d9c3ab14af700dd17de5f2fe4aa32f8765173
+    pristine_git_object: c582332b4f164b7601f9e2d67c67ff3d8f2b145c
   docs/models/operations/add-issue-to-collection-images.md:
     id: a09416112bff
     last_write_checksum: sha1:58a698b02c0fa440e8e370bae5c99d11fdb703a3
@@ -983,20 +983,20 @@ trackedFiles:
     pristine_git_object: 86062e1218956dc596ef3a43ed9c976fc95f4693
   docs/models/operations/add-issue-to-collection-request-body.md:
     id: cda87fdeb470
-    last_write_checksum: sha1:c1025a54a1fb1d3f7ce9cb8605223db3eaf22122
-    pristine_git_object: 40c580429b83b3321730fc64306bc77ff626ad13
+    last_write_checksum: sha1:fcd0af33389f6209d17f35edb519a2bbbc368e24
+    pristine_git_object: d74ddca5d867226a836a767499f76b4db4cd15a8
   docs/models/operations/add-issue-to-collection-request.md:
     id: f0e8a6aa88d5
     last_write_checksum: sha1:a06ab47096a1f50403c886e700ebbb9a19d4ef0e
     pristine_git_object: d522bc3c42a697b23021364e8aab4da36c243a16
   docs/models/operations/add-issue-to-collection-response-body.md:
     id: 14a25f50daf3
-    last_write_checksum: sha1:a246b2ffa1c9efa86e4dcfc43dfc80c5fb0900ac
-    pristine_git_object: afa03ba02f912738849c76d6a150130883c0a5d3
+    last_write_checksum: sha1:ef526d9ee4ed2fb31e508f4f70d862937e3f1ce8
+    pristine_git_object: ffb70badffec61429436973f8699189fc67e1eeb
   docs/models/operations/add-issue-to-collection-response.md:
     id: c1fa1277be87
-    last_write_checksum: sha1:245903adba3aadd0fe6407ea91980533b18baf6c
-    pristine_git_object: 9f3048cee85ccf0fb59d6b2cef8521e195961f8e
+    last_write_checksum: sha1:b247357016ccfcaf0c90b8714d7fef908289e98e
+    pristine_git_object: b789b162a427993575bbda70fecdb0e8ed8c94d3
   docs/models/operations/add-issue-to-collection-series-images.md:
     id: af8a923272c6
     last_write_checksum: sha1:3db7d48ec78a0328092ce6b67aea3266c4c96cde
@@ -1227,8 +1227,8 @@ trackedFiles:
     pristine_git_object: 1c62a4b4c723ac8c221bafa7c8bb1c565a009cb2
   docs/models/operations/check-issue-in-collection-data.md:
     id: ae8cd6695b07
-    last_write_checksum: sha1:bf643fd85e7ad4dc73e95702cebb56ea4bb66784
-    pristine_git_object: aa5f89cab4cac242c41ac92a8fb0756b7178b378
+    last_write_checksum: sha1:b2a4b8ea7e044981e8ae02b258664e20be6b1a0b
+    pristine_git_object: 6b665af77d17d112b2e43651c9fb52682bb93105
   docs/models/operations/check-issue-in-collection-images.md:
     id: 49ab9a7dac01
     last_write_checksum: sha1:17906c8b870303b17d91505cded6bdf41455a70c
@@ -1247,12 +1247,12 @@ trackedFiles:
     pristine_git_object: 831b68ed363f08018cfccd548b60e91fbff5f729
   docs/models/operations/check-issue-in-collection-response-body.md:
     id: b7d7bdd1bfd2
-    last_write_checksum: sha1:6ef4a7141ae37abf8a460d1346af19801cab7add
-    pristine_git_object: 0ec8ebeb1deee599b48949e9d78d676c038a1beb
+    last_write_checksum: sha1:766e07c098334d492d261964138db6ac17572f95
+    pristine_git_object: bf379ecddf78afba4f6b435aecf008acb855b859
   docs/models/operations/check-issue-in-collection-response.md:
     id: ab1d6d8678bb
-    last_write_checksum: sha1:2de4e2b0e04a9bf64e26c47911ca8f0f093d7dca
-    pristine_git_object: 2b515fd04ae9de668ab69962f7d83cf4cab7fae5
+    last_write_checksum: sha1:5ca99e9bacbc224eea43799084f82707128fb5f9
+    pristine_git_object: 9c044ae0da4ddb523d1f8956a8cf2e28e9eef21c
   docs/models/operations/check-issue-in-collection-series-images.md:
     id: c45923f46098
     last_write_checksum: sha1:0df881abe1ab8828af9c12879cffa01887b614cb
@@ -3127,8 +3127,8 @@ trackedFiles:
     pristine_git_object: 843134d30baaca5fb448c899d12d16f187296912
   docs/models/operations/lend-a-copy-out-data.md:
     id: 6f9836a69313
-    last_write_checksum: sha1:fb2b83659ca575b28ae01000e77c3fe9487ae0fa
-    pristine_git_object: ea99b7578dff88f0c711b3aed472f673a56ee09c
+    last_write_checksum: sha1:73890146dc5d4bd083df2f166a14196a91781b68
+    pristine_git_object: de1573205756e246d2a8a2da0528feead1d3b873
   docs/models/operations/lend-a-copy-out-images.md:
     id: 28a12136563b
     last_write_checksum: sha1:e0f0dc0e7a2c81455c3df240be2fd5629242bde9
@@ -3151,12 +3151,12 @@ trackedFiles:
     pristine_git_object: 4290ff4f896b72435ca8aa3eeecf21a25c6c370b
   docs/models/operations/lend-a-copy-out-response-body.md:
     id: ceac5f4b0e79
-    last_write_checksum: sha1:091f61dacf41dd1776579ba8a7a400a623a18a85
-    pristine_git_object: 2fcc499a08e634e8e9fdb6f1ca77c8dbb880601a
+    last_write_checksum: sha1:dcd1b4b73b633429a49d13f5664c2b233babc5b3
+    pristine_git_object: ee04e2909dbe5c710a0f3fc2843f7ed4da39b2aa
   docs/models/operations/lend-a-copy-out-response.md:
     id: 12c99e2dce5b
-    last_write_checksum: sha1:2b1263652f63ee375264824c665d28c12e8c4d1f
-    pristine_git_object: 3097c7da08fc8fdc6d1ed69b950fa83ebf381647
+    last_write_checksum: sha1:782b1f1619e7bbb819a2e63eb451c7a880812f9a
+    pristine_git_object: 3dfea5ea6ff230e764a0428aa8c102a7d741ade0
   docs/models/operations/lend-a-copy-out-series-images.md:
     id: 52f4516ad1a4
     last_write_checksum: sha1:fabd9401348444dc20ce9f2cfe2db7bb963c8070
@@ -3423,8 +3423,8 @@ trackedFiles:
     pristine_git_object: 1bab0b8f29ed571c0b7ed9c0cded498acf3b9eb0
   docs/models/operations/list-collection-data.md:
     id: eb09bf3bd4a0
-    last_write_checksum: sha1:0cbeafae76061c0ce4eff5991dfee3aade336f6e
-    pristine_git_object: 2036c6999eb38fbbf84bee19319fa9af755555cf
+    last_write_checksum: sha1:48fe83cc4c7bae4700b1b915114513b2dbe3a57c
+    pristine_git_object: c81bf79c7295adb9e5fb37df68b4e9c1f3c3ee2c
   docs/models/operations/list-collection-images.md:
     id: 053d7784ff9c
     last_write_checksum: sha1:871e895b0622109377f5ead9a7e682edbe3646bb
@@ -3463,8 +3463,8 @@ trackedFiles:
     pristine_git_object: 599891605b7c324e43808c39f45006fdfa4fb587
   docs/models/operations/list-collection-response.md:
     id: b8e5621d02ad
-    last_write_checksum: sha1:e3c9643c45097486eb7b565907aab0a934c6fbe1
-    pristine_git_object: 414959cacc6479ec31bed08c78e8f2e0626776bc
+    last_write_checksum: sha1:d4cd758a52f9c905f86d79335bd18cf4a0695c36
+    pristine_git_object: a21461bd1c3226046872e37282f715764de29e39
   docs/models/operations/list-collection-series-images.md:
     id: d4290a8405fc
     last_write_checksum: sha1:600f767a8a846741317c2a74d2fc85e4a12ba7ff
@@ -4379,8 +4379,8 @@ trackedFiles:
     pristine_git_object: 521c9aabf9d51954354c0e20944545c07ba4b74f
   docs/models/operations/mark-the-copys-open-loan-returned-data.md:
     id: 2c3342fb5eff
-    last_write_checksum: sha1:e54ec15826d5b68f16852c7792fff7a97ecff633
-    pristine_git_object: 6386ed31d4570aece68fe607075b5a1c8023181c
+    last_write_checksum: sha1:501aa1a589b9f8f59b77d00f8c3a7d358a187fdc
+    pristine_git_object: fd3f738c265bf1aa0c29497d26f4f70d76939236
   docs/models/operations/mark-the-copys-open-loan-returned-images.md:
     id: d5c2de7bbc21
     last_write_checksum: sha1:44cd8f80b45f8bacd0b6a92877211a269e9c3304
@@ -4403,12 +4403,12 @@ trackedFiles:
     pristine_git_object: d9d9db3da96cfcf724aefa3d80aef3e8a4060d7b
   docs/models/operations/mark-the-copys-open-loan-returned-response-body.md:
     id: acf10e79657d
-    last_write_checksum: sha1:4d1590d97059aacfe88864a034ca06fb9c717986
-    pristine_git_object: 555e859000745db232e263120e1f13042f731534
+    last_write_checksum: sha1:73fa0d817be8c184b4bf0028eaf3f7b32c726753
+    pristine_git_object: 62260e9e2a60f7587b635d48c3a93cfdf9c77694
   docs/models/operations/mark-the-copys-open-loan-returned-response.md:
     id: 289ea4ef6f5e
-    last_write_checksum: sha1:28c408bf1828dad86283001c1e0954ec8fdfab3b
-    pristine_git_object: 0c4e2de5f97b9e838dcdfc72452be28c449893a6
+    last_write_checksum: sha1:5def865653a56e3c86390f729d3521052411e28c
+    pristine_git_object: c4f17e66101f59e4989853ab539a9af183050769
   docs/models/operations/mark-the-copys-open-loan-returned-series-images.md:
     id: dca4b4c93f53
     last_write_checksum: sha1:fd5cde0a91c43498f74c300f9e4969ad597c6ee2
@@ -5055,8 +5055,8 @@ trackedFiles:
     pristine_git_object: f674399365e90eb2c5c81e2b665d465c887a8a05
   docs/models/operations/update-collection-item-data.md:
     id: 935db22e593b
-    last_write_checksum: sha1:8bb210bbe5cdf4c69eedd9af721301d7f0453b66
-    pristine_git_object: 6fab02de86373b9f3b33ce2f5db5015d185309d7
+    last_write_checksum: sha1:30021c1ca7591738806cf99cd23c10bf32eecb24
+    pristine_git_object: 4247277ea819e3f88b92d71fde2385fed5922016
   docs/models/operations/update-collection-item-images.md:
     id: dbc978a46b7a
     last_write_checksum: sha1:2c034fc4af4650d910c31aaca45501e76e0043d8
@@ -5071,20 +5071,20 @@ trackedFiles:
     pristine_git_object: a8228345bb63ee36254b0e5eb0792eebdcb89bee
   docs/models/operations/update-collection-item-request-body.md:
     id: 62d19fd2aeff
-    last_write_checksum: sha1:f937c69311a498da43dd5564d1e3a80ee86e6be5
-    pristine_git_object: 6901782111051d0f5d0fe418394223d07c3faf5f
+    last_write_checksum: sha1:71a8a810e000161c9f2d176758ac9d7638284311
+    pristine_git_object: 9c827105a032a4703e62ccda69fa6f2583568f02
   docs/models/operations/update-collection-item-request.md:
     id: a914844506b8
     last_write_checksum: sha1:1cd361f052f790da25ab7dc8e241e768eece08ab
     pristine_git_object: 33d7f64d8ae5c8fbe04d137ff7ed83310fce7d3c
   docs/models/operations/update-collection-item-response-body.md:
     id: fe26b1e13a40
-    last_write_checksum: sha1:8ded53fdcffb296861399bb361cc7a3ce4fea0c5
-    pristine_git_object: 3360f627dfea7e2faeccaf187617c9f28f8c4dbd
+    last_write_checksum: sha1:52dcb91682b1451623488fa934705d1369bc3be5
+    pristine_git_object: 60e54b7c3402f7837a490e8c5f56690c074bac28
   docs/models/operations/update-collection-item-response.md:
     id: a9bb52f58778
-    last_write_checksum: sha1:5b8c77c8e9b45215266e49cfc36543470df9c829
-    pristine_git_object: 3c18daab11a33d8468452d8f9767a4fc63fa4ead
+    last_write_checksum: sha1:ec3b92ea2ab3e5a35cb05ca6666af221fa7ee32c
+    pristine_git_object: 8556c3a993544df3d3b22ae8d731c17752a1cb6f
   docs/models/operations/update-collection-item-series-images.md:
     id: 6f6ddade9319
     last_write_checksum: sha1:be7cf2d1fd4519e89b4c644dcb49fad31d3508f0
@@ -5419,12 +5419,12 @@ trackedFiles:
     pristine_git_object: ecffeb89ec7a40b74d527168b2ecf23d81f8cc94
   jsr.json:
     id: 7f6ab7767282
-    last_write_checksum: sha1:055a09b19583758911ed6b7864712bf540a0c7b9
-    pristine_git_object: 8254c26b73ff1cc5abeb6cc6a8f0c1129a26c2c5
+    last_write_checksum: sha1:f321efda7f5ade96f1bfa2309c5667cf64df3d9b
+    pristine_git_object: 898f5e01796b001a7a0a258b6a8549e4bcec899a
   package.json:
     id: 7030d0b2f71b
-    last_write_checksum: sha1:37f63412f55c7c3d744044374e06939502634b0d
-    pristine_git_object: caafd3d30d404c1f0387d67bff45ba3dd6d9b1b5
+    last_write_checksum: sha1:294f9765870e0a56787ece4f4179b1dd68c55434
+    pristine_git_object: 6e54b62f19db252a6e4e65946b550fa75e263ffc
   src/core.ts:
     id: f431fdbcd144
     last_write_checksum: sha1:ad0063bee03825028052e52cef3fa240c6101bdf
@@ -5867,8 +5867,8 @@ trackedFiles:
     pristine_git_object: 44be0eae8246521b230e8e711a88eff738fc015d
   src/lib/config.ts:
     id: 320761608fb3
-    last_write_checksum: sha1:35c19178f79318841deb75d70266e19aa1765b36
-    pristine_git_object: f46bba0fe8c382c7e9181cc85e0f9a88ca73513e
+    last_write_checksum: sha1:7de99f9305c01c19759552c18a765f7c40ed6589
+    pristine_git_object: 4f957631635d5dd2a0c07534fb65cf3508bd8fe6
   src/lib/encodings.ts:
     id: 3bd8ead98afd
     last_write_checksum: sha1:d49408b88c0328b6ff59dc02466fc956dfd3c706
@@ -6367,8 +6367,8 @@ trackedFiles:
     pristine_git_object: 2edb51c4860cdd2d34f0e40b67aa4d2aed7af6af
   src/models/operations/add-issue-to-collection.ts:
     id: 74347025b887
-    last_write_checksum: sha1:b61f66c8fc108f64f0621ab63bb3c8e5d475e309
-    pristine_git_object: c1768b2e8fbf8562281f68da86cb8bdcb9d95a42
+    last_write_checksum: sha1:d921afb00ef6537320a4cd787b887715926775a5
+    pristine_git_object: 6b40367d1227f6b65f5227d613584c3d425af0b1
   src/models/operations/add-item-to-list.ts:
     id: fbd5a14d7b7e
     last_write_checksum: sha1:5ee8fb3e2e34f167f498ef7fd3c657a5a90c4761
@@ -6395,8 +6395,8 @@ trackedFiles:
     pristine_git_object: 38fea4abebd1427191b0bd54792200f2576c3477
   src/models/operations/check-issue-in-collection.ts:
     id: 97e93505da80
-    last_write_checksum: sha1:e50411ad7fe16ec2eb569cfb9653808f5b8bb566
-    pristine_git_object: c6f9bb71716b820e12b4a8522e268e45eead93b9
+    last_write_checksum: sha1:9523c57b15d2a90a5ba106cc534ad195f920cd4c
+    pristine_git_object: 8ae5d17e8d0d0e4acc0e0eaf289efd71489ddcb4
   src/models/operations/create-list.ts:
     id: d66b3381784b
     last_write_checksum: sha1:a4ec66f447494971201840ac2427c82d36705bfc
@@ -6591,8 +6591,8 @@ trackedFiles:
     pristine_git_object: 9c28b6ea5e5d00dbb767aa4f0cedea67c50d7dc3
   src/models/operations/lend-a-copy-out.ts:
     id: 4d42e7c63948
-    last_write_checksum: sha1:f1e27790da3f86bcadab9f6be9bdd54a08393103
-    pristine_git_object: c5d4a672166dc31e9e3e4e16096e758f3d5d6a0e
+    last_write_checksum: sha1:cabf76179bdd18bd17be16a7f0c761ca47377bae
+    pristine_git_object: 6ddd4b2a859ce2d0ed6a9c277c2c3a3707397486
   src/models/operations/like-list-or-react-to-it.ts:
     id: 14ea7cb47bce
     last_write_checksum: sha1:dd05446bb8c5beb10ce09a4647765766527a4a8d
@@ -6619,8 +6619,8 @@ trackedFiles:
     pristine_git_object: c46f36cb834d9dc31835afa7b37263048b80150a
   src/models/operations/list-collection.ts:
     id: 8508aa5d9b08
-    last_write_checksum: sha1:1e12d6dfa0c59534bdb4706be0bd906f9033fdd1
-    pristine_git_object: 0885a2a4e44950cc2a051c65887926ca8b7c3f4f
+    last_write_checksum: sha1:150be683a7f579c5b66882efaf5b1c7f5113d878
+    pristine_git_object: 121892fba2a4f765dceea3b6e74f2993e605dc73
   src/models/operations/list-comic-shops.ts:
     id: 29b15e095c74
     last_write_checksum: sha1:1f8db86d33edbc8e4f0e3cb949035c65e0cf16a7
@@ -6699,8 +6699,8 @@ trackedFiles:
     pristine_git_object: c78e0c446fdaa62ce4fd6b15dfd232ff41bf8f72
   src/models/operations/mark-the-copys-open-loan-returned.ts:
     id: c80683097444
-    last_write_checksum: sha1:1dcc2fe79da4b30b7f364b90c458e1f7bfd73705
-    pristine_git_object: caa4a09c6f4f5addb2deeb791deda7e50206091f
+    last_write_checksum: sha1:34776ae025e3da06fc11b3d3e286f0631e57882d
+    pristine_git_object: f357c6b7dd3b0bf13f31c10c971b3216ecce7973
   src/models/operations/merge-a-list-into-this-one.ts:
     id: 0614f067d6c1
     last_write_checksum: sha1:b4555f005d9235470a976955f3505f1a3f9c0b46
@@ -6759,8 +6759,8 @@ trackedFiles:
     pristine_git_object: 4f4b20f23f8bd7a00142ff618307e7c959b89194
   src/models/operations/update-collection-item.ts:
     id: be88b5bf513f
-    last_write_checksum: sha1:6885448fcc18878e0f63f41adb20b1f2cb1982e8
-    pristine_git_object: 42bea9fdb2e3de0ec383124f61048a99406daa8e
+    last_write_checksum: sha1:5110f0413f916f2313f5a4ca925b404481dc8965
+    pristine_git_object: 26bcae1014f1ca0a0c01af8068c44f589e989329
   src/models/operations/update-list.ts:
     id: d75846d7249e
     last_write_checksum: sha1:ed8c7facdb5ca56e148a525837b3a690105593f8
@@ -8736,7 +8736,7 @@ examples:
           languages: "ja,ko"
       responses:
         "200":
-          application/json: {"data": [{"id": 1001, "user_id": 42, "collectable_type": "Issue", "collectable_id": 5432, "variant_id": null, "variant": {"id": 789, "name": "Cover B", "type": "cover_variant", "cover_url": "https://...-cover_md.webp", "cover_url_lg": "https://...-cover_lg.webp", "ratio": "1:25", "printing": 1, "is_nsfw": true}, "cover_kind": "catalog", "condition": "NM", "purchased_at": "2024-01-15", "notes": "First print", "format": "single", "storage_location": "Long box 3", "price_paid": "3.99", "is_variant": false, "variant_description": null, "variant_type": null, "graded": true, "grade_score": "9.8", "grading_company": "CGC", "grading_number": "1234567001", "label_type": "universal", "page_quality": "white", "grader_notes": null, "purchase_source": "lcs", "comic_shop_id": 17, "comic_shop": {"id": 17, "name": "Comic Corner", "slug": "comic-corner", "city": "Portland", "state_province": "OR"}, "acquisition_method": "purchased", "is_signed": false, "signed_by": null, "signature_witness": null, "signature_authenticated": false, "is_cgc_ss": false, "print_number": "1", "estimated_value": "25", "value_last_updated": "2024-06-01T00:00:00Z", "status": "owned", "for_sale": false, "for_trade": false, "is_public": true, "cover_scan_url": null, "cover_scan_url_lg": null, "cover_scan_uploaded_at": null, "created_at": "2024-01-15T10:30:00Z", "updated_at": "2024-01-15T10:30:00Z", "collectable": {"id": 5432, "slug": "example-series-1", "series_id": 123, "issue_number": "1", "name": "First Issue", "cover_date": "2023-11-01", "release_date": "2023-11-08", "foc_date": "2023-10-16", "is_unreleased": true, "cover_url": "https://versedb.com/storage/issues/5432/cover_lg.jpg", "images": {"thumb": "https://versedb.com/storage/issues/5432/thumb.jpg", "cover_sm": "https://versedb.com/storage/issues/5432/cover_sm.jpg", "cover_md": "https://versedb.com/storage/issues/5432/cover_md.jpg", "cover_lg": "https://versedb.com/storage/issues/5432/cover_lg.jpg"}, "is_reprint": false, "content_rating_label": null, "min_age": null, "is_nsfw": false, "average_rating": 4.5, "name_i18n": {"ja": {"value": "講談社", "source": "madb", "reading": "こうだんしゃ"}}, "series": {"id": 123, "name": "Example Series", "slug": "example-series", "start_year": 2023, "end_year": null, "volume_number": 1, "publication_type": "ongoing", "format": "single", "cached_issues_count": 12, "cover_url": "https://versedb.com/storage/series/123/cover_lg.jpg", "images": {"cover_sm": "https://versedb.com/storage/series/123/cover_sm.jpg", "cover_md": "https://versedb.com/storage/series/123/cover_md.jpg", "cover_lg": "https://versedb.com/storage/series/123/cover_lg.jpg"}, "publisher_name": "Example Publisher"}, "key_issue_reasons": [{"id": 7, "name": "First appearance", "category": "appearance", "slug": "first-appearance", "notes": null}]}}], "links": {"first": "...", "last": "...", "prev": null, "next": "..."}, "meta": {"current_page": 1, "from": 1, "last_page": 5, "links": [], "path": "...", "per_page": 20, "to": 20, "total": 100}}
+          application/json: {"data": [{"id": 1001, "user_id": 42, "collectable_type": "Issue", "collectable_id": 5432, "variant_id": null, "variant": {"id": 789, "name": "Cover B", "type": "cover_variant", "cover_url": "https://...-cover_md.webp", "cover_url_lg": "https://...-cover_lg.webp", "ratio": "1:25", "printing": 1, "is_nsfw": true}, "cover_kind": "catalog", "condition": "NM", "purchased_at": "2024-01-15", "notes": "First print", "format": "single", "storage_location": "Long box 3", "price_paid": "3.99", "is_variant": false, "variant_description": null, "variant_type": null, "graded": true, "grade_score": "9.8", "grading_company": "CGC", "grading_number": "1234567001", "label_type": "universal", "page_quality": "white", "grader_notes": null, "purchase_source": "lcs", "comic_shop_id": 17, "comic_shop": {"id": 17, "name": "Comic Corner", "slug": "comic-corner", "city": "Portland", "state_province": "OR"}, "acquisition_method": "purchased", "is_signed": false, "signed_by": null, "signature_witness": null, "signature_authenticated": false, "is_cgc_ss": false, "print_number": "1", "estimated_value": "25", "value_last_updated": "2024-06-01T00:00:00Z", "status": "owned", "for_sale": false, "for_trade": false, "cover_scan_url": null, "cover_scan_url_lg": null, "cover_scan_uploaded_at": null, "created_at": "2024-01-15T10:30:00Z", "updated_at": "2024-01-15T10:30:00Z", "collectable": {"id": 5432, "slug": "example-series-1", "series_id": 123, "issue_number": "1", "name": "First Issue", "cover_date": "2023-11-01", "release_date": "2023-11-08", "foc_date": "2023-10-16", "is_unreleased": true, "cover_url": "https://versedb.com/storage/issues/5432/cover_lg.jpg", "images": {"thumb": "https://versedb.com/storage/issues/5432/thumb.jpg", "cover_sm": "https://versedb.com/storage/issues/5432/cover_sm.jpg", "cover_md": "https://versedb.com/storage/issues/5432/cover_md.jpg", "cover_lg": "https://versedb.com/storage/issues/5432/cover_lg.jpg"}, "is_reprint": false, "content_rating_label": null, "min_age": null, "is_nsfw": false, "average_rating": 4.5, "name_i18n": {"ja": {"value": "講談社", "source": "madb", "reading": "こうだんしゃ"}}, "series": {"id": 123, "name": "Example Series", "slug": "example-series", "start_year": 2023, "end_year": null, "volume_number": 1, "publication_type": "ongoing", "format": "single", "cached_issues_count": 12, "cover_url": "https://versedb.com/storage/series/123/cover_lg.jpg", "images": {"cover_sm": "https://versedb.com/storage/series/123/cover_sm.jpg", "cover_md": "https://versedb.com/storage/series/123/cover_md.jpg", "cover_lg": "https://versedb.com/storage/series/123/cover_lg.jpg"}, "publisher_name": "Example Publisher"}, "key_issue_reasons": [{"id": 7, "name": "First appearance", "category": "appearance", "slug": "first-appearance", "notes": null}]}}], "links": {"first": "...", "last": "...", "prev": null, "next": "..."}, "meta": {"current_page": 1, "from": 1, "last_page": 5, "links": [], "path": "...", "per_page": 20, "to": 20, "total": 100}}
         "401":
           application/json: {"message": "Unauthenticated."}
         "429":
@@ -8754,7 +8754,7 @@ examples:
         application/json: {"variant_id": 789, "condition": "NM", "notes": "First print, signed", "price_paid": 4.99, "format": "standard", "purchase_source": "comic_shop", "purchase_store": "Third Eye Comics", "custom_label": "Longbox A / row 3", "bagged_at": "2024-07-01", "personal_rating": 4.5, "tags": ["b"], "comic_shop_id": 412, "acquisition_method": "purchase", "purchased_at": "2024-06-15", "storage_location": "Long box #3", "is_signed": false, "signed_by": "Stan Lee", "is_variant": false, "variant_description": "b", "variant_type": "ratio_variant", "graded": false, "grade_score": "9.8", "grading_company": "CGC", "grading_number": "1234567890", "label_type": "universal", "page_quality": "white", "grader_notes": "Marvel Value Stamp #16 intact", "print_number": "7th", "signature_witness": "CBCS", "estimated_value": 25, "for_sale": false, "status": "sold", "sold_at": "2026-08-14", "price_sold": 40, "for_trade": false}
       responses:
         "201":
-          application/json: {"data": {"id": 1001, "user_id": 42, "collectable_type": "Issue", "collectable_id": 5432, "variant_id": null, "variant": null, "cover_kind": "catalog", "condition": "NM", "purchased_at": "2024-01-15T00:00:00.000000Z", "notes": "First print, signed", "format": "single", "storage_location": "Long box 3", "price_paid": "4.99", "is_variant": null, "variant_description": "Cover B", "variant_type": "cover", "graded": false, "grade_score": "9.8", "grading_company": "CGC", "grading_number": "1234567001", "label_type": "universal", "page_quality": "white", "grader_notes": "Light spine stress", "purchase_source": "lcs", "comic_shop_id": 17, "comic_shop": {"id": 17, "name": "Comic Corner", "slug": "comic-corner", "city": "Portland", "state_province": "OR"}, "acquisition_method": "purchased", "purchase_store": "Comic Corner", "custom_label": "Keys", "bagged_at": "2024-01-15T00:00:00.000000Z", "personal_rating": 4.5, "tags": ["keys"], "loan": null, "is_signed": true, "signed_by": "Stan Lee", "signature_witness": "CGC", "signature_authenticated": false, "is_cgc_ss": true, "print_number": "1", "estimated_value": "125.00", "value_last_updated": "2024-01-15T00:00:00.000000Z", "status": "owned", "for_sale": false, "for_trade": false, "sold_at": "2024-01-15T00:00:00.000000Z", "price_sold": "150.00", "is_public": false, "cover_scan_url": "https://...-cover_md.webp", "cover_scan_url_lg": "https://...-cover_lg.webp", "cover_scan_uploaded_at": "2024-01-15T10:30:00.000000Z", "created_at": "2024-01-15T10:30:00.000000Z", "updated_at": "2024-01-15T10:30:00.000000Z", "collectable": {"id": 5432, "slug": "amazing-spider-man-1", "series_id": 123, "issue_number": "1", "name": "The Chameleon Strikes!", "cover_date": "2018-09-01", "release_date": "2018-07-11", "foc_date": "2018-06-18", "is_unreleased": false, "cover_url": "https://...-cover_lg.webp", "images": {"thumb": "https://...-thumb.webp", "cover_sm": "https://...-cover_sm.webp", "cover_md": "https://...-cover_md.webp", "cover_lg": "https://...-cover_lg.webp"}, "is_reprint": true, "content_rating_label": "Teen", "min_age": 13, "is_nsfw": false, "average_rating": 4.5, "name_i18n": {"en": "Library One"}, "series": {"id": 123, "name": "The Amazing Spider-Man", "slug": "the-amazing-spider-man-2018", "start_year": 2018, "end_year": 2022, "volume_number": 5, "publication_type": "regular_series", "format": "Standard", "cached_issues_count": 93, "cover_url": "https://...-cover_lg.webp", "images": {"cover_sm": "https://...-cover_sm.webp", "cover_md": "https://...-cover_md.webp", "cover_lg": "https://...-cover_lg.webp"}, "publisher_name": "Marvel"}}}, "was_on_wishlist": true, "follow_up": {"prompt": true, "can_mark_read": true, "can_review": true, "has_review": false}}
+          application/json: {"data": {"id": 1001, "user_id": 42, "collectable_type": "Issue", "collectable_id": 5432, "variant_id": null, "variant": null, "cover_kind": "catalog", "condition": "NM", "purchased_at": "2024-01-15T00:00:00.000000Z", "notes": "First print, signed", "format": "single", "storage_location": "Long box 3", "price_paid": "4.99", "is_variant": null, "variant_description": "Cover B", "variant_type": "cover", "graded": false, "grade_score": "9.8", "grading_company": "CGC", "grading_number": "1234567001", "label_type": "universal", "page_quality": "white", "grader_notes": "Light spine stress", "purchase_source": "lcs", "comic_shop_id": 17, "comic_shop": {"id": 17, "name": "Comic Corner", "slug": "comic-corner", "city": "Portland", "state_province": "OR"}, "acquisition_method": "purchased", "purchase_store": "Comic Corner", "custom_label": "Keys", "bagged_at": "2024-01-15T00:00:00.000000Z", "personal_rating": 4.5, "tags": ["keys"], "loan": null, "is_signed": true, "signed_by": "Stan Lee", "signature_witness": "CGC", "signature_authenticated": false, "is_cgc_ss": true, "print_number": "1", "estimated_value": "125.00", "value_last_updated": "2024-01-15T00:00:00.000000Z", "status": "owned", "for_sale": false, "for_trade": false, "sold_at": "2024-01-15T00:00:00.000000Z", "price_sold": "150.00", "cover_scan_url": "https://...-cover_md.webp", "cover_scan_url_lg": "https://...-cover_lg.webp", "cover_scan_uploaded_at": "2024-01-15T10:30:00.000000Z", "created_at": "2024-01-15T10:30:00.000000Z", "updated_at": "2024-01-15T10:30:00.000000Z", "collectable": {"id": 5432, "slug": "amazing-spider-man-1", "series_id": 123, "issue_number": "1", "name": "The Chameleon Strikes!", "cover_date": "2018-09-01", "release_date": "2018-07-11", "foc_date": "2018-06-18", "is_unreleased": false, "cover_url": "https://...-cover_lg.webp", "images": {"thumb": "https://...-thumb.webp", "cover_sm": "https://...-cover_sm.webp", "cover_md": "https://...-cover_md.webp", "cover_lg": "https://...-cover_lg.webp"}, "is_reprint": true, "content_rating_label": "Teen", "min_age": 13, "is_nsfw": false, "average_rating": 4.5, "name_i18n": {"en": "Library One"}, "series": {"id": 123, "name": "The Amazing Spider-Man", "slug": "the-amazing-spider-man-2018", "start_year": 2018, "end_year": 2022, "volume_number": 5, "publication_type": "regular_series", "format": "Standard", "cached_issues_count": 93, "cover_url": "https://...-cover_lg.webp", "images": {"cover_sm": "https://...-cover_sm.webp", "cover_md": "https://...-cover_md.webp", "cover_lg": "https://...-cover_lg.webp"}, "publisher_name": "Marvel"}}}, "was_on_wishlist": true, "follow_up": {"prompt": true, "can_mark_read": true, "can_review": true, "has_review": false}}
         "401":
           application/json: {"message": "Unauthenticated."}
         "403":
@@ -8781,7 +8781,7 @@ examples:
         application/json: {"variant_id": 42, "condition": "NM", "notes": "First print, great condition", "price_paid": 3.99, "format": "standard", "purchase_source": "comic_shop", "purchase_store": "Third Eye Comics", "custom_label": "Longbox A / row 3", "bagged_at": "2024-07-01", "personal_rating": 4.5, "tags": ["b"], "comic_shop_id": 412, "acquisition_method": "purchase", "purchased_at": "2024-06-15", "storage_location": "Long box #3", "is_signed": false, "signed_by": "Stan Lee", "is_variant": true, "variant_description": "b", "variant_type": "facsimile", "graded": false, "grade_score": "9.8", "grading_company": "CGC", "grading_number": "1234567890", "label_type": "universal", "page_quality": "white", "grader_notes": "Marvel Value Stamp #16 intact", "print_number": "10th", "signature_witness": "JSA", "estimated_value": 25, "for_sale": false, "status": "sold", "sold_at": "2026-08-14", "price_sold": 40, "for_trade": false, "is_read": true, "read_at": "2024-06-15", "read_undated": true}
       responses:
         "200":
-          application/json: {"data": {"id": 1001, "user_id": 42, "collectable_type": "Issue", "collectable_id": 5432, "variant_id": 789, "variant": {"id": 789, "name": "Cover B", "type": "cover_variant", "cover_url": "https://...-cover_md.webp", "cover_url_lg": "https://...-cover_lg.webp", "ratio": "1:25", "printing": 1, "is_nsfw": true}, "cover_kind": "catalog", "condition": "NM", "purchased_at": "2024-01-15T00:00:00.000000Z", "notes": "First print", "format": "single", "storage_location": "Long box 3", "price_paid": "4.99", "is_variant": true, "variant_description": "Cover B", "variant_type": "cover", "graded": true, "grade_score": "9.8", "grading_company": "CGC", "grading_number": "1234567001", "label_type": "universal", "page_quality": "white", "grader_notes": "Light spine stress", "purchase_source": "lcs", "comic_shop_id": 17, "comic_shop": {"id": 17, "name": "Comic Corner", "slug": "comic-corner", "city": "Portland", "state_province": "OR"}, "acquisition_method": "purchased", "purchase_store": "Comic Corner", "custom_label": "Keys", "bagged_at": "2024-01-15T00:00:00.000000Z", "personal_rating": 4.5, "tags": ["keys"], "loan": {"id": 3, "loaned_to": "Sam", "loaned_at": "2024-01-15", "due_at": "2024-02-15", "is_overdue": true, "days_until_due": 12}, "is_signed": false, "signed_by": "Stan Lee", "signature_witness": "CGC", "signature_authenticated": true, "is_cgc_ss": true, "print_number": "1", "estimated_value": "125.00", "value_last_updated": "2024-01-15T00:00:00.000000Z", "status": "owned", "for_sale": null, "for_trade": false, "sold_at": "2024-01-15T00:00:00.000000Z", "price_sold": "150.00", "is_public": false, "cover_scan_url": "https://...-cover_md.webp", "cover_scan_url_lg": "https://...-cover_lg.webp", "cover_scan_uploaded_at": "2024-01-15T10:30:00.000000Z", "created_at": "2024-01-15T10:30:00.000000Z", "updated_at": "2024-01-15T10:30:00.000000Z", "collectable": {"id": 5432, "slug": "amazing-spider-man-1", "series_id": 123, "issue_number": "1", "name": "The Chameleon Strikes!", "cover_date": "2018-09-01", "release_date": "2018-07-11", "foc_date": "2018-06-18", "is_unreleased": true, "cover_url": "https://...-cover_lg.webp", "images": {"thumb": "https://...-thumb.webp", "cover_sm": "https://...-cover_sm.webp", "cover_md": "https://...-cover_md.webp", "cover_lg": "https://...-cover_lg.webp"}, "is_reprint": true, "content_rating_label": "Teen", "min_age": 13, "is_nsfw": false, "average_rating": 4.5, "name_i18n": {"en": "Library One"}, "series": {"id": 123, "name": "The Amazing Spider-Man", "slug": "the-amazing-spider-man-2018", "start_year": 2018, "end_year": 2022, "volume_number": 5, "publication_type": "regular_series", "format": "Standard", "cached_issues_count": 93, "cover_url": "https://...-cover_lg.webp", "images": null, "publisher_name": "Marvel"}}}}
+          application/json: {"data": {"id": 1001, "user_id": 42, "collectable_type": "Issue", "collectable_id": 5432, "variant_id": 789, "variant": {"id": 789, "name": "Cover B", "type": "cover_variant", "cover_url": "https://...-cover_md.webp", "cover_url_lg": "https://...-cover_lg.webp", "ratio": "1:25", "printing": 1, "is_nsfw": true}, "cover_kind": "catalog", "condition": "NM", "purchased_at": "2024-01-15T00:00:00.000000Z", "notes": "First print", "format": "single", "storage_location": "Long box 3", "price_paid": "4.99", "is_variant": true, "variant_description": "Cover B", "variant_type": "cover", "graded": true, "grade_score": "9.8", "grading_company": "CGC", "grading_number": "1234567001", "label_type": "universal", "page_quality": "white", "grader_notes": "Light spine stress", "purchase_source": "lcs", "comic_shop_id": 17, "comic_shop": {"id": 17, "name": "Comic Corner", "slug": "comic-corner", "city": "Portland", "state_province": "OR"}, "acquisition_method": "purchased", "purchase_store": "Comic Corner", "custom_label": "Keys", "bagged_at": "2024-01-15T00:00:00.000000Z", "personal_rating": 4.5, "tags": ["keys"], "loan": {"id": 3, "loaned_to": "Sam", "loaned_at": "2024-01-15", "due_at": "2024-02-15", "is_overdue": true, "days_until_due": 12}, "is_signed": false, "signed_by": "Stan Lee", "signature_witness": "CGC", "signature_authenticated": true, "is_cgc_ss": true, "print_number": "1", "estimated_value": "125.00", "value_last_updated": "2024-01-15T00:00:00.000000Z", "status": "owned", "for_sale": null, "for_trade": false, "sold_at": "2024-01-15T00:00:00.000000Z", "price_sold": "150.00", "cover_scan_url": "https://...-cover_md.webp", "cover_scan_url_lg": "https://...-cover_lg.webp", "cover_scan_uploaded_at": "2024-01-15T10:30:00.000000Z", "created_at": "2024-01-15T10:30:00.000000Z", "updated_at": "2024-01-15T10:30:00.000000Z", "collectable": {"id": 5432, "slug": "amazing-spider-man-1", "series_id": 123, "issue_number": "1", "name": "The Chameleon Strikes!", "cover_date": "2018-09-01", "release_date": "2018-07-11", "foc_date": "2018-06-18", "is_unreleased": true, "cover_url": "https://...-cover_lg.webp", "images": {"thumb": "https://...-thumb.webp", "cover_sm": "https://...-cover_sm.webp", "cover_md": "https://...-cover_md.webp", "cover_lg": "https://...-cover_lg.webp"}, "is_reprint": true, "content_rating_label": "Teen", "min_age": 13, "is_nsfw": false, "average_rating": 4.5, "name_i18n": {"en": "Library One"}, "series": {"id": 123, "name": "The Amazing Spider-Man", "slug": "the-amazing-spider-man-2018", "start_year": 2018, "end_year": 2022, "volume_number": 5, "publication_type": "regular_series", "format": "Standard", "cached_issues_count": 93, "cover_url": "https://...-cover_lg.webp", "images": null, "publisher_name": "Marvel"}}}}
         "401":
           application/json: {"message": "Unauthenticated."}
         "404":
@@ -8920,7 +8920,7 @@ examples:
           languages: "ja,ko"
       responses:
         "200":
-          application/json: {"in_collection": true, "is_unreleased": false, "copies_count": 1, "copies": [{"id": 1001, "variant_id": 789, "cover_kind": "catalog", "variant_label": "Cover B", "condition": "NM", "graded": true, "grade_score": "9.8", "grading_company": "CGC", "is_signed": false, "signed_by": null, "is_cgc_ss": false, "format": "single", "storage_location": "Long box 3", "purchased_at": "2024-01-15T00:00:00Z", "notes": "First print", "created_at": "2024-01-15T10:30:00Z", "updated_at": "2024-01-15T10:30:00+00:00"}], "data": {"id": 1001, "user_id": 42, "collectable_type": "Issue", "collectable_id": 5432, "variant_id": null, "variant": {"id": 789, "name": "Cover B", "type": "cover_variant", "cover_url": "https://...-cover_md.webp", "cover_url_lg": "https://...-cover_lg.webp", "ratio": "1:25", "printing": 1, "is_nsfw": false}, "cover_kind": "catalog", "condition": "NM", "purchased_at": "2024-01-15T00:00:00.000000Z", "notes": "First print", "format": "single", "storage_location": "Long box 3", "price_paid": "4.99", "is_variant": false, "variant_description": "Cover B", "variant_type": "cover", "graded": false, "grade_score": "9.8", "grading_company": "CGC", "grading_number": "1234567001", "label_type": "universal", "page_quality": "white", "grader_notes": "Light spine stress", "purchase_source": "lcs", "comic_shop_id": 17, "acquisition_method": "purchased", "purchase_store": "Comic Corner", "custom_label": "Keys", "bagged_at": "2024-01-15T00:00:00.000000Z", "personal_rating": "4.5", "tags": ["keys"], "loan": {"id": 3, "loaned_to": "Sam", "loaned_at": "2024-01-15", "due_at": "2024-02-15", "is_overdue": false, "days_until_due": 12}, "is_signed": null, "signed_by": "Stan Lee", "signature_witness": "CGC", "signature_authenticated": false, "is_cgc_ss": true, "print_number": "1", "estimated_value": "125.00", "value_last_updated": "2024-01-15T00:00:00.000000Z", "status": "owned", "for_sale": true, "for_trade": false, "sold_at": "2024-01-15T00:00:00.000000Z", "price_sold": "150.00", "is_public": true, "cover_scan_url": "https://...-cover_md.webp", "cover_scan_url_lg": "https://...-cover_lg.webp", "cover_scan_uploaded_at": "2024-01-15T10:30:00.000000Z", "created_at": "2024-01-15T10:30:00.000000Z", "updated_at": "2024-01-15T10:30:00.000000Z", "collectable": {"id": 5432, "slug": "amazing-spider-man-1", "series_id": 123, "issue_number": "1", "name": "The Chameleon Strikes!", "cover_date": "2018-09-01", "release_date": "2018-07-11", "foc_date": "2018-06-18", "is_unreleased": false, "cover_url": "https://...-cover_lg.webp", "images": {"thumb": "https://...-thumb.webp", "cover_sm": "https://...-cover_sm.webp", "cover_md": "https://...-cover_md.webp", "cover_lg": "https://...-cover_lg.webp"}, "is_reprint": true, "content_rating_label": "Teen", "min_age": 13, "is_nsfw": true, "average_rating": 4.5, "name_i18n": {"ja": {"value": "講談社", "source": "madb", "reading": "こうだんしゃ"}}, "series": {"id": 123, "name": "The Amazing Spider-Man", "slug": "the-amazing-spider-man-2018", "start_year": 2018, "end_year": 2022, "volume_number": 5, "publication_type": "regular_series", "format": "Standard", "cached_issues_count": 93, "cover_url": "https://...-cover_lg.webp", "images": {"cover_sm": "https://...-cover_sm.webp", "cover_md": "https://...-cover_md.webp", "cover_lg": "https://...-cover_lg.webp"}, "publisher_name": "Marvel"}}}}
+          application/json: {"in_collection": true, "is_unreleased": false, "copies_count": 1, "copies": [{"id": 1001, "variant_id": 789, "cover_kind": "catalog", "variant_label": "Cover B", "condition": "NM", "graded": true, "grade_score": "9.8", "grading_company": "CGC", "is_signed": false, "signed_by": null, "is_cgc_ss": false, "format": "single", "storage_location": "Long box 3", "purchased_at": "2024-01-15T00:00:00Z", "notes": "First print", "created_at": "2024-01-15T10:30:00Z", "updated_at": "2024-01-15T10:30:00+00:00"}], "data": {"id": 1001, "user_id": 42, "collectable_type": "Issue", "collectable_id": 5432, "variant_id": null, "variant": {"id": 789, "name": "Cover B", "type": "cover_variant", "cover_url": "https://...-cover_md.webp", "cover_url_lg": "https://...-cover_lg.webp", "ratio": "1:25", "printing": 1, "is_nsfw": false}, "cover_kind": "catalog", "condition": "NM", "purchased_at": "2024-01-15T00:00:00.000000Z", "notes": "First print", "format": "single", "storage_location": "Long box 3", "price_paid": "4.99", "is_variant": false, "variant_description": "Cover B", "variant_type": "cover", "graded": false, "grade_score": "9.8", "grading_company": "CGC", "grading_number": "1234567001", "label_type": "universal", "page_quality": "white", "grader_notes": "Light spine stress", "purchase_source": "lcs", "comic_shop_id": 17, "acquisition_method": "purchased", "purchase_store": "Comic Corner", "custom_label": "Keys", "bagged_at": "2024-01-15T00:00:00.000000Z", "personal_rating": "4.5", "tags": ["keys"], "loan": {"id": 3, "loaned_to": "Sam", "loaned_at": "2024-01-15", "due_at": "2024-02-15", "is_overdue": false, "days_until_due": 12}, "is_signed": null, "signed_by": "Stan Lee", "signature_witness": "CGC", "signature_authenticated": false, "is_cgc_ss": true, "print_number": "1", "estimated_value": "125.00", "value_last_updated": "2024-01-15T00:00:00.000000Z", "status": "owned", "for_sale": true, "for_trade": false, "sold_at": "2024-01-15T00:00:00.000000Z", "price_sold": "150.00", "cover_scan_url": "https://...-cover_md.webp", "cover_scan_url_lg": "https://...-cover_lg.webp", "cover_scan_uploaded_at": "2024-01-15T10:30:00.000000Z", "created_at": "2024-01-15T10:30:00.000000Z", "updated_at": "2024-01-15T10:30:00.000000Z", "collectable": {"id": 5432, "slug": "amazing-spider-man-1", "series_id": 123, "issue_number": "1", "name": "The Chameleon Strikes!", "cover_date": "2018-09-01", "release_date": "2018-07-11", "foc_date": "2018-06-18", "is_unreleased": false, "cover_url": "https://...-cover_lg.webp", "images": {"thumb": "https://...-thumb.webp", "cover_sm": "https://...-cover_sm.webp", "cover_md": "https://...-cover_md.webp", "cover_lg": "https://...-cover_lg.webp"}, "is_reprint": true, "content_rating_label": "Teen", "min_age": 13, "is_nsfw": true, "average_rating": 4.5, "name_i18n": {"ja": {"value": "講談社", "source": "madb", "reading": "こうだんしゃ"}}, "series": {"id": 123, "name": "The Amazing Spider-Man", "slug": "the-amazing-spider-man-2018", "start_year": 2018, "end_year": 2022, "volume_number": 5, "publication_type": "regular_series", "format": "Standard", "cached_issues_count": 93, "cover_url": "https://...-cover_lg.webp", "images": {"cover_sm": "https://...-cover_sm.webp", "cover_md": "https://...-cover_md.webp", "cover_lg": "https://...-cover_lg.webp"}, "publisher_name": "Marvel"}}}}
         "401":
           application/json: {"message": "Unauthenticated."}
         "429":
@@ -8979,7 +8979,7 @@ examples:
         "429":
           application/json: {"message": "Too Many Attempts."}
         "200":
-          application/json: {"data": {"id": 1001, "user_id": 42, "collectable_type": "Issue", "collectable_id": 5432, "variant_id": 789, "variant": {"id": 789, "name": "Cover B", "type": "cover_variant", "cover_url": "https://...-cover_md.webp", "cover_url_lg": "https://...-cover_lg.webp", "ratio": "1:25", "printing": 1, "is_nsfw": false}, "cover_kind": "catalog", "condition": "NM", "purchased_at": "2024-01-15T00:00:00.000000Z", "notes": "First print", "format": "single", "storage_location": "Long box 3", "price_paid": "3.99", "is_variant": false, "variant_description": "Cover B", "variant_type": "cover", "graded": false, "grade_score": "9.8", "grading_company": "CGC", "grading_number": "1234567001", "label_type": "universal", "page_quality": "white", "grader_notes": "Light spine stress", "purchase_source": "lcs", "comic_shop_id": 17, "comic_shop": {"id": 17, "name": "Comic Corner", "slug": "comic-corner", "city": "Portland", "state_province": "OR"}, "acquisition_method": "purchased", "purchase_store": "Comic Corner", "custom_label": "Keys", "bagged_at": "2024-01-15T00:00:00.000000Z", "personal_rating": 4.5, "tags": ["keys"], "loan": {"id": 42, "loaned_to": "Dan from the shop", "loaned_at": "2026-09-01", "due_at": "2026-10-01", "is_overdue": false, "days_until_due": 30}, "is_signed": false, "signed_by": "Stan Lee", "signature_witness": "CGC", "signature_authenticated": false, "is_cgc_ss": false, "print_number": "1", "estimated_value": "125.00", "value_last_updated": "2024-01-15T00:00:00.000000Z", "status": "owned", "for_sale": true, "for_trade": true, "sold_at": "2024-01-15T00:00:00.000000Z", "price_sold": "150.00", "is_public": false, "cover_scan_url": "https://...-cover_md.webp", "cover_scan_url_lg": "https://...-cover_lg.webp", "cover_scan_uploaded_at": "2024-01-15T10:30:00.000000Z", "created_at": "2024-01-15T10:30:00.000000Z", "updated_at": "2024-01-15T10:30:00.000000Z", "collectable": {"id": 5432, "slug": "amazing-spider-man-1", "series_id": 123, "issue_number": "1", "name": "The Chameleon Strikes!", "cover_date": "2018-09-01", "release_date": "2018-07-11", "foc_date": "2018-06-18", "is_unreleased": true, "cover_url": "https://...-cover_lg.webp", "images": {"thumb": "https://...-thumb.webp", "cover_sm": "https://...-cover_sm.webp", "cover_md": "https://...-cover_md.webp", "cover_lg": "https://...-cover_lg.webp"}, "is_reprint": false, "content_rating_label": "Teen", "min_age": 13, "is_nsfw": true, "average_rating": 4.5, "name_i18n": {"en": "Library One"}, "series": {"id": 123, "name": "The Amazing Spider-Man", "slug": "the-amazing-spider-man-2018", "start_year": 2018, "end_year": 2022, "volume_number": 5, "publication_type": "regular_series", "format": "Standard", "cached_issues_count": 93, "cover_url": "https://...-cover_lg.webp", "images": {"cover_sm": "https://...-cover_sm.webp", "cover_md": "https://...-cover_md.webp", "cover_lg": "https://...-cover_lg.webp"}, "publisher_name": "Marvel"}}}}
+          application/json: {"data": {"id": 1001, "user_id": 42, "collectable_type": "Issue", "collectable_id": 5432, "variant_id": 789, "variant": {"id": 789, "name": "Cover B", "type": "cover_variant", "cover_url": "https://...-cover_md.webp", "cover_url_lg": "https://...-cover_lg.webp", "ratio": "1:25", "printing": 1, "is_nsfw": false}, "cover_kind": "catalog", "condition": "NM", "purchased_at": "2024-01-15T00:00:00.000000Z", "notes": "First print", "format": "single", "storage_location": "Long box 3", "price_paid": "3.99", "is_variant": false, "variant_description": "Cover B", "variant_type": "cover", "graded": false, "grade_score": "9.8", "grading_company": "CGC", "grading_number": "1234567001", "label_type": "universal", "page_quality": "white", "grader_notes": "Light spine stress", "purchase_source": "lcs", "comic_shop_id": 17, "comic_shop": {"id": 17, "name": "Comic Corner", "slug": "comic-corner", "city": "Portland", "state_province": "OR"}, "acquisition_method": "purchased", "purchase_store": "Comic Corner", "custom_label": "Keys", "bagged_at": "2024-01-15T00:00:00.000000Z", "personal_rating": 4.5, "tags": ["keys"], "loan": {"id": 42, "loaned_to": "Dan from the shop", "loaned_at": "2026-09-01", "due_at": "2026-10-01", "is_overdue": false, "days_until_due": 30}, "is_signed": false, "signed_by": "Stan Lee", "signature_witness": "CGC", "signature_authenticated": false, "is_cgc_ss": false, "print_number": "1", "estimated_value": "125.00", "value_last_updated": "2024-01-15T00:00:00.000000Z", "status": "owned", "for_sale": true, "for_trade": true, "sold_at": "2024-01-15T00:00:00.000000Z", "price_sold": "150.00", "cover_scan_url": "https://...-cover_md.webp", "cover_scan_url_lg": "https://...-cover_lg.webp", "cover_scan_uploaded_at": "2024-01-15T10:30:00.000000Z", "created_at": "2024-01-15T10:30:00.000000Z", "updated_at": "2024-01-15T10:30:00.000000Z", "collectable": {"id": 5432, "slug": "amazing-spider-man-1", "series_id": 123, "issue_number": "1", "name": "The Chameleon Strikes!", "cover_date": "2018-09-01", "release_date": "2018-07-11", "foc_date": "2018-06-18", "is_unreleased": true, "cover_url": "https://...-cover_lg.webp", "images": {"thumb": "https://...-thumb.webp", "cover_sm": "https://...-cover_sm.webp", "cover_md": "https://...-cover_md.webp", "cover_lg": "https://...-cover_lg.webp"}, "is_reprint": false, "content_rating_label": "Teen", "min_age": 13, "is_nsfw": true, "average_rating": 4.5, "name_i18n": {"en": "Library One"}, "series": {"id": 123, "name": "The Amazing Spider-Man", "slug": "the-amazing-spider-man-2018", "start_year": 2018, "end_year": 2022, "volume_number": 5, "publication_type": "regular_series", "format": "Standard", "cached_issues_count": 93, "cover_url": "https://...-cover_lg.webp", "images": {"cover_sm": "https://...-cover_sm.webp", "cover_md": "https://...-cover_md.webp", "cover_lg": "https://...-cover_lg.webp"}, "publisher_name": "Marvel"}}}}
         "404":
           application/json: {"message": "Collection item not found."}
         "409":
@@ -9002,7 +9002,7 @@ examples:
         "429":
           application/json: {"message": "Too Many Attempts."}
         "200":
-          application/json: {"data": {"id": 1001, "user_id": 42, "collectable_type": "Issue", "collectable_id": 5432, "variant_id": 789, "variant": null, "cover_kind": "catalog", "condition": "NM", "purchased_at": "2024-01-15T00:00:00.000000Z", "notes": "First print", "format": "single", "storage_location": "Long box 3", "price_paid": "3.99", "is_variant": null, "variant_description": "Cover B", "variant_type": "cover", "graded": true, "grade_score": "9.8", "grading_company": "CGC", "grading_number": "1234567001", "label_type": "universal", "page_quality": "white", "grader_notes": "Light spine stress", "purchase_source": "lcs", "comic_shop_id": 17, "comic_shop": {"id": 17, "name": "Comic Corner", "slug": "comic-corner", "city": "Portland", "state_province": "OR"}, "acquisition_method": "purchased", "purchase_store": "Comic Corner", "custom_label": "Keys", "bagged_at": "2024-01-15T00:00:00.000000Z", "personal_rating": 4.5, "tags": ["keys"], "loan": null, "is_signed": false, "signed_by": "Stan Lee", "signature_witness": "CGC", "signature_authenticated": true, "is_cgc_ss": true, "print_number": "1", "estimated_value": "125.00", "value_last_updated": "2024-01-15T00:00:00.000000Z", "status": "owned", "for_sale": false, "for_trade": true, "sold_at": "2024-01-15T00:00:00.000000Z", "price_sold": "150.00", "is_public": false, "cover_scan_url": "https://...-cover_md.webp", "cover_scan_url_lg": "https://...-cover_lg.webp", "cover_scan_uploaded_at": "2024-01-15T10:30:00.000000Z", "created_at": "2024-01-15T10:30:00.000000Z", "updated_at": "2024-01-15T10:30:00.000000Z", "collectable": {"id": 5432, "slug": "amazing-spider-man-1", "series_id": 123, "issue_number": "1", "name": "The Chameleon Strikes!", "cover_date": "2018-09-01", "release_date": "2018-07-11", "foc_date": "2018-06-18", "is_unreleased": true, "cover_url": "https://...-cover_lg.webp", "images": {"thumb": "https://...-thumb.webp", "cover_sm": "https://...-cover_sm.webp", "cover_md": "https://...-cover_md.webp", "cover_lg": "https://...-cover_lg.webp"}, "is_reprint": true, "content_rating_label": "Teen", "min_age": 13, "is_nsfw": false, "average_rating": 4.5, "name_i18n": {"en": "Library One"}, "series": {"id": 123, "name": "The Amazing Spider-Man", "slug": "the-amazing-spider-man-2018", "start_year": 2018, "end_year": 2022, "volume_number": 5, "publication_type": "regular_series", "format": "Standard", "cached_issues_count": 93, "cover_url": "https://...-cover_lg.webp", "images": {"cover_sm": "https://...-cover_sm.webp", "cover_md": "https://...-cover_md.webp", "cover_lg": "https://...-cover_lg.webp"}, "publisher_name": "Marvel"}}}}
+          application/json: {"data": {"id": 1001, "user_id": 42, "collectable_type": "Issue", "collectable_id": 5432, "variant_id": 789, "variant": null, "cover_kind": "catalog", "condition": "NM", "purchased_at": "2024-01-15T00:00:00.000000Z", "notes": "First print", "format": "single", "storage_location": "Long box 3", "price_paid": "3.99", "is_variant": null, "variant_description": "Cover B", "variant_type": "cover", "graded": true, "grade_score": "9.8", "grading_company": "CGC", "grading_number": "1234567001", "label_type": "universal", "page_quality": "white", "grader_notes": "Light spine stress", "purchase_source": "lcs", "comic_shop_id": 17, "comic_shop": {"id": 17, "name": "Comic Corner", "slug": "comic-corner", "city": "Portland", "state_province": "OR"}, "acquisition_method": "purchased", "purchase_store": "Comic Corner", "custom_label": "Keys", "bagged_at": "2024-01-15T00:00:00.000000Z", "personal_rating": 4.5, "tags": ["keys"], "loan": null, "is_signed": false, "signed_by": "Stan Lee", "signature_witness": "CGC", "signature_authenticated": true, "is_cgc_ss": true, "print_number": "1", "estimated_value": "125.00", "value_last_updated": "2024-01-15T00:00:00.000000Z", "status": "owned", "for_sale": false, "for_trade": true, "sold_at": "2024-01-15T00:00:00.000000Z", "price_sold": "150.00", "cover_scan_url": "https://...-cover_md.webp", "cover_scan_url_lg": "https://...-cover_lg.webp", "cover_scan_uploaded_at": "2024-01-15T10:30:00.000000Z", "created_at": "2024-01-15T10:30:00.000000Z", "updated_at": "2024-01-15T10:30:00.000000Z", "collectable": {"id": 5432, "slug": "amazing-spider-man-1", "series_id": 123, "issue_number": "1", "name": "The Chameleon Strikes!", "cover_date": "2018-09-01", "release_date": "2018-07-11", "foc_date": "2018-06-18", "is_unreleased": true, "cover_url": "https://...-cover_lg.webp", "images": {"thumb": "https://...-thumb.webp", "cover_sm": "https://...-cover_sm.webp", "cover_md": "https://...-cover_md.webp", "cover_lg": "https://...-cover_lg.webp"}, "is_reprint": true, "content_rating_label": "Teen", "min_age": 13, "is_nsfw": false, "average_rating": 4.5, "name_i18n": {"en": "Library One"}, "series": {"id": 123, "name": "The Amazing Spider-Man", "slug": "the-amazing-spider-man-2018", "start_year": 2018, "end_year": 2022, "volume_number": 5, "publication_type": "regular_series", "format": "Standard", "cached_issues_count": 93, "cover_url": "https://...-cover_lg.webp", "images": {"cover_sm": "https://...-cover_sm.webp", "cover_md": "https://...-cover_md.webp", "cover_lg": "https://...-cover_lg.webp"}, "publisher_name": "Marvel"}}}}
         "404":
           application/json: {"message": "Collection item not found."}
         "403":
@@ -9229,4 +9229,4 @@ examples:
         "429":
           application/json: {"message": "Too Many Attempts."}
 examplesVersion: 1.0.2
-releaseNotes: "## Typescript SDK Changes:\n* `versedb.user.listCollection()`:  `response.data[].isPublic` **Changed** (Breaking ⚠️)\n* `versedb.user.checkIssueInCollection()`:  `response.data.isPublic` **Changed** (Breaking ⚠️)\n* `versedb.user.addIssueToCollection()`: \n  *  `request.body.isPublic` **Deprecated**\n  *  `response.data.isPublic` **Changed** (Breaking ⚠️)\n* `versedb.user.updateCollectionItem()`: \n  *  `request.body.isPublic` **Deprecated**\n  *  `response.data.isPublic` **Changed** (Breaking ⚠️)\n* `versedb.user.lendACopyOut()`:  `response.data.isPublic` **Changed** (Breaking ⚠️)\n* `versedb.user.markTheCopysOpenLoanReturned()`:  `response.data.isPublic` **Changed** (Breaking ⚠️)\n* `versedb.marketData.getIssueMarketData()`: **Added**\n* `versedb.marketData.getVariantMarketData()`: **Added**\n* `versedb.issues.getIssueVariants()`:  `response.data[]` **Changed**\n* `versedb.issues.getIssueDetails()`:  `response.data` **Changed**\n* `versedb.issues.getVariantDetails()`:  `response.data` **Changed**\n"
+releaseNotes: "## Typescript SDK Changes:\n* `versedb.user.listCollection()`:  `response.data[].isPublic` **Removed** (Breaking ⚠️)\n* `versedb.user.checkIssueInCollection()`:  `response.data.isPublic` **Removed** (Breaking ⚠️)\n* `versedb.user.addIssueToCollection()`: \n  *  `request.body.isPublic` **Removed** (Breaking ⚠️)\n  *  `response.data.isPublic` **Removed** (Breaking ⚠️)\n* `versedb.user.updateCollectionItem()`: \n  *  `request.body.isPublic` **Removed** (Breaking ⚠️)\n  *  `response.data.isPublic` **Removed** (Breaking ⚠️)\n* `versedb.user.lendACopyOut()`:  `response.data.isPublic` **Removed** (Breaking ⚠️)\n* `versedb.user.markTheCopysOpenLoanReturned()`:  `response.data.isPublic` **Removed** (Breaking ⚠️)\n"
