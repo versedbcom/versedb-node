@@ -5,15 +5,15 @@ management:
   docVersion: 1.0.0
   speakeasyVersion: 1.813.4
   generationVersion: 2.969.7
-  releaseVersion: 3.0.31
-  configChecksum: 3d7bce473142e0179fb2f2a6764780de
+  releaseVersion: 3.0.32
+  configChecksum: da6ca7bcfee0cdb74dff968dd9cd7938
   repoURL: https://github.com/versedbcom/versedb-node.git
   installationURL: https://github.com/versedbcom/versedb-node
   published: true
 persistentEdits:
-  generation_id: 1469789d-b62f-42ce-b480-bdd774da9a7c
-  pristine_commit_hash: 0ce93c512e23aad375f3b98aab919eaeb1c4d331
-  pristine_tree_hash: f2fcec4ffc51a7a420c9d8ad6fafd99771f4793a
+  generation_id: d654edfc-faed-40c0-b321-e5b461de3e3b
+  pristine_commit_hash: 7b73e41806473d2b04c7016639ceebe1fc6548cb
+  pristine_tree_hash: 391b571e276ae4172ad8db436a5ad8b5b745737d
 features:
   typescript:
     additionalDependencies: 0.1.0
@@ -5419,12 +5419,12 @@ trackedFiles:
     pristine_git_object: ecffeb89ec7a40b74d527168b2ecf23d81f8cc94
   jsr.json:
     id: 7f6ab7767282
-    last_write_checksum: sha1:a22d20ff9d8ea9d39aabab74a0456e74f0888fd5
-    pristine_git_object: 50a7b71e9e2ed2695b1d74f9f5f845cdf615e4e9
+    last_write_checksum: sha1:ec5fce3b076cb01ae077b8ccc372563c506f3cf1
+    pristine_git_object: 5ced0e0640721961f44efd3d92fbe0c6c238fd66
   package.json:
     id: 7030d0b2f71b
-    last_write_checksum: sha1:79a1af770342935924db0c270036a76c6397864f
-    pristine_git_object: 6559541a23b06ad546c4c9338f79abb680f3d7e2
+    last_write_checksum: sha1:ab3bae2e9210edb52da566f28f1f880eff0a666f
+    pristine_git_object: 4c98969191f0273821542976311c2b91a7f6c20e
   src/core.ts:
     id: f431fdbcd144
     last_write_checksum: sha1:ad0063bee03825028052e52cef3fa240c6101bdf
@@ -5867,8 +5867,8 @@ trackedFiles:
     pristine_git_object: 44be0eae8246521b230e8e711a88eff738fc015d
   src/lib/config.ts:
     id: 320761608fb3
-    last_write_checksum: sha1:2fd0880c6418c5ca7169b1470cf977eca0809c3f
-    pristine_git_object: 2c8e54b65f38d6dd36c5fbcf502cd96307b6b59f
+    last_write_checksum: sha1:d97183ac8c82e4915dda7f5a667049191ddceabb
+    pristine_git_object: 9aa975bc440820f99143e93cd5d71d911b63e82f
   src/lib/encodings.ts:
     id: 3bd8ead98afd
     last_write_checksum: sha1:d49408b88c0328b6ff59dc02466fc956dfd3c706
