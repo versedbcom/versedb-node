@@ -29,7 +29,7 @@ export type UpdateListRequestBody = {
    */
   title?: string | undefined;
   /**
-   * The description (up to 2000 characters).
+   * The description (up to 1000 characters).
    */
   description?: string | null | undefined;
   /**

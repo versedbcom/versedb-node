@@ -15,7 +15,7 @@ export type CreateListRequest = {
    */
   title: string;
   /**
-   * An optional description (up to 2000 characters).
+   * An optional description (up to 1000 characters).
    */
   description?: string | null | undefined;
   /**
