@@ -33,6 +33,7 @@ export const PreferredCoverTypeRequest = {
   Standard: "standard",
   StandardAndRegular: "standard_and_regular",
   Regular: "regular",
+  PerIssue: "per_issue",
 } as const;
 /**
  * The standing cover choice; null is `standard`.
@@ -81,6 +82,7 @@ export type StatusResponse = OpenEnum<typeof StatusResponse>;
 export const UpdatePullListItemPreferredCoverTypeResponse = {
   StandardAndRegular: "standard_and_regular",
   Regular: "regular",
+  PerIssue: "per_issue",
 } as const;
 /**
  * The standing cover choice; null is `standard`.

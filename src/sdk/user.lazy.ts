@@ -664,7 +664,7 @@ export class User extends ClientSDK {
    * Get the covers of a pull list issue.
    *
    * @remarks
-   * Returns the covers of one issue of a series on the user's pull list: the main cover (the standard cover), then each variant, regular covers first, then ratio covers, then exclusives, each marked `selected` when the user is getting it. A user who has chosen nothing is getting the main cover.
+   * Returns the covers of one issue of a series on the user's pull list: the main cover (the standard cover), then each variant, regular covers first, then ratio covers, then exclusives, each marked `selected` when the user is getting it. A user who has chosen nothing is getting what the series' standing choice gives: the main cover by default, nothing under `per_issue` (`pending`).
    *
    * Needs `read:user`.
    */
@@ -824,7 +824,7 @@ export class User extends ClientSDK {
    * Update a pull list entry.
    *
    * @remarks
-   * Changes one series on the authenticated user's pull list: its status, notes, places, or the standing cover choice. The standing choice applies to every issue of the series the user hasn't chosen covers of (see `setPullListIssueCovers`), covers added to the catalog later included: `standard` the main cover; `standard_and_regular` the main cover and every regular cover; `regular` every regular cover without the main one, or the main cover when an issue has none. Ratio and exclusive covers are only ever chosen per issue. Send at least one field.
+   * Changes one series on the authenticated user's pull list: its status, notes, places, or the standing cover choice. The standing choice applies to every issue of the series the user hasn't chosen covers of (see `setPullListIssueCovers`), covers added to the catalog later included: `standard` the main cover; `standard_and_regular` the main cover and every regular cover; `regular` every regular cover without the main one, or the main cover when an issue has none; `per_issue` nothing until the user picks the issue's covers, or the main cover when an issue has no variants. Ratio and exclusive covers are only ever chosen per issue. Send at least one field.
    */
   async updatePullListItem(
     request: operations.UpdatePullListItemRequest,

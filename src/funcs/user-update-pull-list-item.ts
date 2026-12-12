@@ -30,7 +30,7 @@ import { Result } from "../types/fp.js";
  * Update a pull list entry.
  *
  * @remarks
- * Changes one series on the authenticated user's pull list: its status, notes, places, or the standing cover choice. The standing choice applies to every issue of the series the user hasn't chosen covers of (see `setPullListIssueCovers`), covers added to the catalog later included: `standard` the main cover; `standard_and_regular` the main cover and every regular cover; `regular` every regular cover without the main one, or the main cover when an issue has none. Ratio and exclusive covers are only ever chosen per issue. Send at least one field.
+ * Changes one series on the authenticated user's pull list: its status, notes, places, or the standing cover choice. The standing choice applies to every issue of the series the user hasn't chosen covers of (see `setPullListIssueCovers`), covers added to the catalog later included: `standard` the main cover; `standard_and_regular` the main cover and every regular cover; `regular` every regular cover without the main one, or the main cover when an issue has none; `per_issue` nothing until the user picks the issue's covers, or the main cover when an issue has no variants. Ratio and exclusive covers are only ever chosen per issue. Send at least one field.
  */
 export function userUpdatePullListItem(
   client: VerseDBCore,

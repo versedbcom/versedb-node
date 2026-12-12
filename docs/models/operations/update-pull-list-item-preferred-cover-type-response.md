@@ -7,7 +7,7 @@ The standing cover choice; null is `standard`.
 ```typescript
 import { UpdatePullListItemPreferredCoverTypeResponse } from "@versedbcom/sdk/models/operations";
 
-let value: UpdatePullListItemPreferredCoverTypeResponse = "regular";
+let value: UpdatePullListItemPreferredCoverTypeResponse = "per_issue";
 
 // Open enum: unrecognized values are captured as Unrecognized<string>
 ```
@@ -15,5 +15,5 @@ let value: UpdatePullListItemPreferredCoverTypeResponse = "regular";
 ## Values
 
 ```typescript
-"standard_and_regular" | "regular" | Unrecognized<string>
+"standard_and_regular" | "regular" | "per_issue" | Unrecognized<string>
 ```

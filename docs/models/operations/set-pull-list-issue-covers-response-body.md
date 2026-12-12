@@ -43,6 +43,7 @@ let value: SetPullListIssueCoversResponseBody = {
     ],
     followsSeries: false,
     standing: "standard",
+    pending: false,
   },
 };
 ```

@@ -23,6 +23,7 @@ let value: GetPullListIssueCoversResponseBody = {
     options: [],
     followsSeries: true,
     standing: "standard",
+    pending: true,
   },
 };
 ```

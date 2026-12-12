@@ -22,7 +22,7 @@ let value: UpdatePullListItemResponse = {
     seriesId: 408643,
     status: "canceled",
     personalNotes: "<value>",
-    preferredCoverType: "standard_and_regular",
+    preferredCoverType: "regular",
     pullSourceId: 648847,
     pullSourceIds: [
       219182,

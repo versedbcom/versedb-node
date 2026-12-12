@@ -33,6 +33,7 @@ export type ListPullListRequest = {
 export const ListPullListPreferredCoverType = {
   StandardAndRegular: "standard_and_regular",
   Regular: "regular",
+  PerIssue: "per_issue",
 } as const;
 /**
  * Left out for a `read:showcase` token.
@@ -309,6 +310,10 @@ export type ListPullListData = {
    * Left out for a `read:showcase` token.
    */
   nextIssueCovers?: Array<NextIssueCover> | undefined;
+  /**
+   * Left out for a `read:showcase` token.
+   */
+  nextIssueCoversPending?: boolean | undefined;
   /**
    * Left out for a `read:showcase` token.
    */
@@ -874,6 +879,7 @@ export const ListPullListData$inboundSchema: z.ZodMiniType<
       next_issue_covers: types.optional(
         z.array(z.lazy(() => NextIssueCover$inboundSchema)),
       ),
+      next_issue_covers_pending: types.optional(types.boolean()),
       next_issue_variant_count: types.optional(types.number()),
       series: types.nullable(z.lazy(() => ListPullListSeries$inboundSchema)),
     }),
@@ -904,6 +910,7 @@ export const ListPullListData$inboundSchema: z.ZodMiniType<
         "is_nsfw": "isNsfw",
         "next_issue": "nextIssue",
         "next_issue_covers": "nextIssueCovers",
+        "next_issue_covers_pending": "nextIssueCoversPending",
         "next_issue_variant_count": "nextIssueVariantCount",
       });
     }),

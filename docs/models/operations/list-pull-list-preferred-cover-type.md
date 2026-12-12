@@ -7,7 +7,7 @@ Left out for a `read:showcase` token.
 ```typescript
 import { ListPullListPreferredCoverType } from "@versedbcom/sdk/models/operations";
 
-let value: ListPullListPreferredCoverType = "standard_and_regular";
+let value: ListPullListPreferredCoverType = "regular";
 
 // Open enum: unrecognized values are captured as Unrecognized<string>
 ```
@@ -15,5 +15,5 @@ let value: ListPullListPreferredCoverType = "standard_and_regular";
 ## Values
 
 ```typescript
-"standard_and_regular" | "regular" | Unrecognized<string>
+"standard_and_regular" | "regular" | "per_issue" | Unrecognized<string>
 ```

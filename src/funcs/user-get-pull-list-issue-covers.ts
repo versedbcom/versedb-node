@@ -30,7 +30,7 @@ import { Result } from "../types/fp.js";
  * Get the covers of a pull list issue.
  *
  * @remarks
- * Returns the covers of one issue of a series on the user's pull list: the main cover (the standard cover), then each variant, regular covers first, then ratio covers, then exclusives, each marked `selected` when the user is getting it. A user who has chosen nothing is getting the main cover.
+ * Returns the covers of one issue of a series on the user's pull list: the main cover (the standard cover), then each variant, regular covers first, then ratio covers, then exclusives, each marked `selected` when the user is getting it. A user who has chosen nothing is getting what the series' standing choice gives: the main cover by default, nothing under `per_issue` (`pending`).
  *
  * Needs `read:user`.
  */

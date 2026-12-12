@@ -137,6 +137,7 @@ export const SetPullListIssueCoversStanding = {
   Standard: "standard",
   StandardAndRegular: "standard_and_regular",
   Regular: "regular",
+  PerIssue: "per_issue",
 } as const;
 /**
  * The series' standing cover choice (`updatePullListItem`'s `preferred_cover_type`).
@@ -176,6 +177,10 @@ export type SetPullListIssueCoversData = {
    * The series' standing cover choice (`updatePullListItem`'s `preferred_cover_type`).
    */
   standing: SetPullListIssueCoversStanding;
+  /**
+   * The series is on `per_issue` and the user hasn't picked covers of this issue yet, so no option is `selected`.
+   */
+  pending: boolean;
 };
 
 /**
@@ -405,6 +410,7 @@ export const SetPullListIssueCoversData$inboundSchema: z.ZodMiniType<
       ),
       follows_series: types.boolean(),
       standing: SetPullListIssueCoversStanding$inboundSchema,
+      pending: types.boolean(),
     }),
     z.transform((v) => {
       return remap$(v, {

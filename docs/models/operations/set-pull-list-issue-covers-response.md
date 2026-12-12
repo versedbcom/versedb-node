@@ -54,6 +54,7 @@ let value: SetPullListIssueCoversResponse = {
       ],
       followsSeries: false,
       standing: "standard",
+      pending: false,
     },
   },
 };

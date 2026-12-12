@@ -1,19 +1,19 @@
 lockVersion: 2.0.0
 id: d54ae284-e171-41f5-99d0-d4027d6f02b4
 management:
-  docChecksum: c4ea18483e6790100e246d2c056e9788
+  docChecksum: b42f3bc530aec8e68882213a0ae2fdfb
   docVersion: 1.0.0
-  speakeasyVersion: 1.814.2
-  generationVersion: 2.970.2
-  releaseVersion: 3.0.36
-  configChecksum: 60ea85b0afd4819c3c237cd538565674
+  speakeasyVersion: 1.814.3
+  generationVersion: 2.973.1
+  releaseVersion: 3.0.37
+  configChecksum: e9e7968dd03f9cbb364a43a699f3ff24
   repoURL: https://github.com/versedbcom/versedb-node.git
   installationURL: https://github.com/versedbcom/versedb-node
   published: true
 persistentEdits:
-  generation_id: 8b43818f-298a-4267-baef-7c1ac0b27a09
-  pristine_commit_hash: b81f3827480ea64ddd34aae3b331dd2f23eabdb9
-  pristine_tree_hash: 3a3b8c987fbbdbaf53594dfa90be4974dd721b9a
+  generation_id: 442676bd-5627-4970-9608-92ec0ce69282
+  pristine_commit_hash: 73842288b336d5f0a45b089c4aea5ab4942aabfb
+  pristine_tree_hash: 817f866f1bb3c203cd9a69a5bc69388b4ee14d3d
 features:
   typescript:
     additionalDependencies: 0.1.0
@@ -2575,8 +2575,8 @@ trackedFiles:
     pristine_git_object: 274f8fe4386da1b57009d0664949f1d2d2cec3b1
   docs/models/operations/get-pull-list-issue-covers-data.md:
     id: 0eeb512a6230
-    last_write_checksum: sha1:af250904c0316a1663c20f0aef1d967702481cbe
-    pristine_git_object: 38960d2ac62b89b84bd032c9edb638e89bfdb27d
+    last_write_checksum: sha1:a0a1e86e49bd247a1570f08f76f5073feba7f197
+    pristine_git_object: f856ea7930ef0dfaf3a139857434ba9ee56bc99f
   docs/models/operations/get-pull-list-issue-covers-images.md:
     id: 546ed4bf3635
     last_write_checksum: sha1:79a0bbdf1b23efb6415229a673f5d45867b68b3d
@@ -2603,20 +2603,20 @@ trackedFiles:
     pristine_git_object: eac67c7d125bb402b4680ccbbddace33689ded58
   docs/models/operations/get-pull-list-issue-covers-response-body.md:
     id: 531e4b69b0ca
-    last_write_checksum: sha1:69109ed8b46c639eb94726acaa95f2b904892a95
-    pristine_git_object: 2bb77566a0378be1b7d1f85c56446ad2d24d2853
+    last_write_checksum: sha1:aa29f3cd34d915d8548cd9f7db289a9475488d16
+    pristine_git_object: 4c5106361fa30f300c8b1bab66fbcc1c132f49f9
   docs/models/operations/get-pull-list-issue-covers-response.md:
     id: 01d458c85227
-    last_write_checksum: sha1:f6759c027e4ae6e4edf68a962f26655fb375386f
-    pristine_git_object: fc62a5f258206a35c95a6c3059c4374641b54b5a
+    last_write_checksum: sha1:0730bffe8680ec9bb501d9d40052b5221778ae3c
+    pristine_git_object: 6f6f23dccb1f6d38858facf43a3e0324b400782d
   docs/models/operations/get-pull-list-issue-covers-shop-order.md:
     id: 4104efbb136e
     last_write_checksum: sha1:7eb0310e800170c9e6280431a7d774f80e0cf7d3
     pristine_git_object: 76fc4417652bcbd994c78e9e12dde8ef0139b6ff
   docs/models/operations/get-pull-list-issue-covers-standing.md:
     id: 008607f1c9ee
-    last_write_checksum: sha1:910f1943ae340603caa1426528260e9daf15d576
-    pristine_git_object: 80a92ebab75e29a2c922e7f41097ef8e7bdc21cc
+    last_write_checksum: sha1:c5252280d79fcd17c9d1e063169996da6ac1d17f
+    pristine_git_object: 2e5060b367c38daba3dd474f153254d034a26420
   docs/models/operations/get-series-characters-alter-ego.md:
     id: 00a6e4f1061d
     last_write_checksum: sha1:ff46eac8da98af00ad75702450e6443972f1620e
@@ -3719,8 +3719,8 @@ trackedFiles:
     pristine_git_object: 44737db4cd907dc9a786d03368f7e64cd868acc8
   docs/models/operations/list-pull-list-data.md:
     id: 1182b98b09e2
-    last_write_checksum: sha1:ce89e6faa8769f1e5850202d3e7f1e4f1e6054ed
-    pristine_git_object: b5e758bfad8babd6a00082426c7ecc3d73e3f75d
+    last_write_checksum: sha1:3ca388b66f8c6a0ae907f382960d46b7044501ed
+    pristine_git_object: 59f650321c84610f2c9ed1d3efb15acfa533c430
   docs/models/operations/list-pull-list-kind.md:
     id: 25a5cc6b10fc
     last_write_checksum: sha1:3de1179ff3e15eb95fbbf9bf5715f34f12e95bf5
@@ -3739,8 +3739,8 @@ trackedFiles:
     pristine_git_object: cf5fd06a3a61eb350b9baeaebb115733a3d7fe64
   docs/models/operations/list-pull-list-preferred-cover-type.md:
     id: ca395d48d969
-    last_write_checksum: sha1:943916cf9a6a84bcb6a4196b05afccf5d838e16b
-    pristine_git_object: cc7225e62f321b7423edeb0f82913ae784bd7d9c
+    last_write_checksum: sha1:20f640d89b0d9a011798ba103f195234d6644a63
+    pristine_git_object: 6192efe3ee1b56a1b18f1e245fb92fb8e11c4a2a
   docs/models/operations/list-pull-list-request.md:
     id: ec8a8960dc39
     last_write_checksum: sha1:146997dddbf1abe6566d15b6daa360df1ab891be
@@ -4615,8 +4615,8 @@ trackedFiles:
     pristine_git_object: 4d899d9bcddc641935df67d43a64ffd300b92aac
   docs/models/operations/preferred-cover-type-request.md:
     id: abe59595d3c7
-    last_write_checksum: sha1:709f7888e7d9d93ca5331302dd0b89df304d7888
-    pristine_git_object: 41a7a92bf1b3c9b66ba2f7ba8798dc34cc88e791
+    last_write_checksum: sha1:c6b5a8ecccc95d8331b7fd1c4c030400f3b54024
+    pristine_git_object: 444229fd4e038cf782a3bf4a499006b1fce2dabe
   docs/models/operations/price-history.md:
     id: 088d8fc99468
     last_write_checksum: sha1:9c4e202d3d357baf30ddfb5e5dea246ae0b2b7bb
@@ -4767,8 +4767,8 @@ trackedFiles:
     pristine_git_object: f4416288b6895e97ed1760cb717a67b2e57ff780
   docs/models/operations/set-pull-list-issue-covers-data.md:
     id: 6a41031c8ec2
-    last_write_checksum: sha1:8923f97d5b3d87a8e246df67f2365cc7229e9669
-    pristine_git_object: 977a00b6a3212d40d81315fc90781c96c48ecdcb
+    last_write_checksum: sha1:8cc30e406b320015a9b3ab7031e507669dbfb737
+    pristine_git_object: a2ee1ea67a540dadad64e1f9df35dda9c6615961
   docs/models/operations/set-pull-list-issue-covers-images.md:
     id: 9fdc35932e77
     last_write_checksum: sha1:77a0e682e173e62d98826b8da75516b7832e4d94
@@ -4799,20 +4799,20 @@ trackedFiles:
     pristine_git_object: da91814354ba5e3ff41cc6ff8149f80937b9c200
   docs/models/operations/set-pull-list-issue-covers-response-body.md:
     id: a897bd9e9575
-    last_write_checksum: sha1:29c9a6622dbb8837662d8bb749f34310f7a59c77
-    pristine_git_object: 7580481176da2c68a3fbf0d94eb0308039a1a23f
+    last_write_checksum: sha1:a7fa7fd94f2b9b73d0003b838cf1fc96986b7810
+    pristine_git_object: 0caaa67f2edc4487ee8014f5310e3d8215f1c2d6
   docs/models/operations/set-pull-list-issue-covers-response.md:
     id: ad3bf20d3a24
-    last_write_checksum: sha1:313a3b01604e0d5253b609a616741131cafdbabb
-    pristine_git_object: 4d7d67c2ec42543d30c52af61535d49cf2df7b4a
+    last_write_checksum: sha1:921f1732497f5d5b37da96721e54c0e6889b3ed2
+    pristine_git_object: 1cb739cd39dbb25bc6b11a34bb1b412377441e16
   docs/models/operations/set-pull-list-issue-covers-shop-order.md:
     id: 7179906dca9a
     last_write_checksum: sha1:772263a7fc6e9d1a3915a4b8f4761fb1df6a564d
     pristine_git_object: 63a62535c1ade5638bf592c938aa10c122834bb7
   docs/models/operations/set-pull-list-issue-covers-standing.md:
     id: 71218e1a96c6
-    last_write_checksum: sha1:cbf576fb21408d0d0b86759bde47937879c83e92
-    pristine_git_object: abc81bb213ddc310a04dcfb91363279f4ac6ebe4
+    last_write_checksum: sha1:dbd1e372e4e39451cfaf08bf87aa01cd46e553c2
+    pristine_git_object: 4945aa8083bbf1d1d31be5d1e32949c8e360b804
   docs/models/operations/social-links-union.md:
     id: 7e2a9d47c214
     last_write_checksum: sha1:32c47b97bc5ceaf13595a4a6c6bd5fba2c8fc032
@@ -5179,8 +5179,8 @@ trackedFiles:
     pristine_git_object: 01ccbd808a1b8f09f3cda483681cbd9d7679e45c
   docs/models/operations/update-pull-list-item-preferred-cover-type-response.md:
     id: c7ef2716cb60
-    last_write_checksum: sha1:7010719a0bc92b370f9f6bf05e67e50cddcc2ee9
-    pristine_git_object: 437881e4dffda51b3873e011838b89dfa164ff2e
+    last_write_checksum: sha1:1e39cfa8e5332d36bc6829739b723546829a8184
+    pristine_git_object: 074fe6f31bcefbdd9ee473106be47572a5bfa8b8
   docs/models/operations/update-pull-list-item-request-body.md:
     id: f38c810f628b
     last_write_checksum: sha1:1edbd444c5a44178ee0b4436ad37c51f42f8f8ad
@@ -5195,8 +5195,8 @@ trackedFiles:
     pristine_git_object: 164831f1da3d6a19009716899c94c166c715c128
   docs/models/operations/update-pull-list-item-response.md:
     id: fd4b81d922e7
-    last_write_checksum: sha1:3fff2dbcff92f270752b044ed0a3f674c359721f
-    pristine_git_object: 904800c8850e338a542bb4858826d7cd359c2b40
+    last_write_checksum: sha1:f01df05ed057604ee49430043cedae56522b41d1
+    pristine_git_object: f30a494f8f1af6c87b6b50e57f2b0665a26ad38a
   docs/models/operations/update-pull-list-item-status-request.md:
     id: 61a0d39d1069
     last_write_checksum: sha1:bfd43fc21ca0d59ea8f86082c540af977d06fffa
@@ -5399,8 +5399,8 @@ trackedFiles:
     pristine_git_object: 38c84955cf0753cae45d0997a36f2668804893d7
   docs/sdks/user/README.md:
     id: 437dd7dc6e30
-    last_write_checksum: sha1:c9a6774bb2cb0c2bb7a8d97ee961d07f53c471ba
-    pristine_git_object: f9b125907b632787cdfb8e461e3d6d02d2a14c96
+    last_write_checksum: sha1:4cb0640648518d27e7809581c70abfd93457e915
+    pristine_git_object: d9ee4c90d4b8cca9df88802ba92d42bba0b25b7d
   examples/.env.template:
     id: 52cbe5afed92
     last_write_checksum: sha1:3715b3a4166fddd0b45f707892f15189725085e4
@@ -5419,12 +5419,12 @@ trackedFiles:
     pristine_git_object: ecffeb89ec7a40b74d527168b2ecf23d81f8cc94
   jsr.json:
     id: 7f6ab7767282
-    last_write_checksum: sha1:9b91d3f1f756f1256768f673fb7abe5a805aac35
-    pristine_git_object: 13b8a0fe123b2b9f3aaf4e2591b60b430c946d49
+    last_write_checksum: sha1:2514be4c45c6d34509019a4d41f6c180efddc9ca
+    pristine_git_object: 2dbdf9abbcef9963216efffd9028282e1c2ad8a1
   package.json:
     id: 7030d0b2f71b
-    last_write_checksum: sha1:e54f3029a195527d783086fbdcf5c52f31fd18f3
-    pristine_git_object: 56c53cc5e88268acb8c14adec1a964ef462eabe6
+    last_write_checksum: sha1:aed5a485d6485fac87dd409df89ead246582de60
+    pristine_git_object: 6cfd881842793c3a1097498daf1be92c9a8d89f2
   src/core.ts:
     id: f431fdbcd144
     last_write_checksum: sha1:ad0063bee03825028052e52cef3fa240c6101bdf
@@ -5775,8 +5775,8 @@ trackedFiles:
     pristine_git_object: 0f5b6aff3c9aa9df2663d8118b0495dccb85e404
   src/funcs/user-get-pull-list-issue-covers.ts:
     id: ee56a8091481
-    last_write_checksum: sha1:ecf1ca1ddc4956ff409f56da945d72a0f7269130
-    pristine_git_object: 6eb52da29b82c39806a06a3f812b6b8f6422f17b
+    last_write_checksum: sha1:ff6278001fa29312ce1feaca591dccfefc71fc98
+    pristine_git_object: bcf91781b9f20661bf2f027612e6309a1e215522
   src/funcs/user-get-the-authenticated-user.ts:
     id: eaa664c031c8
     last_write_checksum: sha1:6e3fd18222634f4cb3e562592ff639411cbd60b0
@@ -5843,8 +5843,8 @@ trackedFiles:
     pristine_git_object: 6f35af2d670fd18ece2f777d978675a96c7a8030
   src/funcs/user-update-pull-list-item.ts:
     id: ff71bc8063dc
-    last_write_checksum: sha1:7e34bf5714f3c42675e6854d2bcad121372ade3a
-    pristine_git_object: 530f311d5ff3f1178e3a4eb55032fa8781691333
+    last_write_checksum: sha1:0bcc41e270c63f43708b79bcaf8dfd40441b363c
+    pristine_git_object: 14bd1e0781e922e18fc4a3431f1e12a32dc452f0
   src/hooks/hooks.ts:
     id: a2463fc6f69b
     last_write_checksum: sha1:3a90d88b4c6c07247db8e5f6441a79538232394e
@@ -5867,8 +5867,8 @@ trackedFiles:
     pristine_git_object: 44be0eae8246521b230e8e711a88eff738fc015d
   src/lib/config.ts:
     id: 320761608fb3
-    last_write_checksum: sha1:439ce7d80567d1f1c8a5f02f7ec9ca53b81391c9
-    pristine_git_object: 49ee14a2a62385cc88826137fe06f88603ed1bfb
+    last_write_checksum: sha1:6ab927071a118bba965a806418591e57c0ca2412
+    pristine_git_object: 505a99a00be7576686f4ea6a85b311bcb8e1ab95
   src/lib/encodings.ts:
     id: 3bd8ead98afd
     last_write_checksum: sha1:d49408b88c0328b6ff59dc02466fc956dfd3c706
@@ -6531,8 +6531,8 @@ trackedFiles:
     pristine_git_object: 81e6c9398bd6c363013478c82565a854a4fccc7e
   src/models/operations/get-pull-list-issue-covers.ts:
     id: 4a7d1918a296
-    last_write_checksum: sha1:5708b3c224c0309cadfb53eb2f1a5ab434dbd3a8
-    pristine_git_object: 2289278a81f51b335cd27691cc4b0b9e1996e95f
+    last_write_checksum: sha1:525b093b5f6534867aca9c0e6671215b6ad1c3ed
+    pristine_git_object: 229dd4fd8017c40394892e68b44e9b74dc6afbc3
   src/models/operations/get-series-characters.ts:
     id: 9347a6c676b1
     last_write_checksum: sha1:4087208b744f12929bbb6642b084d777669cac77
@@ -6651,8 +6651,8 @@ trackedFiles:
     pristine_git_object: 118a41b2f6c2a5ec86d960b41a3ad9ddb3d6ba66
   src/models/operations/list-pull-list.ts:
     id: 4ca691952b4c
-    last_write_checksum: sha1:ba6715cf917f1f9895677c55c0aad8652c820d52
-    pristine_git_object: f197cc208f6b5abdd95cdb842180d48fb02fbb44
+    last_write_checksum: sha1:f17607a0f65e3044d422d854e03dec37551dd310
+    pristine_git_object: 963bc3de4bcbcbb34ccca3f29bdc77b3f69d6da5
   src/models/operations/list-read-status.ts:
     id: 56180e5af0d3
     last_write_checksum: sha1:cba7105c42f85b28f544ccb6a7d3a0dbaca4d6aa
@@ -6735,8 +6735,8 @@ trackedFiles:
     pristine_git_object: 5c7f895cb50f924cc278cf0fb32956202004d017
   src/models/operations/set-pull-list-issue-covers.ts:
     id: 7c13e5561a96
-    last_write_checksum: sha1:12fb085dd0efc65a0a5331a7e38194d5faff39c4
-    pristine_git_object: d2fbe5d8186ba8ffe7d919a8a01d015757ec279d
+    last_write_checksum: sha1:bf6dda906b467edd123f5666e7d7def89513d83d
+    pristine_git_object: d594adc0e9b5b1b5426512d344f767290eeb982e
   src/models/operations/stop-a-list-updating-itself.ts:
     id: 0ebf8db0e86c
     last_write_checksum: sha1:2489e47fabc1efe484910bb6573e82b3a943e05a
@@ -6767,8 +6767,8 @@ trackedFiles:
     pristine_git_object: 5b08ad6f94b0c2ab130370dd0e0bacc854d12ee6
   src/models/operations/update-pull-list-item.ts:
     id: dcab342b1a5d
-    last_write_checksum: sha1:462b8411ced53bcb733320dc31c57925955bf0ab
-    pristine_git_object: 3c0c00741228e7e9d57d711411827876ad3e8a53
+    last_write_checksum: sha1:0e7760ab54ceef6566c4ec78a0d54e3e58e98c91
+    pristine_git_object: e757ac2b3441da20c997ab940fb1bd78e13baf45
   src/models/operations/view-yearly-reading-statistics.ts:
     id: 12cde4220533
     last_write_checksum: sha1:311ff5c1c827486a6c8a61c9cbe71d7732c7f693
@@ -6975,12 +6975,12 @@ trackedFiles:
     pristine_git_object: 29b026a5695811ea8b80a7a72841ae5762e4636e
   src/sdk/user.lazy.ts:
     id: 6687606f8fd4
-    last_write_checksum: sha1:a530fd2f100afc0b11d6c76707a49fd89a28a14c
-    pristine_git_object: ee365267a2056f2c642b01953d28943a8bc8e221
+    last_write_checksum: sha1:56710834bcb9c27d6f88499b5f310ab2ad397fa2
+    pristine_git_object: 9ec021ae744070c30574aa4d58f24170e6ea6797
   src/sdk/user.ts:
     id: 363e2a871b31
-    last_write_checksum: sha1:485f797ae636c1534e9a55bf5044fa4bdc211332
-    pristine_git_object: a5dd07b2ef623ebfb9875949d27f3b9fc316e693
+    last_write_checksum: sha1:eeb315517232e26325bb512e39544cedf351fb8e
+    pristine_git_object: d7bd6ac6ac660c5fe9cfec8a34ff87bba7dea49a
   src/types/async.ts:
     id: fac8da972f86
     last_write_checksum: sha1:675d04bb4b4081dc3482f18de98674f9b446e7b4
@@ -9147,7 +9147,7 @@ examples:
           issue_id: 5432
       responses:
         "200":
-          application/json: {"data": {"issue_id": 5432, "series_id": 456, "skipped": true, "linked_shops": [], "linked_shop": "Third Eye Comics", "shop_order": "set", "options": [{"variant_id": 789, "code": "B", "name": "Cover B Jock Variant", "type": "cover_variant", "ratio": "1:25", "kind": "regular", "images": {"thumb": "https://...-thumb.webp", "cover_sm": "https://...-cover_sm.webp", "cover_md": "https://...-cover_md.webp", "cover_lg": "https://...-cover_lg.webp"}, "price": "4.99", "price_from_issue": true, "currency": "USD", "cover_nsfw": true, "selected": true}], "follows_series": true, "standing": "standard"}}
+          application/json: {"data": {"issue_id": 5432, "series_id": 456, "skipped": true, "linked_shops": [], "linked_shop": "Third Eye Comics", "shop_order": "set", "options": [{"variant_id": 789, "code": "B", "name": "Cover B Jock Variant", "type": "cover_variant", "ratio": "1:25", "kind": "regular", "images": {"thumb": "https://...-thumb.webp", "cover_sm": "https://...-cover_sm.webp", "cover_md": "https://...-cover_md.webp", "cover_lg": "https://...-cover_lg.webp"}, "price": "4.99", "price_from_issue": true, "currency": "USD", "cover_nsfw": true, "selected": true}], "follows_series": true, "standing": "standard", "pending": true}}
         "401":
           application/json: {"message": "Unauthenticated."}
         "403":
@@ -9165,7 +9165,7 @@ examples:
         application/json: {"standard": true, "variant_ids": [789]}
       responses:
         "200":
-          application/json: {"data": {"issue_id": 5432, "series_id": 456, "skipped": true, "linked_shops": [], "linked_shop": "Third Eye Comics", "shop_order": "set", "options": [{"variant_id": 789, "code": "B", "name": "Cover B Jock Variant", "type": "cover_variant", "ratio": "1:25", "kind": "regular", "images": {"thumb": "https://...-thumb.webp", "cover_sm": "https://...-cover_sm.webp", "cover_md": "https://...-cover_md.webp", "cover_lg": "https://...-cover_lg.webp"}, "price": "4.99", "price_from_issue": false, "currency": "USD", "cover_nsfw": false, "selected": false}], "follows_series": false, "standing": "standard"}}
+          application/json: {"data": {"issue_id": 5432, "series_id": 456, "skipped": true, "linked_shops": [], "linked_shop": "Third Eye Comics", "shop_order": "set", "options": [{"variant_id": 789, "code": "B", "name": "Cover B Jock Variant", "type": "cover_variant", "ratio": "1:25", "kind": "regular", "images": {"thumb": "https://...-thumb.webp", "cover_sm": "https://...-cover_sm.webp", "cover_md": "https://...-cover_md.webp", "cover_lg": "https://...-cover_lg.webp"}, "price": "4.99", "price_from_issue": false, "currency": "USD", "cover_nsfw": false, "selected": false}], "follows_series": false, "standing": "standard", "pending": true}}
         "401":
           application/json: {"message": "Unauthenticated."}
         "403":
@@ -9229,3 +9229,4 @@ examples:
         "429":
           application/json: {"message": "Too Many Attempts."}
 examplesVersion: 1.0.2
+releaseNotes: "## Typescript SDK Changes:\n* `versedb.user.listPullList()`:  `response.data[]` **Changed**\n* `versedb.user.getPullListIssueCovers()`:  `response.data` **Changed**\n* `versedb.user.setPullListIssueCovers()`:  `response.data` **Changed**\n* `versedb.user.updatePullListItem()`: \n  *  `request.body.preferredCoverType.enum(perIssue)` **Added**\n  *  `response.preferredCoverType.enum(perIssue)` **Added**\n"

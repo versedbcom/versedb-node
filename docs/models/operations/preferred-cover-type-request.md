@@ -13,5 +13,5 @@ let value: PreferredCoverTypeRequest = "standard_and_regular";
 ## Values
 
 ```typescript
-"standard" | "standard_and_regular" | "regular"
+"standard" | "standard_and_regular" | "regular" | "per_issue"
 ```

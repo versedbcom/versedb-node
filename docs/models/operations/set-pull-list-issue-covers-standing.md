@@ -15,5 +15,5 @@ let value: SetPullListIssueCoversStanding = "standard";
 ## Values
 
 ```typescript
-"standard" | "standard_and_regular" | "regular" | Unrecognized<string>
+"standard" | "standard_and_regular" | "regular" | "per_issue" | Unrecognized<string>
 ```
