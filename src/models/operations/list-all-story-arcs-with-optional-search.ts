@@ -15,11 +15,11 @@ export type ListAllStoryArcsWithOptionalSearchRequest = {
    */
   q?: string | undefined;
   /**
-   * Filter by status (active, ended, upcoming, cancelled).
+   * Filter by status (active, ended, upcoming, cancelled). Separate several with commas (active,upcoming) to match any of them.
    */
   status?: string | undefined;
   /**
-   * Filter by type (main_story, side_story, tie_in_arc, mini_series_arc, crossover_event, prelude, epilogue, other).
+   * Filter by type (main_story, side_story, tie_in_arc, mini_series_arc, crossover_event, prelude, epilogue, other). Separate several with commas (main_story,crossover_event) to match any of them.
    */
   type?: string | undefined;
   /**

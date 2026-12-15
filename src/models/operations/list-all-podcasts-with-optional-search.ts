@@ -15,11 +15,11 @@ export type ListAllPodcastsWithOptionalSearchRequest = {
    */
   q?: string | undefined;
   /**
-   * Filter by type (podcast or youtube).
+   * Filter by type (podcast or youtube). Separate several with commas (podcast,youtube) to match any of them.
    */
   type?: string | undefined;
   /**
-   * Filter by language code (e.g., en, ja, fr).
+   * Filter by language code (e.g., en, ja, fr). Separate several with commas (en,ja) to match any of them.
    */
   language?: string | undefined;
   /**

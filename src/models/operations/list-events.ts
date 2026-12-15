@@ -15,7 +15,7 @@ export type ListEventsRequest = {
    */
   q?: string | undefined;
   /**
-   * Filter by type (convention or store_event).
+   * Filter by type (convention or store_event). Separate several with commas (convention,store_event) to match any.
    */
   type?: string | undefined;
   /**
@@ -47,7 +47,7 @@ export type ListEventsRequest = {
    */
   weekend?: boolean | undefined;
   /**
-   * Only events starting in this month, as YYYY-MM.
+   * Only events starting in this month, as YYYY-MM. Separate several with commas (2026-07,2026-08) to match any.
    */
   month?: string | undefined;
   /**

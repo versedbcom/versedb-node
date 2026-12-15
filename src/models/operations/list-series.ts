@@ -67,7 +67,7 @@ export type ListSeriesRequest = {
    */
   endYear?: number | undefined;
   /**
-   * Filter by the decade the series began, written as a four-digit year ending in s. Accepts 1900s through the current decade.
+   * Filter by the decade the series began, written as a four-digit year ending in s. Separate several with commas (1990s,2000s) to match any of them. Accepts 1900s through the current decade.
    */
   decade?: string | undefined;
   /**

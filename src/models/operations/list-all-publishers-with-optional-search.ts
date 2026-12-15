@@ -15,7 +15,7 @@ export type ListAllPublishersWithOptionalSearchRequest = {
    */
   q?: string | undefined;
   /**
-   * Filter by primary medium (comic, manga, manhwa, manhua, bande_dessinee, magazine).
+   * Filter by primary medium (comic, manga, manhwa, manhua, bande_dessinee, magazine). Separate several with commas (manga,manhwa) to match any of them.
    */
   medium?: string | undefined;
   /**

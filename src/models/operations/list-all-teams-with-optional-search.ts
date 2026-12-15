@@ -19,7 +19,7 @@ export type ListAllTeamsWithOptionalSearchRequest = {
    */
   characterIds?: string | undefined;
   /**
-   * Filter by status: active (never disbanded) or disbanded.
+   * Filter by status: active (never disbanded) or disbanded. Separate both with a comma (active,disbanded) to match either.
    */
   status?: string | undefined;
   /**
