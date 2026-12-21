@@ -80,6 +80,11 @@ export type GetIssueCharactersData = {
   name: string;
   slug: string;
   realName: string | null;
+  /**
+   * Always null for compatibility with v1 clients.
+   *
+   * @deprecated field: This will be removed in a future release, please migrate away from it as soon as possible.
+   */
   description: string | null;
   /**
    * Other identities, as stored: a list of strings in production.
@@ -103,7 +108,17 @@ export type GetIssueCharactersData = {
   gender: string | null;
   createdAt: string | null;
   updatedAt: string | null;
+  /**
+   * Always null for compatibility with v1 clients.
+   *
+   * @deprecated field: This will be removed in a future release, please migrate away from it as soon as possible.
+   */
   deletedAt: string | null;
+  /**
+   * Always null for compatibility with v1 clients.
+   *
+   * @deprecated field: This will be removed in a future release, please migrate away from it as soon as possible.
+   */
   lastEditedBy: number | null;
   lastEditedAt: string | null;
   publicListsCount: number;

@@ -15,7 +15,7 @@ let value: ListKeyIssueReasonsResponse = {
         id: 1,
         name: "1st Appearance",
         category: "appearance",
-        description: "First appearance of a character.",
+        description: null,
       },
     ],
   },

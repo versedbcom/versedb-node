@@ -55,6 +55,11 @@ export type GetSeriesCreatorsData = {
   slug: string;
   roleId: number | null;
   profilePhotoPath: string | null;
+  /**
+   * Always null for compatibility with v1 clients.
+   *
+   * @deprecated field: This will be removed in a future release, please migrate away from it as soon as possible.
+   */
   biography: string | null;
   gender: string | null;
   birth: string | null;
@@ -64,11 +69,21 @@ export type GetSeriesCreatorsData = {
   links: { [k: string]: any } | null;
   createdAt: string | null;
   updatedAt: string | null;
+  /**
+   * Always null for compatibility with v1 clients.
+   *
+   * @deprecated field: This will be removed in a future release, please migrate away from it as soon as possible.
+   */
   deletedAt: string | null;
   aliases: Array<string> | null;
   cachedIssuesCount: number;
   cachedSeriesCount: number;
   cachedTitlesCount: number;
+  /**
+   * Always null for compatibility with v1 clients.
+   *
+   * @deprecated field: This will be removed in a future release, please migrate away from it as soon as possible.
+   */
   lastEditedBy: number | null;
   lastEditedAt: string | null;
   publicListsCount: number;

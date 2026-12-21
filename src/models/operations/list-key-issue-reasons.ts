@@ -31,6 +31,11 @@ export type ListKeyIssueReasonsData = {
    * appearance, story, creator, market or media.
    */
   category: string | null;
+  /**
+   * Always null for compatibility with v1 clients.
+   *
+   * @deprecated field: This will be removed in a future release, please migrate away from it as soon as possible.
+   */
   description: string | null;
 };
 

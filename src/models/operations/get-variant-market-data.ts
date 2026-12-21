@@ -169,7 +169,7 @@ export type GetVariantMarketDataData = {
   issueId: number;
   variantId: number;
   /**
-   * Whether the variant's issue has market data. When false, `values` is null and `prices_by_grade` is empty.
+   * Whether the variant's issue has market data. When false, its sale figures are null and its prices by grade are empty.
    */
   marketEnabled: boolean;
   /**
