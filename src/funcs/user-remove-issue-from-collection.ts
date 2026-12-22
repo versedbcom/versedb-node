@@ -31,7 +31,7 @@ import * as types$ from "../types/primitives.js";
  * Remove issue from collection.
  *
  * @remarks
- * Removes one of the user's copies of the issue: the copy `collection_item_id` names, else the oldest copy (of `variant_id`'s cover when one is sent). Each may come in the query or the body.
+ * Removes one of the user's copies of the issue: the copy `collection_item_id` names, else the oldest print copy (of `variant_id`'s cover when one is sent). A digital copy is removed only by its `collection_item_id`: with no print copy and no id the answer is the 404. Each may come in the query or the body.
  */
 export function userRemoveIssueFromCollection(
   client: VerseDBCore,

@@ -31,7 +31,7 @@ import { Result } from "../types/fp.js";
  *
  * @remarks
  * Checks if an issue (optionally a specific variant) is in the user's collection: the copies still held (sold ones
- * left out), oldest first, and the first of them in full.
+ * left out), print and digital, oldest first, and the first print copy in full (the first digital one with no print copy).
  *
  * Needs `read:user`.
  */

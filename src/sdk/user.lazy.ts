@@ -624,7 +624,7 @@ export class User extends ClientSDK {
    *
    * @remarks
    * Checks if an issue (optionally a specific variant) is in the user's collection: the copies still held (sold ones
-   * left out), oldest first, and the first of them in full.
+   * left out), print and digital, oldest first, and the first print copy in full (the first digital one with no print copy).
    *
    * Needs `read:user`.
    */
@@ -858,7 +858,7 @@ export class User extends ClientSDK {
    * Remove issue from collection.
    *
    * @remarks
-   * Removes one of the user's copies of the issue: the copy `collection_item_id` names, else the oldest copy (of `variant_id`'s cover when one is sent). Each may come in the query or the body.
+   * Removes one of the user's copies of the issue: the copy `collection_item_id` names, else the oldest print copy (of `variant_id`'s cover when one is sent). A digital copy is removed only by its `collection_item_id`: with no print copy and no id the answer is the 404. Each may come in the query or the body.
    */
   async removeIssueFromCollection(
     request: operations.RemoveIssueFromCollectionRequest,
@@ -875,7 +875,7 @@ export class User extends ClientSDK {
    * Update collection item.
    *
    * @remarks
-   * Updates one of the user's copies of the issue: the copy `collection_item_id` names (query or body), else the oldest copy (of the query's `variant_id` cover when one is sent). Only the fields sent change; `tags` replaces the copy's tags. `is_read`, `read_at` and `read_undated` set the issue's read status too: `is_read` with no `read_at` marks it read with no date (an existing read keeps its date).
+   * Updates one of the user's copies of the issue: the copy `collection_item_id` names (query or body), else the oldest print copy (of the query's `variant_id` cover when one is sent), else the oldest digital one. Only the fields sent change; `tags` replaces the copy's tags. `is_read`, `read_at` and `read_undated` set the issue's read status too: `is_read` with no `read_at` marks it read with no date (an existing read keeps its date).
    */
   async updateCollectionItem(
     request: operations.UpdateCollectionItemRequest,

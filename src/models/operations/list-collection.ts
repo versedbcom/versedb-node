@@ -29,6 +29,10 @@ export type ListCollectionRequest = {
    */
   format?: string | undefined;
   /**
+   * Filter to print or digital copies. One of: print, digital. A copy with no stored format is print.
+   */
+  copyType?: string | undefined;
+  /**
    * Filter to graded (true) or raw (false) copies.
    */
   graded?: boolean | undefined;
@@ -382,6 +386,7 @@ export type ListCollectionRequest$Outbound = {
   page?: number | undefined;
   search?: string | undefined;
   format?: string | undefined;
+  copy_type?: string | undefined;
   graded?: boolean | undefined;
   is_signed?: boolean | undefined;
   condition?: string | undefined;
@@ -409,6 +414,7 @@ export const ListCollectionRequest$outboundSchema: z.ZodMiniType<
       page: z.optional(z.int()),
       search: z.optional(z.string()),
       format: z.optional(z.string()),
+      copyType: z.optional(z.string()),
       graded: z.optional(z.boolean()),
       isSigned: z.optional(z.boolean()),
       condition: z.optional(z.string()),
@@ -427,6 +433,7 @@ export const ListCollectionRequest$outboundSchema: z.ZodMiniType<
     z.transform((v) => {
       return remap$(v, {
         perPage: "per_page",
+        copyType: "copy_type",
         isSigned: "is_signed",
         forSale: "for_sale",
         forTrade: "for_trade",

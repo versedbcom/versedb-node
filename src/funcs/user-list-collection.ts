@@ -109,6 +109,7 @@ async function $do(
 
   const query = encodeFormQuery({
     "condition": payload?.condition,
+    "copy_type": payload?.copy_type,
     "for_sale": payload?.for_sale,
     "for_trade": payload?.for_trade,
     "format": payload?.format,

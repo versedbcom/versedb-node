@@ -301,12 +301,26 @@ export type CheckIssueInCollectionData = {
  * Success
  */
 export type CheckIssueInCollectionResponseBody = {
+  /**
+   * Whether the user holds a print copy. A copy with no format is print.
+   */
   inCollection: boolean;
+  /**
+   * Whether the user holds a digital copy.
+   */
+  inDigitalCollection: boolean;
   /**
    * The issue is more than a day from its release, so it cannot be added yet.
    */
   isUnreleased: boolean;
+  /**
+   * The number of print copies.
+   */
   copiesCount: number;
+  /**
+   * The number of digital copies.
+   */
+  digitalCopiesCount: number;
   copies: Array<Copy>;
   /**
    * The first copy, or null when there is none.
@@ -821,8 +835,10 @@ export const CheckIssueInCollectionResponseBody$inboundSchema: z.ZodMiniType<
   z.pipe(
     z.object({
       in_collection: types.boolean(),
+      in_digital_collection: types.boolean(),
       is_unreleased: types.boolean(),
       copies_count: types.number(),
+      digital_copies_count: types.number(),
       copies: z.array(z.lazy(() => Copy$inboundSchema)),
       data: types.nullable(
         z.lazy(() => CheckIssueInCollectionData$inboundSchema),
@@ -831,8 +847,10 @@ export const CheckIssueInCollectionResponseBody$inboundSchema: z.ZodMiniType<
     z.transform((v) => {
       return remap$(v, {
         "in_collection": "inCollection",
+        "in_digital_collection": "inDigitalCollection",
         "is_unreleased": "isUnreleased",
         "copies_count": "copiesCount",
+        "digital_copies_count": "digitalCopiesCount",
       });
     }),
   )

@@ -9,29 +9,11 @@ import { CheckIssueInCollectionResponseBody } from "@versedbcom/sdk/models/opera
 
 let value: CheckIssueInCollectionResponseBody = {
   inCollection: false,
-  isUnreleased: true,
+  inDigitalCollection: true,
+  isUnreleased: false,
   copiesCount: 1,
-  copies: [
-    {
-      id: 1001,
-      variantId: 789,
-      coverKind: "catalog",
-      variantLabel: "Cover B",
-      condition: "NM",
-      graded: true,
-      gradeScore: "9.8",
-      gradingCompany: "CGC",
-      isSigned: true,
-      signedBy: "Stan Lee",
-      isCgcSs: true,
-      format: "single",
-      storageLocation: "Long box 3",
-      purchasedAt: "2024-01-15T00:00:00+00:00",
-      notes: "First print",
-      createdAt: "2024-01-15T10:30:00+00:00",
-      updatedAt: "2024-01-15T10:30:00+00:00",
-    },
-  ],
+  digitalCopiesCount: 0,
+  copies: [],
   data: {
     id: 1001,
     userId: 42,
@@ -55,10 +37,10 @@ let value: CheckIssueInCollectionResponseBody = {
     format: "single",
     storageLocation: "Long box 3",
     pricePaid: "3.99",
-    isVariant: true,
+    isVariant: false,
     variantDescription: "Cover B",
     variantType: "cover",
-    graded: false,
+    graded: true,
     gradeScore: "9.8",
     gradingCompany: "CGC",
     gradingNumber: "1234567001",
@@ -86,14 +68,14 @@ let value: CheckIssueInCollectionResponseBody = {
     isSigned: true,
     signedBy: "Stan Lee",
     signatureWitness: "CGC",
-    signatureAuthenticated: false,
+    signatureAuthenticated: true,
     isCgcSs: true,
     printNumber: "1",
     estimatedValue: "125.00",
     valueLastUpdated: "2024-01-15T00:00:00.000000Z",
     status: "owned",
-    forSale: false,
-    forTrade: true,
+    forSale: true,
+    forTrade: false,
     soldAt: "2024-01-15T00:00:00.000000Z",
     priceSold: "150.00",
     coverScanUrl: "https://...-cover_md.webp",
@@ -152,8 +134,10 @@ let value: CheckIssueInCollectionResponseBody = {
 
 | Field                                                                                              | Type                                                                                               | Required                                                                                           | Description                                                                                        | Example                                                                                            |
 | -------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------- |
-| `inCollection`                                                                                     | *boolean*                                                                                          | :heavy_check_mark:                                                                                 | N/A                                                                                                |                                                                                                    |
+| `inCollection`                                                                                     | *boolean*                                                                                          | :heavy_check_mark:                                                                                 | Whether the user holds a print copy. A copy with no format is print.                               |                                                                                                    |
+| `inDigitalCollection`                                                                              | *boolean*                                                                                          | :heavy_check_mark:                                                                                 | Whether the user holds a digital copy.                                                             |                                                                                                    |
 | `isUnreleased`                                                                                     | *boolean*                                                                                          | :heavy_check_mark:                                                                                 | The issue is more than a day from its release, so it cannot be added yet.                          |                                                                                                    |
-| `copiesCount`                                                                                      | *number*                                                                                           | :heavy_check_mark:                                                                                 | N/A                                                                                                | 1                                                                                                  |
+| `copiesCount`                                                                                      | *number*                                                                                           | :heavy_check_mark:                                                                                 | The number of print copies.                                                                        | 1                                                                                                  |
+| `digitalCopiesCount`                                                                               | *number*                                                                                           | :heavy_check_mark:                                                                                 | The number of digital copies.                                                                      | 0                                                                                                  |
 | `copies`                                                                                           | [operations.Copy](../../models/operations/copy.md)[]                                               | :heavy_check_mark:                                                                                 | N/A                                                                                                |                                                                                                    |
 | `data`                                                                                             | [operations.CheckIssueInCollectionData](../../models/operations/check-issue-in-collection-data.md) | :heavy_check_mark:                                                                                 | The first copy, or null when there is none.                                                        |                                                                                                    |
