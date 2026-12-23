@@ -1,19 +1,19 @@
 lockVersion: 2.0.0
 id: d54ae284-e171-41f5-99d0-d4027d6f02b4
 management:
-  docChecksum: e2144fa12ee7944a79618a0c2c2ed7ae
+  docChecksum: 76968532f1f69419428647ceca758e57
   docVersion: 1.0.0
   speakeasyVersion: 1.814.8
   generationVersion: 2.973.9
-  releaseVersion: 3.0.40
-  configChecksum: cfd384d2efd744c9120b2bbcf73d7343
+  releaseVersion: 3.0.41
+  configChecksum: 18d83df3814e7bcf7d57e1daf29e02f3
   repoURL: https://github.com/versedbcom/versedb-node.git
   installationURL: https://github.com/versedbcom/versedb-node
   published: true
 persistentEdits:
-  generation_id: 456bae42-22ee-4fa4-a5d8-1629218a5090
-  pristine_commit_hash: 46e3b6d2afcf2b8ec6ab390cba55ff4a1d0c1d04
-  pristine_tree_hash: b0179cd2facb5363e9bb9b881d264a002ce3e936
+  generation_id: be490e1f-2ce1-483b-a620-f35177944f48
+  pristine_commit_hash: d6f6aa1fa381acc3c6175bb076605d98ba42fcae
+  pristine_tree_hash: 165d2320cea88bdbe0a4c6fe30d94e691744fa51
 features:
   typescript:
     additionalDependencies: 0.1.0
@@ -2311,20 +2311,20 @@ trackedFiles:
     pristine_git_object: dfc3d184f7252672feabe148347bb96ae8ac275e
   docs/models/operations/get-issue-details-response-body.md:
     id: e5a4be193aeb
-    last_write_checksum: sha1:a3bcc93ce01c676ad5250d2d253bda24a613e277
-    pristine_git_object: 95b887e48e60124fb80e19dbdb20929f5a1875f4
+    last_write_checksum: sha1:efe1ff050f8a363f4008a3dcf489e8b0006f4060
+    pristine_git_object: a60d5ab78b3833f0ffb347b4833fc69305e27fa2
   docs/models/operations/get-issue-details-response.md:
     id: 0071719ab7fe
-    last_write_checksum: sha1:d3902886c4c05dafa21f8bdd32992da20af72914
-    pristine_git_object: 347a50b06e27a00af9584e3228cf943ce4566f96
+    last_write_checksum: sha1:8c85c7fe551cd9ccbee691d4ac1ec94205e6df28
+    pristine_git_object: 077cde11f43093b300d90dc2842df34aceb5609d
   docs/models/operations/get-issue-details-series-imprint.md:
     id: dccd33594efe
     last_write_checksum: sha1:4bd8cb9523e49e4fb439a9c4268cb67dcd1eaf74
     pristine_git_object: db079551d9d6b9257ce9adfbeee44548d957d7e2
   docs/models/operations/get-issue-details-series.md:
     id: 553fa11e9e98
-    last_write_checksum: sha1:d3404e25eca85a1dcc719b88386d0cc3edf6169c
-    pristine_git_object: e65b2217b5c43173eba49598ea23984b82e63c32
+    last_write_checksum: sha1:1f311146673cc48936bf46581cb7fd981fca8b00
+    pristine_git_object: 8a96e1cb06acaf80ab4360a667ef78c2752da1c1
   docs/models/operations/get-issue-details-story-arc-images.md:
     id: 636d4eeb58c7
     last_write_checksum: sha1:7cefb4592bedc1836f0308e6a1bae1528624ff7c
@@ -5419,12 +5419,12 @@ trackedFiles:
     pristine_git_object: ecffeb89ec7a40b74d527168b2ecf23d81f8cc94
   jsr.json:
     id: 7f6ab7767282
-    last_write_checksum: sha1:ffb3991354f1d34e52f725e3eca281edc853bcb1
-    pristine_git_object: df4242994ef0ea117dadd0825610061e7132670a
+    last_write_checksum: sha1:d494661173da40bd94005e5b34e3f5d4d10657a4
+    pristine_git_object: 029ff4d2b492c2699fe7714bf711b0fb11edf746
   package.json:
     id: 7030d0b2f71b
-    last_write_checksum: sha1:9eb90b2e311c802a23501436872ed94f9a17d450
-    pristine_git_object: 3064ea6933b0c77712e2d134219caf18701d8c4d
+    last_write_checksum: sha1:69158eb884ff1fef6e20ff7fb85beae14faf6c03
+    pristine_git_object: 1c9fb10998719a6a09588f0a9a2722be0dc238e1
   src/core.ts:
     id: f431fdbcd144
     last_write_checksum: sha1:ad0063bee03825028052e52cef3fa240c6101bdf
@@ -5867,8 +5867,8 @@ trackedFiles:
     pristine_git_object: 44be0eae8246521b230e8e711a88eff738fc015d
   src/lib/config.ts:
     id: 320761608fb3
-    last_write_checksum: sha1:e3430bf03b7f395f4cc57ccd2cff4c2e04fe56f0
-    pristine_git_object: 4c3316358096b212bcebdc09f93d5a99e0c128d0
+    last_write_checksum: sha1:ce8344f003dd5ec4c43cdb6fdb6dda63e5db2207
+    pristine_git_object: 5cd194800950a59c529979edb477022b4240c499
   src/lib/encodings.ts:
     id: 3bd8ead98afd
     last_write_checksum: sha1:d49408b88c0328b6ff59dc02466fc956dfd3c706
@@ -6503,8 +6503,8 @@ trackedFiles:
     pristine_git_object: 88cc91ab5719fb78a99544d36bf8ccb13506551c
   src/models/operations/get-issue-details.ts:
     id: 69dff1ca7fca
-    last_write_checksum: sha1:cfcc14edf9d773f1858e6abf9d442fad73ec274d
-    pristine_git_object: f3b82b53c437ec9fe1d9f9581f3f937ea99e245e
+    last_write_checksum: sha1:5252709a91cc49c04d6ca95ef04406f5b8911b11
+    pristine_git_object: b36292012e3a7e641ca2005cc2bd2e8e3cc49e2c
   src/models/operations/get-issue-market-data.ts:
     id: d6b1586de334
     last_write_checksum: sha1:d16bc1dd053b597d19d78cc7455e7c3eb8b47dad
@@ -7553,7 +7553,7 @@ examples:
           languages: "ja,ko"
       responses:
         "200":
-          application/json: {"data": {"id": 5432, "slug": "amazing-spider-man-1", "series_id": 123, "issue_number": "1", "name": "The Amazing Spider-Man #1", "solicitation": "THE AMAZING SPIDER-MAN #1 ... the publisher's own solicitation text, verbatim, or null", "release_date": "2018-07-11", "foc_date": "2018-06-18", "cover_date": "2018-09-01", "is_unreleased": true, "cover_url": "https://...", "images": {"thumb": "https://...-thumb.webp", "cover_sm": "https://...-cover_sm.webp", "cover_md": "https://...-cover_md.webp", "cover_lg": "https://...-cover_lg.webp"}, "is_reprint": false, "content_rating_label": "15+", "min_age": 15, "is_nsfw": false, "page_count": 40, "price": "4.99", "currency_code": "USD", "formatted_price": "USD $4.99", "isbn": "9781302912345", "upc": "75960608936700111", "lunar_code": "0518MA0101", "universal_code": null, "diamond_code": "MAY180901", "ean": "9781302912345", "issn": "1234-5678", "is_anthology": false, "is_tie_in": true, "adapted_from": "anime", "print_run": 12000, "locations": "Gotham", "sku": "SKU-1", "variant_count": 4, "reads_count": 120, "average_rating": 4.5, "review_count": 12, "title": {"id": 45, "name": "Amazing Spider-Man", "slug": "the-amazing-spider-man"}, "series": {"id": 123, "name": "Amazing Spider-Man", "slug": "amazing-spider-man-2018", "start_year": 2018, "end_year": 2022, "volume_number": 5, "status": "Ongoing", "publication_type": "regular_series", "cached_issues_count": 93, "medium": "comic", "format": "Standard", "content_rating_label": "Teen", "min_age": 13, "is_nsfw": true, "original_language": "en", "language": "en", "genres": [], "aliases": ["<value 1>"], "imprint": {"id": 7, "name": "Marvel Knights"}, "foreign_edition_of": [], "foreign_editions": []}, "publisher": {"id": 1, "name": "Marvel", "slug": "marvel"}, "imprint": {"id": 7, "name": "Marvel Knights"}, "awards": [], "creators": [{"id": 789, "name": "Nick Spencer", "slug": "nick-spencer", "photo_url": "https://...-profile_md.webp", "images": {"tile_sm": "https://...-tile_sm.webp", "profile_md": "https://...-profile_md.webp", "full_lg": "https://...-full_lg.webp"}, "role": "Writer", "sort_order": 1}], "characters": [{"id": 456, "name": "Spider-Man", "slug": "spider-man", "real_name": "Peter Parker", "image_url": "https://...-profile_md.webp", "images": null, "sort_order": 1}], "teams": [{"id": 1, "name": "The Avengers", "slug": "avengers", "headquarters": "Avengers Tower", "image_url": "https://...-tile_sm.webp", "images": null, "sort_order": 1}], "story_arcs": [], "universes": [], "comic_events": [{"id": 1, "name": "San Diego Comic-Con", "slug": "sdcc", "type": "exclusive", "notes": "Signed", "display_order": 1}], "key_issue_reasons": [], "availabilities": [{"id": 10, "provider": "midtown_comics", "provider_label": "Midtown Comics", "kind": "buy", "store_name": "Midtown Comics", "custom_name": "Signed edition", "display_name": "Midtown Comics", "store_logo": "/images/brands/midtown.png", "url": "https://www.midtowncomics.com/...", "external_id": "12345", "price": 19.99, "formatted_price": "$19.99", "currency": "USD", "is_digital": true, "is_affiliate": true, "is_synthesized": true, "verified_at": "2026-01-01T00:00:00+00:00"}], "collects": [], "collected_in": [{"id": 5432, "slug": "amazing-spider-man-1", "series_id": 123, "issue_number": "1", "name": "The Chameleon Strikes!", "cover_date": "2018-09-01", "release_date": "2018-07-11", "foc_date": "2018-06-18", "is_unreleased": false, "cover_url": "https://...-cover_lg.webp", "images": {"thumb": "https://...-thumb.webp", "cover_sm": "https://...-cover_sm.webp", "cover_md": "https://...-cover_md.webp", "cover_lg": "https://...-cover_lg.webp"}, "is_reprint": true, "content_rating_label": "Teen", "min_age": 13, "is_nsfw": true, "average_rating": 4.5, "name_i18n": {"ja": {"value": "講談社", "source": "madb", "reading": "こうだんしゃ"}}, "series": {"id": 123, "name": "The Amazing Spider-Man", "slug": "the-amazing-spider-man-2018", "start_year": 2018, "end_year": 2022, "volume_number": 5, "publication_type": "regular_series", "format": "Standard", "cached_issues_count": 93, "cover_url": "https://...-cover_lg.webp", "images": {"cover_sm": "https://...-cover_sm.webp", "cover_md": "https://...-cover_md.webp", "cover_lg": "https://...-cover_lg.webp"}, "publisher_name": "Marvel"}}], "name_i18n": {}}}
+          application/json: {"data": {"id": 5432, "slug": "amazing-spider-man-1", "series_id": 123, "issue_number": "1", "name": "The Amazing Spider-Man #1", "solicitation": "THE AMAZING SPIDER-MAN #1 ... the publisher's own solicitation text, verbatim, or null", "release_date": "2018-07-11", "foc_date": "2018-06-18", "cover_date": "2018-09-01", "is_unreleased": true, "cover_url": "https://...", "images": {"thumb": "https://...-thumb.webp", "cover_sm": "https://...-cover_sm.webp", "cover_md": "https://...-cover_md.webp", "cover_lg": "https://...-cover_lg.webp"}, "is_reprint": false, "content_rating_label": "15+", "min_age": 15, "is_nsfw": false, "page_count": 40, "price": "4.99", "currency_code": "USD", "formatted_price": "USD $4.99", "isbn": "9781302912345", "upc": "75960608936700111", "lunar_code": "0518MA0101", "universal_code": null, "diamond_code": "MAY180901", "ean": "9781302912345", "issn": "1234-5678", "is_anthology": false, "is_tie_in": true, "adapted_from": "anime", "print_run": 12000, "locations": "Gotham", "sku": "SKU-1", "variant_count": 4, "reads_count": 120, "average_rating": 4.5, "review_count": 12, "title": {"id": 45, "name": "Amazing Spider-Man", "slug": "the-amazing-spider-man"}, "series": {"id": 123, "name": "Amazing Spider-Man", "display_name": "The Amazing Spider-Man (2018)", "slug": "amazing-spider-man-2018", "start_year": 2018, "end_year": 2022, "volume_number": 5, "status": "Ongoing", "publication_type": "regular_series", "cached_issues_count": 93, "medium": "comic", "format": "Standard", "content_rating_label": "Teen", "min_age": 13, "is_nsfw": true, "original_language": "en", "language": "en", "genres": [], "aliases": ["<value 1>"], "imprint": {"id": 7, "name": "Marvel Knights"}, "foreign_edition_of": [], "foreign_editions": []}, "publisher": {"id": 1, "name": "Marvel", "slug": "marvel"}, "imprint": {"id": 7, "name": "Marvel Knights"}, "awards": [], "creators": [{"id": 789, "name": "Nick Spencer", "slug": "nick-spencer", "photo_url": "https://...-profile_md.webp", "images": {"tile_sm": "https://...-tile_sm.webp", "profile_md": "https://...-profile_md.webp", "full_lg": "https://...-full_lg.webp"}, "role": "Writer", "sort_order": 1}], "characters": [{"id": 456, "name": "Spider-Man", "slug": "spider-man", "real_name": "Peter Parker", "image_url": "https://...-profile_md.webp", "images": null, "sort_order": 1}], "teams": [{"id": 1, "name": "The Avengers", "slug": "avengers", "headquarters": "Avengers Tower", "image_url": "https://...-tile_sm.webp", "images": null, "sort_order": 1}], "story_arcs": [], "universes": [], "comic_events": [{"id": 1, "name": "San Diego Comic-Con", "slug": "sdcc", "type": "exclusive", "notes": "Signed", "display_order": 1}], "key_issue_reasons": [], "availabilities": [{"id": 10, "provider": "midtown_comics", "provider_label": "Midtown Comics", "kind": "buy", "store_name": "Midtown Comics", "custom_name": "Signed edition", "display_name": "Midtown Comics", "store_logo": "/images/brands/midtown.png", "url": "https://www.midtowncomics.com/...", "external_id": "12345", "price": 19.99, "formatted_price": "$19.99", "currency": "USD", "is_digital": true, "is_affiliate": true, "is_synthesized": true, "verified_at": "2026-01-01T00:00:00+00:00"}], "collects": [], "collected_in": [{"id": 5432, "slug": "amazing-spider-man-1", "series_id": 123, "issue_number": "1", "name": "The Chameleon Strikes!", "cover_date": "2018-09-01", "release_date": "2018-07-11", "foc_date": "2018-06-18", "is_unreleased": false, "cover_url": "https://...-cover_lg.webp", "images": {"thumb": "https://...-thumb.webp", "cover_sm": "https://...-cover_sm.webp", "cover_md": "https://...-cover_md.webp", "cover_lg": "https://...-cover_lg.webp"}, "is_reprint": true, "content_rating_label": "Teen", "min_age": 13, "is_nsfw": true, "average_rating": 4.5, "name_i18n": {"ja": {"value": "講談社", "source": "madb", "reading": "こうだんしゃ"}}, "series": {"id": 123, "name": "The Amazing Spider-Man", "slug": "the-amazing-spider-man-2018", "start_year": 2018, "end_year": 2022, "volume_number": 5, "publication_type": "regular_series", "format": "Standard", "cached_issues_count": 93, "cover_url": "https://...-cover_lg.webp", "images": {"cover_sm": "https://...-cover_sm.webp", "cover_md": "https://...-cover_md.webp", "cover_lg": "https://...-cover_lg.webp"}, "publisher_name": "Marvel"}}], "name_i18n": {}}}
         "401":
           application/json: {"message": "Unauthenticated."}
         "404":
@@ -9230,4 +9230,6 @@ examples:
         "429":
           application/json: {"message": "Too Many Attempts."}
 examplesVersion: 1.0.2
-releaseNotes: "## Typescript SDK Changes:\n* `versedb.user.listCollection()`: \n  *  `request.copyType` **Added**\n* `versedb.user.checkIssueInCollection()`:  `response` **Changed**\n"
+releaseNotes: |
+  ## Typescript SDK Changes:
+  * `versedb.issues.getIssueDetails()`:  `response.data.series.displayName` **Added**

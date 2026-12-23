@@ -65,6 +65,7 @@ let value: GetIssueDetailsResponse = {
       series: {
         id: 123,
         name: "The Amazing Spider-Man",
+        displayName: "The Amazing Spider-Man (2018)",
         slug: "the-amazing-spider-man-2018",
         startYear: 2018,
         endYear: 2022,

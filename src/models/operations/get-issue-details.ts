@@ -61,6 +61,7 @@ export type GetIssueDetailsForeignEdition = {
 export type GetIssueDetailsSeries = {
   id: number;
   name: string | null;
+  displayName: string;
   slug: string | null;
   startYear: number | null;
   endYear: number | null;
@@ -593,6 +594,7 @@ export const GetIssueDetailsSeries$inboundSchema: z.ZodMiniType<
     z.object({
       id: types.number(),
       name: types.nullable(types.string()),
+      display_name: types.string(),
       slug: types.nullable(types.string()),
       start_year: types.nullable(types.number()),
       end_year: types.nullable(types.number()),
@@ -621,6 +623,7 @@ export const GetIssueDetailsSeries$inboundSchema: z.ZodMiniType<
     }),
     z.transform((v) => {
       return remap$(v, {
+        "display_name": "displayName",
         "start_year": "startYear",
         "end_year": "endYear",
         "volume_number": "volumeNumber",

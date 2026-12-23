@@ -2,8 +2,8 @@ speakeasyVersion: 1.814.8
 sources:
     versedb-api:
         sourceNamespace: versedb-api
-        sourceRevisionDigest: sha256:5f5d4524a3ef3ebcfbfcaefae140d6a45ab665b61d8a8cea6e2521d078e31d0b
-        sourceBlobDigest: sha256:b962d0663cd6e91b1c6384f8eeb4e9dc531a7928c696ba1f4dda2d040ffb3d6f
+        sourceRevisionDigest: sha256:9ee3211d728a862fe878ef9f2c11abded6ff69eae41e230e3cd3391f6ef06df2
+        sourceBlobDigest: sha256:e96db8c64e20b58afb591426254eea159d0ea297aca4aa947d269bf0abb16bd4
         tags:
             - latest
             - 1.0.0
@@ -11,10 +11,10 @@ targets:
     typescript:
         source: versedb-api
         sourceNamespace: versedb-api
-        sourceRevisionDigest: sha256:5f5d4524a3ef3ebcfbfcaefae140d6a45ab665b61d8a8cea6e2521d078e31d0b
-        sourceBlobDigest: sha256:b962d0663cd6e91b1c6384f8eeb4e9dc531a7928c696ba1f4dda2d040ffb3d6f
+        sourceRevisionDigest: sha256:9ee3211d728a862fe878ef9f2c11abded6ff69eae41e230e3cd3391f6ef06df2
+        sourceBlobDigest: sha256:e96db8c64e20b58afb591426254eea159d0ea297aca4aa947d269bf0abb16bd4
         codeSamplesNamespace: versedb-api-typescript-code-samples
-        codeSamplesRevisionDigest: sha256:279b2a0454b732cc6fb72da507f8b1d6572544a268212aa184340f6548d490be
+        codeSamplesRevisionDigest: sha256:4d5975840d88b772839458e08781820f88fdc62d4261a35dd3c3ce061dd81984
 workflow:
     workflowVersion: 1.0.0
     speakeasyVersion: latest
