@@ -130,6 +130,10 @@ export type GetListEntity1 = {
   focDate: string | null;
   imageUrl: string | null;
   isNsfw: boolean | null;
+  /**
+   * Sold only digitally, with no print edition.
+   */
+  isDigital: boolean;
   publisher: string | null;
   series: GetListSeries | null;
 };
@@ -138,8 +142,8 @@ export type GetListEntity1 = {
  * Left out once the entity is gone.
  */
 export type GetListEntityUnion =
-  | GetListEntity2
   | GetListEntity1
+  | GetListEntity2
   | GetListEntity3
   | GetListEntity4
   | GetListEntity5;
@@ -166,8 +170,8 @@ export type GetListItem = {
    * Left out once the entity is gone.
    */
   entity?:
-    | GetListEntity2
     | GetListEntity1
+    | GetListEntity2
     | GetListEntity3
     | GetListEntity4
     | GetListEntity5
@@ -564,6 +568,7 @@ export const GetListEntity1$inboundSchema: z.ZodMiniType<
       foc_date: types.nullable(types.string()),
       image_url: types.nullable(types.string()),
       is_nsfw: types.nullable(types.boolean()),
+      is_digital: types.boolean(),
       publisher: types.nullable(types.string()),
       series: types.nullable(z.lazy(() => GetListSeries$inboundSchema)),
     }),
@@ -574,6 +579,7 @@ export const GetListEntity1$inboundSchema: z.ZodMiniType<
         "foc_date": "focDate",
         "image_url": "imageUrl",
         "is_nsfw": "isNsfw",
+        "is_digital": "isDigital",
       });
     }),
   )
@@ -595,8 +601,8 @@ export const GetListEntityUnion$inboundSchema: z.ZodMiniType<
   unknown
 > = /* @__PURE__ */ lazySchema$(() =>
   smartUnion([
-    z.lazy(() => GetListEntity2$inboundSchema),
     z.lazy(() => GetListEntity1$inboundSchema),
+    z.lazy(() => GetListEntity2$inboundSchema),
     z.lazy(() => GetListEntity3$inboundSchema),
     z.lazy(() => GetListEntity4$inboundSchema),
     z.lazy(() => GetListEntity5$inboundSchema),
@@ -628,8 +634,8 @@ export const GetListItem$inboundSchema: z.ZodMiniType<GetListItem, unknown> =
         entity_type: types.string(),
         entity: types.optional(
           smartUnion([
-            z.lazy(() => GetListEntity2$inboundSchema),
             z.lazy(() => GetListEntity1$inboundSchema),
+            z.lazy(() => GetListEntity2$inboundSchema),
             z.lazy(() => GetListEntity3$inboundSchema),
             z.lazy(() => GetListEntity4$inboundSchema),
             z.lazy(() => GetListEntity5$inboundSchema),

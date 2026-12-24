@@ -27,9 +27,10 @@ let value: GetIssuesForASpecificTeamResponseBody = {
         coverLg: "https://...-cover_lg.webp",
       },
       isReprint: false,
+      isDigital: false,
       contentRatingLabel: "Teen",
       minAge: 13,
-      isNsfw: false,
+      isNsfw: true,
       averageRating: 4.5,
       nameI18n: {
         "ja": {
@@ -57,7 +58,7 @@ let value: GetIssuesForASpecificTeamResponseBody = {
         publisherName: "Marvel",
       },
       pivotIssueOrder: null,
-      pivotIsPrologue: true,
+      pivotIsPrologue: false,
       pivotIsEpilogue: false,
       pivotIsTieIn: false,
     },
@@ -72,14 +73,8 @@ let value: GetIssuesForASpecificTeamResponseBody = {
     currentPage: 1,
     from: 1,
     lastPage: 25,
-    links: [
-      {
-        url: "https://steep-lifestyle.com/",
-        label: "<value>",
-        active: true,
-      },
-    ],
-    path: "/etc/defaults",
+    links: [],
+    path: "/lost+found",
     perPage: 20,
     to: 20,
     total: 500,

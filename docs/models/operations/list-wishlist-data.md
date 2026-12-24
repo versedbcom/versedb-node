@@ -28,6 +28,7 @@ let value: ListWishlistData = {
     focDate: "2018-06-18",
     imageUrl: "https://...-cover_md.webp",
     isNsfw: true,
+    isDigital: false,
     publisher: "Marvel",
     series: {
       id: 123,

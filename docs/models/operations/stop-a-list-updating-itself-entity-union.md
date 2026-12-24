@@ -17,6 +17,7 @@ const value: operations.StopAListUpdatingItselfEntity1 = {
   focDate: "2018-06-18",
   imageUrl: "https://...-cover_md.webp",
   isNsfw: false,
+  isDigital: false,
   publisher: "Marvel Comics",
   series: {
     id: 88,

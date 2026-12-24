@@ -6,13 +6,7 @@
 import { GetCreatorsIssuesResponse } from "@versedbcom/sdk/models/operations";
 
 let value: GetCreatorsIssuesResponse = {
-  headers: {
-    "key": [],
-    "key1": [
-      "<value 1>",
-      "<value 2>",
-    ],
-  },
+  headers: {},
   result: {
     data: [
       {
@@ -33,6 +27,7 @@ let value: GetCreatorsIssuesResponse = {
           coverLg: "https://...-cover_lg.webp",
         },
         isReprint: true,
+        isDigital: false,
         contentRatingLabel: "Teen",
         minAge: 13,
         isNsfw: false,

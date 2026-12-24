@@ -119,6 +119,10 @@ export type EntityConflict1 = {
   focDate: string | null;
   imageUrl: string | null;
   isNsfw: boolean | null;
+  /**
+   * Sold only digitally, with no print edition.
+   */
+  isDigital: boolean;
   publisher: string | null;
   series: ConflictSeries | null;
 };
@@ -127,8 +131,8 @@ export type EntityConflict1 = {
  * Left out once the entity is gone.
  */
 export type ConflictEntityUnion =
-  | EntityConflict2
   | EntityConflict1
+  | EntityConflict2
   | EntityConflict3
   | EntityConflict4
   | EntityConflict5;
@@ -155,8 +159,8 @@ export type AddItemToListItem = {
    * Left out once the entity is gone.
    */
   entity?:
-    | EntityConflict2
     | EntityConflict1
+    | EntityConflict2
     | EntityConflict3
     | EntityConflict4
     | EntityConflict5
@@ -241,6 +245,10 @@ export type AddItemToListEntityData1 = {
   focDate: string | null;
   imageUrl: string | null;
   isNsfw: boolean | null;
+  /**
+   * Sold only digitally, with no print edition.
+   */
+  isDigital: boolean;
   publisher: string | null;
   series: AddItemToListDataSeries | null;
 };
@@ -249,8 +257,8 @@ export type AddItemToListEntityData1 = {
  * Left out once the entity is gone.
  */
 export type AddItemToListDataEntityUnion =
-  | AddItemToListEntityData2
   | AddItemToListEntityData1
+  | AddItemToListEntityData2
   | AddItemToListEntityData3
   | AddItemToListEntityData4
   | AddItemToListEntityData5;
@@ -277,8 +285,8 @@ export type AddItemToListData = {
    * Left out once the entity is gone.
    */
   entity?:
-    | AddItemToListEntityData2
     | AddItemToListEntityData1
+    | AddItemToListEntityData2
     | AddItemToListEntityData3
     | AddItemToListEntityData4
     | AddItemToListEntityData5
@@ -580,6 +588,7 @@ export const EntityConflict1$inboundSchema: z.ZodMiniType<
       foc_date: types.nullable(types.string()),
       image_url: types.nullable(types.string()),
       is_nsfw: types.nullable(types.boolean()),
+      is_digital: types.boolean(),
       publisher: types.nullable(types.string()),
       series: types.nullable(z.lazy(() => ConflictSeries$inboundSchema)),
     }),
@@ -590,6 +599,7 @@ export const EntityConflict1$inboundSchema: z.ZodMiniType<
         "foc_date": "focDate",
         "image_url": "imageUrl",
         "is_nsfw": "isNsfw",
+        "is_digital": "isDigital",
       });
     }),
   )
@@ -611,8 +621,8 @@ export const ConflictEntityUnion$inboundSchema: z.ZodMiniType<
   unknown
 > = /* @__PURE__ */ lazySchema$(() =>
   smartUnion([
-    z.lazy(() => EntityConflict2$inboundSchema),
     z.lazy(() => EntityConflict1$inboundSchema),
+    z.lazy(() => EntityConflict2$inboundSchema),
     z.lazy(() => EntityConflict3$inboundSchema),
     z.lazy(() => EntityConflict4$inboundSchema),
     z.lazy(() => EntityConflict5$inboundSchema),
@@ -648,8 +658,8 @@ export const AddItemToListItem$inboundSchema: z.ZodMiniType<
       entity_type: types.string(),
       entity: types.optional(
         smartUnion([
-          z.lazy(() => EntityConflict2$inboundSchema),
           z.lazy(() => EntityConflict1$inboundSchema),
+          z.lazy(() => EntityConflict2$inboundSchema),
           z.lazy(() => EntityConflict3$inboundSchema),
           z.lazy(() => EntityConflict4$inboundSchema),
           z.lazy(() => EntityConflict5$inboundSchema),
@@ -888,6 +898,7 @@ export const AddItemToListEntityData1$inboundSchema: z.ZodMiniType<
       foc_date: types.nullable(types.string()),
       image_url: types.nullable(types.string()),
       is_nsfw: types.nullable(types.boolean()),
+      is_digital: types.boolean(),
       publisher: types.nullable(types.string()),
       series: types.nullable(
         z.lazy(() => AddItemToListDataSeries$inboundSchema),
@@ -900,6 +911,7 @@ export const AddItemToListEntityData1$inboundSchema: z.ZodMiniType<
         "foc_date": "focDate",
         "image_url": "imageUrl",
         "is_nsfw": "isNsfw",
+        "is_digital": "isDigital",
       });
     }),
   )
@@ -921,8 +933,8 @@ export const AddItemToListDataEntityUnion$inboundSchema: z.ZodMiniType<
   unknown
 > = /* @__PURE__ */ lazySchema$(() =>
   smartUnion([
-    z.lazy(() => AddItemToListEntityData2$inboundSchema),
     z.lazy(() => AddItemToListEntityData1$inboundSchema),
+    z.lazy(() => AddItemToListEntityData2$inboundSchema),
     z.lazy(() => AddItemToListEntityData3$inboundSchema),
     z.lazy(() => AddItemToListEntityData4$inboundSchema),
     z.lazy(() => AddItemToListEntityData5$inboundSchema),
@@ -957,8 +969,8 @@ export const AddItemToListData$inboundSchema: z.ZodMiniType<
       ),
       entity_type: types.string(),
       entity: types.optional(smartUnion([
-        z.lazy(() => AddItemToListEntityData2$inboundSchema),
         z.lazy(() => AddItemToListEntityData1$inboundSchema),
+        z.lazy(() => AddItemToListEntityData2$inboundSchema),
         z.lazy(() => AddItemToListEntityData3$inboundSchema),
         z.lazy(() => AddItemToListEntityData4$inboundSchema),
         z.lazy(() => AddItemToListEntityData5$inboundSchema),

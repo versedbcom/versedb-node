@@ -120,6 +120,10 @@ export type StopAListUpdatingItselfEntity1 = {
   focDate: string | null;
   imageUrl: string | null;
   isNsfw: boolean | null;
+  /**
+   * Sold only digitally, with no print edition.
+   */
+  isDigital: boolean;
   publisher: string | null;
   series: StopAListUpdatingItselfSeries | null;
 };
@@ -128,8 +132,8 @@ export type StopAListUpdatingItselfEntity1 = {
  * Left out once the entity is gone.
  */
 export type StopAListUpdatingItselfEntityUnion =
-  | StopAListUpdatingItselfEntity2
   | StopAListUpdatingItselfEntity1
+  | StopAListUpdatingItselfEntity2
   | StopAListUpdatingItselfEntity3
   | StopAListUpdatingItselfEntity4
   | StopAListUpdatingItselfEntity5;
@@ -156,8 +160,8 @@ export type StopAListUpdatingItselfItem = {
    * Left out once the entity is gone.
    */
   entity?:
-    | StopAListUpdatingItselfEntity2
     | StopAListUpdatingItselfEntity1
+    | StopAListUpdatingItselfEntity2
     | StopAListUpdatingItselfEntity3
     | StopAListUpdatingItselfEntity4
     | StopAListUpdatingItselfEntity5
@@ -563,6 +567,7 @@ export const StopAListUpdatingItselfEntity1$inboundSchema: z.ZodMiniType<
       foc_date: types.nullable(types.string()),
       image_url: types.nullable(types.string()),
       is_nsfw: types.nullable(types.boolean()),
+      is_digital: types.boolean(),
       publisher: types.nullable(types.string()),
       series: types.nullable(
         z.lazy(() => StopAListUpdatingItselfSeries$inboundSchema),
@@ -575,6 +580,7 @@ export const StopAListUpdatingItselfEntity1$inboundSchema: z.ZodMiniType<
         "foc_date": "focDate",
         "image_url": "imageUrl",
         "is_nsfw": "isNsfw",
+        "is_digital": "isDigital",
       });
     }),
   )
@@ -596,8 +602,8 @@ export const StopAListUpdatingItselfEntityUnion$inboundSchema: z.ZodMiniType<
   unknown
 > = /* @__PURE__ */ lazySchema$(() =>
   smartUnion([
-    z.lazy(() => StopAListUpdatingItselfEntity2$inboundSchema),
     z.lazy(() => StopAListUpdatingItselfEntity1$inboundSchema),
+    z.lazy(() => StopAListUpdatingItselfEntity2$inboundSchema),
     z.lazy(() => StopAListUpdatingItselfEntity3$inboundSchema),
     z.lazy(() => StopAListUpdatingItselfEntity4$inboundSchema),
     z.lazy(() => StopAListUpdatingItselfEntity5$inboundSchema),
@@ -634,8 +640,8 @@ export const StopAListUpdatingItselfItem$inboundSchema: z.ZodMiniType<
       entity_type: types.string(),
       entity: types.optional(
         smartUnion([
-          z.lazy(() => StopAListUpdatingItselfEntity2$inboundSchema),
           z.lazy(() => StopAListUpdatingItselfEntity1$inboundSchema),
+          z.lazy(() => StopAListUpdatingItselfEntity2$inboundSchema),
           z.lazy(() => StopAListUpdatingItselfEntity3$inboundSchema),
           z.lazy(() => StopAListUpdatingItselfEntity4$inboundSchema),
           z.lazy(() => StopAListUpdatingItselfEntity5$inboundSchema),

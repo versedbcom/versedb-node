@@ -30,7 +30,7 @@ export type AddIssueToCollectionRequestBody = {
    */
   pricePaid?: number | null | undefined;
   /**
-   * Physical format of the copy. One of: `standard`, `trade_paperback`, `hardcover`, `omnibus`, `deluxe_edition`, `annual`, `graphic_novel`, `digital`, `treasury`, `magazine`, `prestige`, `digest`, `other`.
+   * Physical format of the copy. One of: `standard`, `trade_paperback`, `hardcover`, `omnibus`, `deluxe_edition`, `annual`, `graphic_novel`, `digital`, `treasury`, `magazine`, `prestige`, `digest`, `other`. A copy added without one is saved as `digital` when its issue is sold only digitally or its cover is a digital edition.
    */
   format?: string | null | undefined;
   /**
@@ -90,7 +90,7 @@ export type AddIssueToCollectionRequestBody = {
    */
   variantDescription?: string | null | undefined;
   /**
-   * Variant classification (standard, cover_variant, retailer_exclusive, incentive_variant, ratio_variant, virgin_variant, etc.). One of: `standard`, `cover_variant`, `retailer_exclusive`, `convention_exclusive`, `incentive_variant`, `ratio_variant`, `foil_variant`, `sketch_variant`, `virgin_variant`, `blank_variant`, `artist_variant`, `hologram_variant`, `glow_in_dark_variant`, `facsimile`, `reprint`, `other`.
+   * Variant classification (standard, cover_variant, retailer_exclusive, incentive_variant, ratio_variant, virgin_variant, etc.). One of: `standard`, `cover_variant`, `retailer_exclusive`, `convention_exclusive`, `incentive_variant`, `ratio_variant`, `foil_variant`, `sketch_variant`, `virgin_variant`, `blank_variant`, `artist_variant`, `hologram_variant`, `glow_in_dark_variant`, `facsimile`, `reprint`, `digital`, `other`.
    */
   variantType?: string | null | undefined;
   /**
@@ -290,6 +290,10 @@ export type AddIssueToCollectionCollectable = {
   coverUrl: string | null;
   images: AddIssueToCollectionImages | null;
   isReprint: boolean;
+  /**
+   * Sold only digitally, with no print edition. The digital edition of a book that also has a print one is a variant with the `variant_type` `digital`.
+   */
+  isDigital: boolean;
   contentRatingLabel: string | null;
   minAge: number | null;
   isNsfw: boolean;
@@ -919,6 +923,7 @@ export const AddIssueToCollectionCollectable$inboundSchema: z.ZodMiniType<
         z.lazy(() => AddIssueToCollectionImages$inboundSchema),
       ),
       is_reprint: types.boolean(),
+      is_digital: types.boolean(),
       content_rating_label: types.nullable(types.string()),
       min_age: types.nullable(types.number()),
       is_nsfw: types.boolean(),
@@ -938,6 +943,7 @@ export const AddIssueToCollectionCollectable$inboundSchema: z.ZodMiniType<
         "is_unreleased": "isUnreleased",
         "cover_url": "coverUrl",
         "is_reprint": "isReprint",
+        "is_digital": "isDigital",
         "content_rating_label": "contentRatingLabel",
         "min_age": "minAge",
         "is_nsfw": "isNsfw",

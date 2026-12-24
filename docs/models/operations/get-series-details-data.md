@@ -145,33 +145,7 @@ let value: GetSeriesDetailsData = {
         coverLg: "https://...-cover_lg.webp",
       },
       isReprint: true,
-      contentRatingLabel: "Teen",
-      minAge: 13,
-      isNsfw: true,
-      averageRating: 4.5,
-      nameI18n: {
-        "ja": {
-          value: "講談社",
-          source: "madb",
-          reading: "こうだんしゃ",
-        },
-      },
-    },
-  ],
-  upcomingIssues: [
-    {
-      id: 5432,
-      slug: "amazing-spider-man-1",
-      seriesId: 123,
-      issueNumber: "1",
-      name: "The Chameleon Strikes!",
-      coverDate: "2018-09-01",
-      releaseDate: "2018-07-11",
-      focDate: "2018-06-18",
-      isUnreleased: true,
-      coverUrl: "https://...-cover_lg.webp",
-      images: null,
-      isReprint: true,
+      isDigital: true,
       contentRatingLabel: "Teen",
       minAge: 13,
       isNsfw: false,
@@ -185,6 +159,7 @@ let value: GetSeriesDetailsData = {
       },
     },
   ],
+  upcomingIssues: [],
   nameI18n: {
     "ja": {
       value: "講談社",

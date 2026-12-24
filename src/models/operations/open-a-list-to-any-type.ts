@@ -120,6 +120,10 @@ export type OpenAListToAnyTypeEntity1 = {
   focDate: string | null;
   imageUrl: string | null;
   isNsfw: boolean | null;
+  /**
+   * Sold only digitally, with no print edition.
+   */
+  isDigital: boolean;
   publisher: string | null;
   series: OpenAListToAnyTypeSeries | null;
 };
@@ -128,8 +132,8 @@ export type OpenAListToAnyTypeEntity1 = {
  * Left out once the entity is gone.
  */
 export type OpenAListToAnyTypeEntityUnion =
-  | OpenAListToAnyTypeEntity2
   | OpenAListToAnyTypeEntity1
+  | OpenAListToAnyTypeEntity2
   | OpenAListToAnyTypeEntity3
   | OpenAListToAnyTypeEntity4
   | OpenAListToAnyTypeEntity5;
@@ -156,8 +160,8 @@ export type OpenAListToAnyTypeItem = {
    * Left out once the entity is gone.
    */
   entity?:
-    | OpenAListToAnyTypeEntity2
     | OpenAListToAnyTypeEntity1
+    | OpenAListToAnyTypeEntity2
     | OpenAListToAnyTypeEntity3
     | OpenAListToAnyTypeEntity4
     | OpenAListToAnyTypeEntity5
@@ -560,6 +564,7 @@ export const OpenAListToAnyTypeEntity1$inboundSchema: z.ZodMiniType<
       foc_date: types.nullable(types.string()),
       image_url: types.nullable(types.string()),
       is_nsfw: types.nullable(types.boolean()),
+      is_digital: types.boolean(),
       publisher: types.nullable(types.string()),
       series: types.nullable(
         z.lazy(() => OpenAListToAnyTypeSeries$inboundSchema),
@@ -572,6 +577,7 @@ export const OpenAListToAnyTypeEntity1$inboundSchema: z.ZodMiniType<
         "foc_date": "focDate",
         "image_url": "imageUrl",
         "is_nsfw": "isNsfw",
+        "is_digital": "isDigital",
       });
     }),
   )
@@ -593,8 +599,8 @@ export const OpenAListToAnyTypeEntityUnion$inboundSchema: z.ZodMiniType<
   unknown
 > = /* @__PURE__ */ lazySchema$(() =>
   smartUnion([
-    z.lazy(() => OpenAListToAnyTypeEntity2$inboundSchema),
     z.lazy(() => OpenAListToAnyTypeEntity1$inboundSchema),
+    z.lazy(() => OpenAListToAnyTypeEntity2$inboundSchema),
     z.lazy(() => OpenAListToAnyTypeEntity3$inboundSchema),
     z.lazy(() => OpenAListToAnyTypeEntity4$inboundSchema),
     z.lazy(() => OpenAListToAnyTypeEntity5$inboundSchema),
@@ -630,8 +636,8 @@ export const OpenAListToAnyTypeItem$inboundSchema: z.ZodMiniType<
       entity_type: types.string(),
       entity: types.optional(
         smartUnion([
-          z.lazy(() => OpenAListToAnyTypeEntity2$inboundSchema),
           z.lazy(() => OpenAListToAnyTypeEntity1$inboundSchema),
+          z.lazy(() => OpenAListToAnyTypeEntity2$inboundSchema),
           z.lazy(() => OpenAListToAnyTypeEntity3$inboundSchema),
           z.lazy(() => OpenAListToAnyTypeEntity4$inboundSchema),
           z.lazy(() => OpenAListToAnyTypeEntity5$inboundSchema),

@@ -24,9 +24,10 @@ let value: GetIssueDetailsData = {
     coverLg: "https://...-cover_lg.webp",
   },
   isReprint: true,
+  isDigital: false,
   contentRatingLabel: "Teen",
   minAge: 13,
-  isNsfw: true,
+  isNsfw: false,
   pageCount: 32,
   price: "4.99",
   currencyCode: "USD",
@@ -38,8 +39,8 @@ let value: GetIssueDetailsData = {
   diamondCode: "MAY180001",
   ean: "9781302912345",
   issn: "1234-5678",
-  isAnthology: true,
-  isTieIn: false,
+  isAnthology: false,
+  isTieIn: true,
   adaptedFrom: "anime",
   printRun: 12000,
   locations: "Gotham",
@@ -53,7 +54,50 @@ let value: GetIssueDetailsData = {
     name: "The Amazing Spider-Man",
     slug: "the-amazing-spider-man",
   },
-  series: null,
+  series: {
+    id: 123,
+    name: "The Amazing Spider-Man",
+    displayName: "The Amazing Spider-Man (2018)",
+    slug: "the-amazing-spider-man-2018",
+    startYear: 2018,
+    endYear: 2022,
+    volumeNumber: 5,
+    status: "Ongoing",
+    publicationType: "regular_series",
+    cachedIssuesCount: 93,
+    medium: "comic",
+    format: "Standard",
+    contentRatingLabel: "Teen",
+    minAge: 13,
+    isNsfw: true,
+    originalLanguage: "en",
+    language: "en",
+    genres: [
+      {
+        id: 3,
+        name: "Superhero",
+        slug: "<value>",
+      },
+    ],
+    aliases: [
+      "<value 1>",
+      "<value 2>",
+      "<value 3>",
+    ],
+    imprint: {
+      id: 7,
+      name: "Marvel Knights",
+    },
+    foreignEditionOf: [
+      {
+        id: 1,
+        name: "<value>",
+        slug: "slug",
+        language: "<value>",
+      },
+    ],
+    foreignEditions: [],
+  },
   publisher: {
     id: 1,
     name: "Marvel",
@@ -95,8 +139,26 @@ let value: GetIssueDetailsData = {
     },
   ],
   teams: [],
-  storyArcs: [],
-  universes: [],
+  storyArcs: [
+    {
+      id: 24,
+      name: "Civil War",
+      slug: "civil-war",
+      imageUrl: "https://...-cover_md.webp",
+      images: {
+        coverSm: "https://...-cover_sm.webp",
+        coverMd: "https://...-cover_md.webp",
+        coverLg: "https://...-cover_lg.webp",
+      },
+      sortOrder: 1,
+    },
+  ],
+  universes: [
+    {
+      id: 1,
+      name: "Earth-616",
+    },
+  ],
   comicEvents: [
     {
       id: 1,
@@ -107,35 +169,8 @@ let value: GetIssueDetailsData = {
       displayOrder: 1,
     },
   ],
-  keyIssueReasons: [
-    {
-      id: 1,
-      name: "1st Appearance",
-      category: "appearance",
-      notes: "Cameo",
-    },
-  ],
-  availabilities: [
-    {
-      id: 10,
-      provider: "midtown_comics",
-      providerLabel: "Midtown Comics",
-      kind: "buy",
-      storeName: "Midtown Comics",
-      customName: "Signed edition",
-      displayName: "Midtown Comics",
-      storeLogo: "/images/brands/midtown.png",
-      url: "https://www.midtowncomics.com/...",
-      externalId: "12345",
-      price: 19.99,
-      formattedPrice: "$19.99",
-      currency: "USD",
-      isDigital: true,
-      isAffiliate: false,
-      isSynthesized: true,
-      verifiedAt: "2026-01-01T00:00:00+00:00",
-    },
-  ],
+  keyIssueReasons: [],
+  availabilities: [],
   collects: [
     {
       id: 5432,
@@ -155,9 +190,10 @@ let value: GetIssueDetailsData = {
         coverLg: "https://...-cover_lg.webp",
       },
       isReprint: true,
+      isDigital: false,
       contentRatingLabel: "Teen",
       minAge: 13,
-      isNsfw: false,
+      isNsfw: true,
       averageRating: 4.5,
       nameI18n: {
         "ja": {
@@ -214,6 +250,7 @@ let value: GetIssueDetailsData = {
 | `coverUrl`                                                                                                                                                                                 | *string*                                                                                                                                                                                   | :heavy_check_mark:                                                                                                                                                                         | N/A                                                                                                                                                                                        | https://...-cover_lg.webp                                                                                                                                                                  |
 | `images`                                                                                                                                                                                   | [operations.GetIssueDetailsImages](../../models/operations/get-issue-details-images.md)                                                                                                    | :heavy_check_mark:                                                                                                                                                                         | N/A                                                                                                                                                                                        |                                                                                                                                                                                            |
 | `isReprint`                                                                                                                                                                                | *boolean*                                                                                                                                                                                  | :heavy_check_mark:                                                                                                                                                                         | N/A                                                                                                                                                                                        |                                                                                                                                                                                            |
+| `isDigital`                                                                                                                                                                                | *boolean*                                                                                                                                                                                  | :heavy_check_mark:                                                                                                                                                                         | Sold only digitally, with no print edition. The digital edition of a book that also has a print one is a variant with the `variant_type` `digital`.                                        |                                                                                                                                                                                            |
 | `contentRatingLabel`                                                                                                                                                                       | *string*                                                                                                                                                                                   | :heavy_check_mark:                                                                                                                                                                         | N/A                                                                                                                                                                                        | Teen                                                                                                                                                                                       |
 | `minAge`                                                                                                                                                                                   | *number*                                                                                                                                                                                   | :heavy_check_mark:                                                                                                                                                                         | N/A                                                                                                                                                                                        | 13                                                                                                                                                                                         |
 | `isNsfw`                                                                                                                                                                                   | *boolean*                                                                                                                                                                                  | :heavy_check_mark:                                                                                                                                                                         | N/A                                                                                                                                                                                        |                                                                                                                                                                                            |

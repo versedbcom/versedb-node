@@ -88,6 +88,10 @@ export type FOCDeadlinesData = {
   coverUrl: string | null;
   images: FOCDeadlinesImages | null;
   isReprint: boolean;
+  /**
+   * Sold only digitally, with no print edition. The digital edition of a book that also has a print one is a variant with the `variant_type` `digital`.
+   */
+  isDigital: boolean;
   contentRatingLabel: string | null;
   minAge: number | null;
   isNsfw: boolean;
@@ -318,6 +322,7 @@ export const FOCDeadlinesData$inboundSchema: z.ZodMiniType<
       cover_url: types.nullable(types.string()),
       images: types.nullable(z.lazy(() => FOCDeadlinesImages$inboundSchema)),
       is_reprint: types.boolean(),
+      is_digital: types.boolean(),
       content_rating_label: types.nullable(types.string()),
       min_age: types.nullable(types.number()),
       is_nsfw: types.boolean(),
@@ -340,6 +345,7 @@ export const FOCDeadlinesData$inboundSchema: z.ZodMiniType<
         "is_unreleased": "isUnreleased",
         "cover_url": "coverUrl",
         "is_reprint": "isReprint",
+        "is_digital": "isDigital",
         "content_rating_label": "contentRatingLabel",
         "min_age": "minAge",
         "is_nsfw": "isNsfw",

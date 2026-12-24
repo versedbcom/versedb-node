@@ -27,9 +27,10 @@ let value: LookupByDistributorCodeResponseBody = {
       coverLg: "https://...-cover_lg.webp",
     },
     isReprint: false,
+    isDigital: false,
     contentRatingLabel: "Teen",
     minAge: 13,
-    isNsfw: true,
+    isNsfw: null,
     pageCount: 32,
     price: "4.99",
     currencyCode: "USD",
@@ -73,18 +74,35 @@ let value: LookupByDistributorCodeResponseBody = {
       isNsfw: false,
       originalLanguage: "en",
       language: "en",
-      genres: [],
+      genres: [
+        {
+          id: 3,
+          name: "Superhero",
+          slug: null,
+        },
+      ],
       aliases: [
         "<value 1>",
         "<value 2>",
         "<value 3>",
       ],
-      imprint: {
-        id: 7,
-        name: "Marvel Knights",
-      },
-      foreignEditionOf: [],
-      foreignEditions: [],
+      imprint: null,
+      foreignEditionOf: [
+        {
+          id: 1,
+          name: "<value>",
+          slug: "slug",
+          language: "<value>",
+        },
+      ],
+      foreignEditions: [
+        {
+          id: 1,
+          name: "<value>",
+          slug: "slug",
+          language: "<value>",
+        },
+      ],
     },
     publisher: {
       id: 1,
@@ -196,7 +214,18 @@ let value: LookupByDistributorCodeResponseBody = {
     },
   },
   suggestedVariantId: 789,
-  variants: [],
+  variants: [
+    {
+      variantId: 789,
+      variantName: "Cover B",
+      coverUrl: "https://...",
+      isNsfw: false,
+      upc: "75960608936700121",
+      lunarCode: "0518MA0102",
+      universalCode: "DC10251017",
+      diamondCode: "MAY180902",
+    },
+  ],
 };
 ```
 

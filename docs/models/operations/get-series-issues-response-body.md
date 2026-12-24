@@ -27,6 +27,7 @@ let value: GetSeriesIssuesResponseBody = {
         coverLg: "https://...-cover_lg.webp",
       },
       isReprint: true,
+      isDigital: false,
       contentRatingLabel: "Teen",
       minAge: 13,
       isNsfw: false,
@@ -50,13 +51,7 @@ let value: GetSeriesIssuesResponseBody = {
     currentPage: 1,
     from: 1,
     lastPage: 25,
-    links: [
-      {
-        url: "https://impressionable-agreement.biz",
-        label: "<value>",
-        active: true,
-      },
-    ],
+    links: [],
     path: "/etc",
     perPage: 20,
     to: 20,

@@ -103,6 +103,10 @@ export type ReorderItemsEntity1 = {
   focDate: string | null;
   imageUrl: string | null;
   isNsfw: boolean | null;
+  /**
+   * Sold only digitally, with no print edition.
+   */
+  isDigital: boolean;
   publisher: string | null;
   series: ReorderItemsSeries | null;
 };
@@ -111,8 +115,8 @@ export type ReorderItemsEntity1 = {
  * Left out once the entity is gone.
  */
 export type ReorderItemsEntityUnion =
-  | ReorderItemsEntity2
   | ReorderItemsEntity1
+  | ReorderItemsEntity2
   | ReorderItemsEntity3
   | ReorderItemsEntity4
   | ReorderItemsEntity5;
@@ -139,8 +143,8 @@ export type ReorderItemsItem = {
    * Left out once the entity is gone.
    */
   entity?:
-    | ReorderItemsEntity2
     | ReorderItemsEntity1
+    | ReorderItemsEntity2
     | ReorderItemsEntity3
     | ReorderItemsEntity4
     | ReorderItemsEntity5
@@ -433,6 +437,7 @@ export const ReorderItemsEntity1$inboundSchema: z.ZodMiniType<
       foc_date: types.nullable(types.string()),
       image_url: types.nullable(types.string()),
       is_nsfw: types.nullable(types.boolean()),
+      is_digital: types.boolean(),
       publisher: types.nullable(types.string()),
       series: types.nullable(z.lazy(() => ReorderItemsSeries$inboundSchema)),
     }),
@@ -443,6 +448,7 @@ export const ReorderItemsEntity1$inboundSchema: z.ZodMiniType<
         "foc_date": "focDate",
         "image_url": "imageUrl",
         "is_nsfw": "isNsfw",
+        "is_digital": "isDigital",
       });
     }),
   )
@@ -464,8 +470,8 @@ export const ReorderItemsEntityUnion$inboundSchema: z.ZodMiniType<
   unknown
 > = /* @__PURE__ */ lazySchema$(() =>
   smartUnion([
-    z.lazy(() => ReorderItemsEntity2$inboundSchema),
     z.lazy(() => ReorderItemsEntity1$inboundSchema),
+    z.lazy(() => ReorderItemsEntity2$inboundSchema),
     z.lazy(() => ReorderItemsEntity3$inboundSchema),
     z.lazy(() => ReorderItemsEntity4$inboundSchema),
     z.lazy(() => ReorderItemsEntity5$inboundSchema),
@@ -499,8 +505,8 @@ export const ReorderItemsItem$inboundSchema: z.ZodMiniType<
       entity_type: types.string(),
       entity: types.optional(
         smartUnion([
-          z.lazy(() => ReorderItemsEntity2$inboundSchema),
           z.lazy(() => ReorderItemsEntity1$inboundSchema),
+          z.lazy(() => ReorderItemsEntity2$inboundSchema),
           z.lazy(() => ReorderItemsEntity3$inboundSchema),
           z.lazy(() => ReorderItemsEntity4$inboundSchema),
           z.lazy(() => ReorderItemsEntity5$inboundSchema),

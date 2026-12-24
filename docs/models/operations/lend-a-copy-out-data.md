@@ -99,6 +99,7 @@ let value: LendACopyOutData = {
       coverLg: "https://...-cover_lg.webp",
     },
     isReprint: true,
+    isDigital: false,
     contentRatingLabel: "Teen",
     minAge: 13,
     isNsfw: false,

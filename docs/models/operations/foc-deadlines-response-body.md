@@ -22,6 +22,7 @@ let value: FOCDeadlinesResponseBody = {
       coverUrl: "https://...-cover_lg.webp",
       images: null,
       isReprint: true,
+      isDigital: false,
       contentRatingLabel: "Teen",
       minAge: 13,
       isNsfw: false,

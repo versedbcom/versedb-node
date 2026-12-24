@@ -99,6 +99,7 @@ let value: UpdateCollectionItemData = {
       coverLg: "https://...-cover_lg.webp",
     },
     isReprint: false,
+    isDigital: false,
     contentRatingLabel: "Teen",
     minAge: 13,
     isNsfw: false,

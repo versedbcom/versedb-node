@@ -44,6 +44,10 @@ export type LookupByUPCMatch = {
    * The issue's own cover is flagged NSFW.
    */
   isNsfw: boolean;
+  /**
+   * Sold only digitally, with no print edition.
+   */
+  isDigital: boolean;
   variantName: any | null;
   suggestedVariantId: number | null;
   variants: Array<LookupByUPCMatchVariant>;
@@ -260,6 +264,10 @@ export type LookupByUPCData = {
   coverUrl: string | null;
   images: LookupByUPCImages | null;
   isReprint: boolean | null;
+  /**
+   * Sold only digitally, with no print edition. The digital edition of a book that also has a print one is a variant with the `variant_type` `digital`.
+   */
+  isDigital: boolean;
   contentRatingLabel: string | null;
   minAge: number | null;
   isNsfw: boolean | null;
@@ -409,6 +417,7 @@ export const LookupByUPCMatch$inboundSchema: z.ZodMiniType<
       issue_number: types.nullable(types.string()),
       cover_url: types.nullable(types.string()),
       is_nsfw: types.boolean(),
+      is_digital: types.boolean(),
       variant_name: types.nullable(z.any()),
       suggested_variant_id: types.nullable(types.number()),
       variants: z.array(z.lazy(() => LookupByUPCMatchVariant$inboundSchema)),
@@ -424,6 +433,7 @@ export const LookupByUPCMatch$inboundSchema: z.ZodMiniType<
         "issue_number": "issueNumber",
         "cover_url": "coverUrl",
         "is_nsfw": "isNsfw",
+        "is_digital": "isDigital",
         "variant_name": "variantName",
         "suggested_variant_id": "suggestedVariantId",
         "publisher_name": "publisherName",
@@ -1154,6 +1164,7 @@ export const LookupByUPCData$inboundSchema: z.ZodMiniType<
       cover_url: types.nullable(types.string()),
       images: types.nullable(z.lazy(() => LookupByUPCImages$inboundSchema)),
       is_reprint: types.nullable(types.boolean()),
+      is_digital: types.boolean(),
       content_rating_label: types.nullable(types.string()),
       min_age: types.nullable(types.number()),
       is_nsfw: types.nullable(types.boolean()),
@@ -1226,6 +1237,7 @@ export const LookupByUPCData$inboundSchema: z.ZodMiniType<
         "is_unreleased": "isUnreleased",
         "cover_url": "coverUrl",
         "is_reprint": "isReprint",
+        "is_digital": "isDigital",
         "content_rating_label": "contentRatingLabel",
         "min_age": "minAge",
         "is_nsfw": "isNsfw",

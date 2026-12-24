@@ -28,13 +28,7 @@ let value: GetSeriesIssuesResponse = {
       currentPage: 1,
       from: 1,
       lastPage: 25,
-      links: [
-        {
-          url: "https://impressionable-agreement.biz",
-          label: "<value>",
-          active: true,
-        },
-      ],
+      links: [],
       path: "/etc",
       perPage: 20,
       to: 20,

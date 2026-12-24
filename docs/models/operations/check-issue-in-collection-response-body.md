@@ -96,6 +96,7 @@ let value: CheckIssueInCollectionResponseBody = {
       coverUrl: "https://...-cover_lg.webp",
       images: null,
       isReprint: false,
+      isDigital: false,
       contentRatingLabel: "Teen",
       minAge: 13,
       isNsfw: false,

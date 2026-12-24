@@ -256,6 +256,10 @@ export type Collect = {
   coverUrl: string | null;
   images: CollectImages | null;
   isReprint: boolean;
+  /**
+   * Sold only digitally, with no print edition. The digital edition of a book that also has a print one is a variant with the `variant_type` `digital`.
+   */
+  isDigital: boolean;
   contentRatingLabel: string | null;
   minAge: number | null;
   isNsfw: boolean;
@@ -315,6 +319,10 @@ export type CollectedIn = {
   coverUrl: string | null;
   images: CollectedInImages | null;
   isReprint: boolean;
+  /**
+   * Sold only digitally, with no print edition. The digital edition of a book that also has a print one is a variant with the `variant_type` `digital`.
+   */
+  isDigital: boolean;
   contentRatingLabel: string | null;
   minAge: number | null;
   isNsfw: boolean;
@@ -347,6 +355,10 @@ export type GetIssueDetailsData = {
   coverUrl: string | null;
   images: GetIssueDetailsImages | null;
   isReprint: boolean | null;
+  /**
+   * Sold only digitally, with no print edition. The digital edition of a book that also has a print one is a variant with the `variant_type` `digital`.
+   */
+  isDigital: boolean;
   contentRatingLabel: string | null;
   minAge: number | null;
   isNsfw: boolean | null;
@@ -1260,6 +1272,7 @@ export const Collect$inboundSchema: z.ZodMiniType<Collect, unknown> =
         cover_url: types.nullable(types.string()),
         images: types.nullable(z.lazy(() => CollectImages$inboundSchema)),
         is_reprint: types.boolean(),
+        is_digital: types.boolean(),
         content_rating_label: types.nullable(types.string()),
         min_age: types.nullable(types.number()),
         is_nsfw: types.boolean(),
@@ -1282,6 +1295,7 @@ export const Collect$inboundSchema: z.ZodMiniType<Collect, unknown> =
           "is_unreleased": "isUnreleased",
           "cover_url": "coverUrl",
           "is_reprint": "isReprint",
+          "is_digital": "isDigital",
           "content_rating_label": "contentRatingLabel",
           "min_age": "minAge",
           "is_nsfw": "isNsfw",
@@ -1451,6 +1465,7 @@ export const CollectedIn$inboundSchema: z.ZodMiniType<CollectedIn, unknown> =
         cover_url: types.nullable(types.string()),
         images: types.nullable(z.lazy(() => CollectedInImages$inboundSchema)),
         is_reprint: types.boolean(),
+        is_digital: types.boolean(),
         content_rating_label: types.nullable(types.string()),
         min_age: types.nullable(types.number()),
         is_nsfw: types.boolean(),
@@ -1473,6 +1488,7 @@ export const CollectedIn$inboundSchema: z.ZodMiniType<CollectedIn, unknown> =
           "is_unreleased": "isUnreleased",
           "cover_url": "coverUrl",
           "is_reprint": "isReprint",
+          "is_digital": "isDigital",
           "content_rating_label": "contentRatingLabel",
           "min_age": "minAge",
           "is_nsfw": "isNsfw",
@@ -1536,6 +1552,7 @@ export const GetIssueDetailsData$inboundSchema: z.ZodMiniType<
       cover_url: types.nullable(types.string()),
       images: types.nullable(z.lazy(() => GetIssueDetailsImages$inboundSchema)),
       is_reprint: types.nullable(types.boolean()),
+      is_digital: types.boolean(),
       content_rating_label: types.nullable(types.string()),
       min_age: types.nullable(types.number()),
       is_nsfw: types.nullable(types.boolean()),
@@ -1600,6 +1617,7 @@ export const GetIssueDetailsData$inboundSchema: z.ZodMiniType<
         "is_unreleased": "isUnreleased",
         "cover_url": "coverUrl",
         "is_reprint": "isReprint",
+        "is_digital": "isDigital",
         "content_rating_label": "contentRatingLabel",
         "min_age": "minAge",
         "is_nsfw": "isNsfw",

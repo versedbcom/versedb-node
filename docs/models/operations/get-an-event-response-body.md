@@ -89,7 +89,12 @@ let value: GetAnEventResponseBody = {
         issueId: 5432,
         variantName: "Cover B",
         coverUrl: "https://...-cover_lg.webp",
-        images: null,
+        images: {
+          thumb: "https://...-thumb.webp",
+          coverSm: "https://...-cover_sm.webp",
+          coverMd: "https://...-cover_md.webp",
+          coverLg: "https://...-cover_lg.webp",
+        },
         variantType: "standard",
         ratio: "1:25",
         price: "4.99",
@@ -98,7 +103,7 @@ let value: GetAnEventResponseBody = {
         ean: "75960609999300111",
         printRun: 3000,
         coverLetter: "B",
-        isNsfw: false,
+        isNsfw: true,
         variantNameI18n: {
           "ja": {
             value: "講談社",
@@ -116,53 +121,11 @@ let value: GetAnEventResponseBody = {
           username: "comic_fan_42",
           name: "comic_fan_42",
           profileImageUrl: "https://...-profile_md.webp",
-          isPrivate: false,
+          isPrivate: true,
         },
       ],
     },
-    relatedEvents: [
-      {
-        id: 42,
-        slug: "san-diego-comic-con-2026",
-        name: "San Diego Comic-Con 2026",
-        nameI18n: {
-          "ja": {
-            value: "講談社",
-            source: "madb",
-            reading: "こうだんしゃ",
-          },
-        },
-        aliasesI18n: {
-          "en": [
-            "Kodansha Comics",
-          ],
-        },
-        originalLocale: "en",
-        type: "convention",
-        startDate: "2026-07-23",
-        endDate: "2026-07-26",
-        startTime: "10:00:00",
-        endTime: "18:00:00",
-        timezone: "America/Los_Angeles",
-        isOnline: true,
-        isFcbd: false,
-        status: "scheduled",
-        venueName: "San Diego Convention Center",
-        city: "San Diego",
-        region: "California",
-        countryCode: "US",
-        fullLocation:
-          "San Diego Convention Center, San Diego, California, United States",
-        logoUrl: "https://...-tile_sm.webp",
-        images: {
-          tileSm: "https://...-tile_sm.webp",
-          fullMd: "https://...-full_md.webp",
-          fullLg: "https://...-full_lg.webp",
-        },
-        ticketPrice: "USD $45.00 – $150.00",
-        followerCount: 320,
-      },
-    ],
+    relatedEvents: [],
   },
 };
 ```

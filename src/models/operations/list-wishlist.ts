@@ -45,6 +45,10 @@ export type ListWishlistEntity = {
   focDate: string | null;
   imageUrl: string | null;
   isNsfw: boolean | null;
+  /**
+   * Sold only digitally, with no print edition.
+   */
+  isDigital: boolean;
   publisher: string | null;
   series: ListWishlistSeries | null;
 };
@@ -214,6 +218,7 @@ export const ListWishlistEntity$inboundSchema: z.ZodMiniType<
       foc_date: types.nullable(types.string()),
       image_url: types.nullable(types.string()),
       is_nsfw: types.nullable(types.boolean()),
+      is_digital: types.boolean(),
       publisher: types.nullable(types.string()),
       series: types.nullable(z.lazy(() => ListWishlistSeries$inboundSchema)),
     }),
@@ -224,6 +229,7 @@ export const ListWishlistEntity$inboundSchema: z.ZodMiniType<
         "foc_date": "focDate",
         "image_url": "imageUrl",
         "is_nsfw": "isNsfw",
+        "is_digital": "isDigital",
       });
     }),
   )

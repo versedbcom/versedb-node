@@ -108,9 +108,10 @@ let value: MarkTheCopysOpenLoanReturnedResponse = {
           coverLg: "https://...-cover_lg.webp",
         },
         isReprint: false,
+        isDigital: true,
         contentRatingLabel: "Teen",
         minAge: 13,
-        isNsfw: true,
+        isNsfw: false,
         averageRating: 4.5,
         nameI18n: {
           "en": "Library One",

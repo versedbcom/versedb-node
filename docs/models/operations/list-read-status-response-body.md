@@ -36,9 +36,10 @@ let value: ListReadStatusResponseBody = {
           coverLg: "https://...-cover_lg.webp",
         },
         isReprint: true,
+        isDigital: false,
         contentRatingLabel: "Teen",
         minAge: 13,
-        isNsfw: false,
+        isNsfw: true,
         averageRating: 4.5,
         nameI18n: {
           "ja": {
@@ -58,11 +59,7 @@ let value: ListReadStatusResponseBody = {
           format: "Standard",
           cachedIssuesCount: 93,
           coverUrl: "https://...-cover_lg.webp",
-          images: {
-            coverSm: "https://...-cover_sm.webp",
-            coverMd: "https://...-cover_md.webp",
-            coverLg: "https://...-cover_lg.webp",
-          },
+          images: null,
           publisherName: "Marvel",
         },
       },

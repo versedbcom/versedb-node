@@ -132,6 +132,10 @@ export type MergeAListIntoThisOneEntity1 = {
   focDate: string | null;
   imageUrl: string | null;
   isNsfw: boolean | null;
+  /**
+   * Sold only digitally, with no print edition.
+   */
+  isDigital: boolean;
   publisher: string | null;
   series: MergeAListIntoThisOneSeries | null;
 };
@@ -140,8 +144,8 @@ export type MergeAListIntoThisOneEntity1 = {
  * Left out once the entity is gone.
  */
 export type MergeAListIntoThisOneEntityUnion =
-  | MergeAListIntoThisOneEntity2
   | MergeAListIntoThisOneEntity1
+  | MergeAListIntoThisOneEntity2
   | MergeAListIntoThisOneEntity3
   | MergeAListIntoThisOneEntity4
   | MergeAListIntoThisOneEntity5;
@@ -168,8 +172,8 @@ export type MergeAListIntoThisOneItem = {
    * Left out once the entity is gone.
    */
   entity?:
-    | MergeAListIntoThisOneEntity2
     | MergeAListIntoThisOneEntity1
+    | MergeAListIntoThisOneEntity2
     | MergeAListIntoThisOneEntity3
     | MergeAListIntoThisOneEntity4
     | MergeAListIntoThisOneEntity5
@@ -620,6 +624,7 @@ export const MergeAListIntoThisOneEntity1$inboundSchema: z.ZodMiniType<
       foc_date: types.nullable(types.string()),
       image_url: types.nullable(types.string()),
       is_nsfw: types.nullable(types.boolean()),
+      is_digital: types.boolean(),
       publisher: types.nullable(types.string()),
       series: types.nullable(
         z.lazy(() => MergeAListIntoThisOneSeries$inboundSchema),
@@ -632,6 +637,7 @@ export const MergeAListIntoThisOneEntity1$inboundSchema: z.ZodMiniType<
         "foc_date": "focDate",
         "image_url": "imageUrl",
         "is_nsfw": "isNsfw",
+        "is_digital": "isDigital",
       });
     }),
   )
@@ -653,8 +659,8 @@ export const MergeAListIntoThisOneEntityUnion$inboundSchema: z.ZodMiniType<
   unknown
 > = /* @__PURE__ */ lazySchema$(() =>
   smartUnion([
-    z.lazy(() => MergeAListIntoThisOneEntity2$inboundSchema),
     z.lazy(() => MergeAListIntoThisOneEntity1$inboundSchema),
+    z.lazy(() => MergeAListIntoThisOneEntity2$inboundSchema),
     z.lazy(() => MergeAListIntoThisOneEntity3$inboundSchema),
     z.lazy(() => MergeAListIntoThisOneEntity4$inboundSchema),
     z.lazy(() => MergeAListIntoThisOneEntity5$inboundSchema),
@@ -690,8 +696,8 @@ export const MergeAListIntoThisOneItem$inboundSchema: z.ZodMiniType<
       entity_type: types.string(),
       entity: types.optional(
         smartUnion([
-          z.lazy(() => MergeAListIntoThisOneEntity2$inboundSchema),
           z.lazy(() => MergeAListIntoThisOneEntity1$inboundSchema),
+          z.lazy(() => MergeAListIntoThisOneEntity2$inboundSchema),
           z.lazy(() => MergeAListIntoThisOneEntity3$inboundSchema),
           z.lazy(() => MergeAListIntoThisOneEntity4$inboundSchema),
           z.lazy(() => MergeAListIntoThisOneEntity5$inboundSchema),

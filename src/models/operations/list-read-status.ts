@@ -79,6 +79,10 @@ export type Readable = {
   coverUrl: string | null;
   images: ListReadStatusImages | null;
   isReprint: boolean;
+  /**
+   * Sold only digitally, with no print edition. The digital edition of a book that also has a print one is a variant with the `variant_type` `digital`.
+   */
+  isDigital: boolean;
   contentRatingLabel: string | null;
   minAge: number | null;
   isNsfw: boolean;
@@ -334,6 +338,7 @@ export const Readable$inboundSchema: z.ZodMiniType<Readable, unknown> =
           z.lazy(() => ListReadStatusImages$inboundSchema),
         ),
         is_reprint: types.boolean(),
+        is_digital: types.boolean(),
         content_rating_label: types.nullable(types.string()),
         min_age: types.nullable(types.number()),
         is_nsfw: types.boolean(),
@@ -356,6 +361,7 @@ export const Readable$inboundSchema: z.ZodMiniType<Readable, unknown> =
           "is_unreleased": "isUnreleased",
           "cover_url": "coverUrl",
           "is_reprint": "isReprint",
+          "is_digital": "isDigital",
           "content_rating_label": "contentRatingLabel",
           "min_age": "minAge",
           "is_nsfw": "isNsfw",

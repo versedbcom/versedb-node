@@ -92,9 +92,10 @@ let value: ListCollectionData = {
       coverLg: "https://...-cover_lg.webp",
     },
     isReprint: true,
+    isDigital: false,
     contentRatingLabel: "Teen",
     minAge: 13,
-    isNsfw: false,
+    isNsfw: true,
     averageRating: 4.5,
     nameI18n: {
       "ja": {

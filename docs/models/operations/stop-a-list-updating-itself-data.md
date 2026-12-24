@@ -74,6 +74,7 @@ let value: StopAListUpdatingItselfData = {
         focDate: "2018-06-18",
         imageUrl: "https://...-cover_md.webp",
         isNsfw: null,
+        isDigital: false,
         publisher: "Marvel Comics",
         series: {
           id: 88,

@@ -161,6 +161,10 @@ export type UpdateListEntity1 = {
   focDate: string | null;
   imageUrl: string | null;
   isNsfw: boolean | null;
+  /**
+   * Sold only digitally, with no print edition.
+   */
+  isDigital: boolean;
   publisher: string | null;
   series: UpdateListSeries | null;
 };
@@ -169,8 +173,8 @@ export type UpdateListEntity1 = {
  * Left out once the entity is gone.
  */
 export type UpdateListEntityUnion =
-  | UpdateListEntity2
   | UpdateListEntity1
+  | UpdateListEntity2
   | UpdateListEntity3
   | UpdateListEntity4
   | UpdateListEntity5;
@@ -197,8 +201,8 @@ export type UpdateListItem = {
    * Left out once the entity is gone.
    */
   entity?:
-    | UpdateListEntity2
     | UpdateListEntity1
+    | UpdateListEntity2
     | UpdateListEntity3
     | UpdateListEntity4
     | UpdateListEntity5
@@ -647,6 +651,7 @@ export const UpdateListEntity1$inboundSchema: z.ZodMiniType<
       foc_date: types.nullable(types.string()),
       image_url: types.nullable(types.string()),
       is_nsfw: types.nullable(types.boolean()),
+      is_digital: types.boolean(),
       publisher: types.nullable(types.string()),
       series: types.nullable(z.lazy(() => UpdateListSeries$inboundSchema)),
     }),
@@ -657,6 +662,7 @@ export const UpdateListEntity1$inboundSchema: z.ZodMiniType<
         "foc_date": "focDate",
         "image_url": "imageUrl",
         "is_nsfw": "isNsfw",
+        "is_digital": "isDigital",
       });
     }),
   )
@@ -678,8 +684,8 @@ export const UpdateListEntityUnion$inboundSchema: z.ZodMiniType<
   unknown
 > = /* @__PURE__ */ lazySchema$(() =>
   smartUnion([
-    z.lazy(() => UpdateListEntity2$inboundSchema),
     z.lazy(() => UpdateListEntity1$inboundSchema),
+    z.lazy(() => UpdateListEntity2$inboundSchema),
     z.lazy(() => UpdateListEntity3$inboundSchema),
     z.lazy(() => UpdateListEntity4$inboundSchema),
     z.lazy(() => UpdateListEntity5$inboundSchema),
@@ -713,8 +719,8 @@ export const UpdateListItem$inboundSchema: z.ZodMiniType<
       entity_type: types.string(),
       entity: types.optional(
         smartUnion([
-          z.lazy(() => UpdateListEntity2$inboundSchema),
           z.lazy(() => UpdateListEntity1$inboundSchema),
+          z.lazy(() => UpdateListEntity2$inboundSchema),
           z.lazy(() => UpdateListEntity3$inboundSchema),
           z.lazy(() => UpdateListEntity4$inboundSchema),
           z.lazy(() => UpdateListEntity5$inboundSchema),

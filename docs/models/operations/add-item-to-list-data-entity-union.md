@@ -17,6 +17,7 @@ const value: operations.AddItemToListEntityData1 = {
   focDate: "2018-06-18",
   imageUrl: "https://...-cover_md.webp",
   isNsfw: true,
+  isDigital: false,
   publisher: "Marvel Comics",
   series: {
     id: 88,

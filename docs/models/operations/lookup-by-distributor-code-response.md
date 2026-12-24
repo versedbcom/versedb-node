@@ -31,9 +31,10 @@ let value: LookupByDistributorCodeResponse = {
         coverLg: "https://...-cover_lg.webp",
       },
       isReprint: false,
+      isDigital: false,
       contentRatingLabel: "Teen",
       minAge: 13,
-      isNsfw: true,
+      isNsfw: null,
       pageCount: 32,
       price: "4.99",
       currencyCode: "USD",
@@ -77,18 +78,35 @@ let value: LookupByDistributorCodeResponse = {
         isNsfw: false,
         originalLanguage: "en",
         language: "en",
-        genres: [],
+        genres: [
+          {
+            id: 3,
+            name: "Superhero",
+            slug: null,
+          },
+        ],
         aliases: [
           "<value 1>",
           "<value 2>",
           "<value 3>",
         ],
-        imprint: {
-          id: 7,
-          name: "Marvel Knights",
-        },
-        foreignEditionOf: [],
-        foreignEditions: [],
+        imprint: null,
+        foreignEditionOf: [
+          {
+            id: 1,
+            name: "<value>",
+            slug: "slug",
+            language: "<value>",
+          },
+        ],
+        foreignEditions: [
+          {
+            id: 1,
+            name: "<value>",
+            slug: "slug",
+            language: "<value>",
+          },
+        ],
       },
       publisher: {
         id: 1,

@@ -16,6 +16,7 @@ let value: GetListEntity1 = {
   focDate: "2018-06-18",
   imageUrl: "https://...-cover_md.webp",
   isNsfw: false,
+  isDigital: false,
   publisher: "Marvel Comics",
   series: {
     id: 88,
@@ -38,5 +39,6 @@ let value: GetListEntity1 = {
 | `focDate`                                                              | *string*                                                               | :heavy_check_mark:                                                     | N/A                                                                    | 2018-06-18                                                             |
 | `imageUrl`                                                             | *string*                                                               | :heavy_check_mark:                                                     | N/A                                                                    | https://...-cover_md.webp                                              |
 | `isNsfw`                                                               | *boolean*                                                              | :heavy_check_mark:                                                     | N/A                                                                    |                                                                        |
+| `isDigital`                                                            | *boolean*                                                              | :heavy_check_mark:                                                     | Sold only digitally, with no print edition.                            | false                                                                  |
 | `publisher`                                                            | *string*                                                               | :heavy_check_mark:                                                     | N/A                                                                    | Marvel Comics                                                          |
 | `series`                                                               | [operations.GetListSeries](../../models/operations/get-list-series.md) | :heavy_check_mark:                                                     | N/A                                                                    |                                                                        |
