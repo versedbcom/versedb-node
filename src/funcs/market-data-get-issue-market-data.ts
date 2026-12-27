@@ -30,7 +30,7 @@ import { Result } from "../types/fp.js";
  * Get an issue's market data.
  *
  * @remarks
- * Available only to VerseDB Developers plans ([see plans](https://versedb.com/developers)).
+ * Available only to VerseDB Developers plans ([see plans](https://developers.versedb.com/#plans)).
  *
  * Returns the aggregate market figures the issue page's Market tab shows: the estimated value range with its trend and the sales behind it, prices by grade for the standard edition, the sale figures of each variant, the grading companies' census and the last year of price snapshots. Only aggregates: no individual sale or marketplace listing is returned. Amounts are in USD, rounded to the cent. A figure nothing prices is null, and a part with nothing in it is an empty list. An issue without market data returns `market_enabled: false` with `estimate` null and every list empty.
  */

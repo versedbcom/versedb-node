@@ -52,7 +52,7 @@ export class MarketData extends ClientSDK {
    * Get an issue's market data.
    *
    * @remarks
-   * Available only to VerseDB Developers plans ([see plans](https://versedb.com/developers)).
+   * Available only to VerseDB Developers plans ([see plans](https://developers.versedb.com/#plans)).
    *
    * Returns the aggregate market figures the issue page's Market tab shows: the estimated value range with its trend and the sales behind it, prices by grade for the standard edition, the sale figures of each variant, the grading companies' census and the last year of price snapshots. Only aggregates: no individual sale or marketplace listing is returned. Amounts are in USD, rounded to the cent. A figure nothing prices is null, and a part with nothing in it is an empty list. An issue without market data returns `market_enabled: false` with `estimate` null and every list empty.
    */
@@ -71,7 +71,7 @@ export class MarketData extends ClientSDK {
    * Get a variant's market data.
    *
    * @remarks
-   * Available only to VerseDB Developers plans ([see plans](https://versedb.com/developers)).
+   * Available only to VerseDB Developers plans ([see plans](https://developers.versedb.com/#plans)).
    *
    * Returns one variant's aggregate market figures: its sale figures and prices by grade for its own sales. Only aggregates: no individual sale or marketplace listing is returned. Amounts are in USD, rounded to the cent. `values` is null for a variant with no sales, and `prices_by_grade` is empty when nothing prices it. The estimated value, census and price history belong to the issue: read them from the issue's market data with `issue_id`. A variant whose issue has no market data returns `market_enabled: false`.
    */

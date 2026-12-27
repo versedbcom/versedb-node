@@ -1,19 +1,19 @@
 lockVersion: 2.0.0
 id: d54ae284-e171-41f5-99d0-d4027d6f02b4
 management:
-  docChecksum: aad13c2574c4c3431ae041acc9bc1ba2
+  docChecksum: e1d144934bc12d040996e9b3ce0cd341
   docVersion: 1.0.0
   speakeasyVersion: 1.814.8
   generationVersion: 2.973.9
-  releaseVersion: 3.0.42
-  configChecksum: 12932acd76d0c5288c56d613fddebbb5
+  releaseVersion: 3.0.43
+  configChecksum: dcda8948961238055468ab9c6443d4be
   repoURL: https://github.com/versedbcom/versedb-node.git
   installationURL: https://github.com/versedbcom/versedb-node
   published: true
 persistentEdits:
-  generation_id: 7e0a703a-280a-4880-a4eb-763b0bf0bc11
-  pristine_commit_hash: 48ff73fb0b82c0dedbcb845001e24537514b844e
-  pristine_tree_hash: 705127f08c73061459ffb33f529ca56c6c240d34
+  generation_id: 07e5fbba-8f8a-4fce-b4e6-a934b929c280
+  pristine_commit_hash: ac47a522d6b4387ea0fe99c8d9368ab0e3e1d85c
+  pristine_tree_hash: b6b9d9368c778d5573018eeba7715b4ab633d659
 features:
   typescript:
     additionalDependencies: 0.1.0
@@ -375,8 +375,8 @@ trackedFiles:
     pristine_git_object: e5c191effe0995544401ccc48f3254445300bdfc
   docs/models/errors/get-issue-market-data-forbidden-error.md:
     id: cf09debb0418
-    last_write_checksum: sha1:df5e650f7db91090e24851167156cb38c67695ec
-    pristine_git_object: 1a84cddfda81b57a2d27503d03efe426701ca11a
+    last_write_checksum: sha1:49bca1cba3ae47409b3caee8bed6e603cbb987d2
+    pristine_git_object: 8d6f442992126f7dfd593302766cd290a95fe5a3
   docs/models/errors/get-issue-market-data-not-found-error.md:
     id: f41cb569fc6f
     last_write_checksum: sha1:84dae1646352831404b876f98d9ef9935de7ee0e
@@ -483,8 +483,8 @@ trackedFiles:
     pristine_git_object: 95c4c8f05dbcf3b20a7bbe07715f2e049ff1cf83
   docs/models/errors/get-variant-market-data-forbidden-error.md:
     id: 6bf095761719
-    last_write_checksum: sha1:bcd0b2a9a50b4e408d06eabc9e6315e3c5d4b873
-    pristine_git_object: 24239d14147aa3e7a56c3eede27ab0a88282517d
+    last_write_checksum: sha1:ddfc2ec6a1fb29f8a1b1cb39c02a176f4bf19e38
+    pristine_git_object: 55e47352a7d18ca1592878218498ce43e1d50643
   docs/models/errors/get-variant-market-data-not-found-error.md:
     id: c789d66d3606
     last_write_checksum: sha1:9dccf9e02e0c432b104e840b55152731517a2d48
@@ -5363,8 +5363,8 @@ trackedFiles:
     pristine_git_object: fce03cb7f024b06cceb138a8a8bfbf9a6a88afba
   docs/sdks/marketdata/README.md:
     id: 19758a129b31
-    last_write_checksum: sha1:4dc4f546169621e226c05295af2e22b7264eb921
-    pristine_git_object: f2cca0c1ef684e6d84b0b6a62830355b8cd5da91
+    last_write_checksum: sha1:8b9753b5bfc885bb925d3966c9de4d317884e7cd
+    pristine_git_object: 2f35dc73c73efe126082ab734d093184fc5a4017
   docs/sdks/podcasts/README.md:
     id: 0ef2893070a0
     last_write_checksum: sha1:5968184df187e4cea98381c8f3bc747fb730342a
@@ -5419,12 +5419,12 @@ trackedFiles:
     pristine_git_object: ecffeb89ec7a40b74d527168b2ecf23d81f8cc94
   jsr.json:
     id: 7f6ab7767282
-    last_write_checksum: sha1:593d5b0f3207c32c6b8c911e4e08c68d537faa83
-    pristine_git_object: b90364de6e875708f494ab1f5d545514f9c378c7
+    last_write_checksum: sha1:71eeb473fbbf9b947efcd186506d7a8519a7669b
+    pristine_git_object: bcc81c53e50994deda8211d69ed9517ce4015ea3
   package.json:
     id: 7030d0b2f71b
-    last_write_checksum: sha1:b2b876521f0e2f7f9a81f3ebfa0f90ef22c453d7
-    pristine_git_object: 0c3bf2fb88a978df1c4d581614383a11e4f608df
+    last_write_checksum: sha1:24bb061454095fe5dd3a3d38db1f440aa64a09bd
+    pristine_git_object: 14fe59d0af78549580062b55430fa07e98eddb08
   src/core.ts:
     id: f431fdbcd144
     last_write_checksum: sha1:ad0063bee03825028052e52cef3fa240c6101bdf
@@ -5627,12 +5627,12 @@ trackedFiles:
     pristine_git_object: a2b64a2e47dd4c47564f4c110a16a3dc161c3c89
   src/funcs/market-data-get-issue-market-data.ts:
     id: cd34c630e1a6
-    last_write_checksum: sha1:51a03caf7d1798824d568b347cdaae8b53b63192
-    pristine_git_object: 099e461c896c0cb61693b19fdade5814189fda07
+    last_write_checksum: sha1:d4b0cf7c7eccb55cf316daf4f49f95f150217d88
+    pristine_git_object: 262b71d71423e3bec380c2a7c97cb559529c0d3e
   src/funcs/market-data-get-variant-market-data.ts:
     id: 6309d0db8688
-    last_write_checksum: sha1:0f143df66e9f93245699e274be7c8eddebf1c781
-    pristine_git_object: 2286715f861560661b16061497da81dca36c5445
+    last_write_checksum: sha1:0b34a4b5198afe27a465f129b06e5a740445816d
+    pristine_git_object: b287a568ab0d8a02c80d378bb0be4057f34e5487
   src/funcs/podcasts-get-a-specific-podcast.ts:
     id: f849200ebcb6
     last_write_checksum: sha1:9c93a59a05518ecc7a120d5f216e6c3752ae3d63
@@ -5867,8 +5867,8 @@ trackedFiles:
     pristine_git_object: 44be0eae8246521b230e8e711a88eff738fc015d
   src/lib/config.ts:
     id: 320761608fb3
-    last_write_checksum: sha1:cfc599bcde340cdfa8c6da3fbabe873819b340b9
-    pristine_git_object: 302ac8c504d1dbcfb3314c90ff9a295a82445246
+    last_write_checksum: sha1:99bc9e50e278b19f51ba9b2ee8b685bb5aae8f10
+    pristine_git_object: 286088887dc55cc080d9ea8a9c99ddf8502f1bf3
   src/lib/encodings.ts:
     id: 3bd8ead98afd
     last_write_checksum: sha1:d49408b88c0328b6ff59dc02466fc956dfd3c706
@@ -6055,8 +6055,8 @@ trackedFiles:
     pristine_git_object: f73f5eff10cf3076fd701e10b90a2d1cb0a083f3
   src/models/errors/get-issue-market-data.ts:
     id: c1ae27c0918f
-    last_write_checksum: sha1:954af4a54f37b5656948a0e420827c36ea90273e
-    pristine_git_object: abb4e752ec93ae6dd3051a5f6de98a229cec8f88
+    last_write_checksum: sha1:d9a91021141605ac5aa316aacac18c6658c95c3b
+    pristine_git_object: 04c2f485e37e0575101a9d94c9d04f2966f80759
   src/models/errors/get-issue-variants.ts:
     id: d8143fcb13b2
     last_write_checksum: sha1:1d65c82e9e3e855506fa0f21fb1d6502ad77e5f7
@@ -6131,8 +6131,8 @@ trackedFiles:
     pristine_git_object: 48d1207bee1286bf0cb28c0d83e9d0d36986b847
   src/models/errors/get-variant-market-data.ts:
     id: 03487f6572ec
-    last_write_checksum: sha1:1fc2043c7ef1a556c40a76978dc1e914019082cb
-    pristine_git_object: 34e965db17a5aac5f1df1a54cc29432461b0bff3
+    last_write_checksum: sha1:bae8b03c856acdc3e7029f9a4a6a86df3511ad51
+    pristine_git_object: 3982856d8b49538b3bd6cc501a4314d38115fe08
   src/models/errors/http-client-errors.ts:
     id: 08390231aab8
     last_write_checksum: sha1:994ced121c54fecd0af038ccfb7855fbfd3868ec
@@ -6895,12 +6895,12 @@ trackedFiles:
     pristine_git_object: f66e21faa24aa9dde488c275cb7e99946829ffb1
   src/sdk/market-data.lazy.ts:
     id: 3937b7012005
-    last_write_checksum: sha1:3213ee09824c2f39f1537ba028a38d788d7ec174
-    pristine_git_object: 569bd438ef8698a2e4634f788540dafe2d3f643e
+    last_write_checksum: sha1:a3022cc2c03fa760c867601a45e0fd2aeeb8e9db
+    pristine_git_object: 312ea0276e2771f0f4327e38fb25d158ec072c4e
   src/sdk/market-data.ts:
     id: 5e0f80221eec
-    last_write_checksum: sha1:b0bd0b78d14316f281cc702cce45aacb61610aa1
-    pristine_git_object: 3ee4d5e060c90b7036f14136f10f9dc49c1ff178
+    last_write_checksum: sha1:687dcf7b56e8184232672f2d65fd2362649b0921
+    pristine_git_object: 308c0454ba5ad2f34f6e2f59b1c0b0dd1cfd36e6
   src/sdk/podcasts.lazy.ts:
     id: 6ad578ee617f
     last_write_checksum: sha1:c2ecede690bc0f0985309ab61c3b338a31b5fc87
@@ -9230,4 +9230,3 @@ examples:
         "429":
           application/json: {"message": "Too Many Attempts."}
 examplesVersion: 1.0.2
-releaseNotes: "## Typescript SDK Changes:\n* `versedb.user.listReadStatus()`:  `response.data[].readable.isDigital` **Added**\n* `versedb.user.listWishlist()`:  `response.data[].entity.isDigital` **Added**\n* `versedb.user.listCollection()`:  `response.data[].collectable.isDigital` **Added**\n* `versedb.user.checkIssueInCollection()`:  `response.data.collectable.isDigital` **Added**\n* `versedb.user.listPullList()`:  `response.data[].nextIssue.isDigital` **Added**\n* `versedb.user.addIssueToCollection()`:  `response.data.collectable.isDigital` **Added**\n* `versedb.user.updateCollectionItem()`:  `response.data.collectable.isDigital` **Added**\n* `versedb.user.lendACopyOut()`:  `response.data.collectable.isDigital` **Added**\n* `versedb.user.markTheCopysOpenLoanReturned()`:  `response.data.collectable.isDigital` **Added**\n* `versedb.lists.getList()`:  `response.data.items[].entity.union(class (0)).isDigital` **Added**\n* `versedb.lists.updateList()`:  `response.data.items[].entity.union(class (0)).isDigital` **Added**\n* `versedb.lists.convertAListToMixed()`:  `response.data.items[].entity.union(class (0)).isDigital` **Added**\n* `versedb.lists.stopAListUpdatingItself()`:  `response.data.items[].entity.union(class (0)).isDigital` **Added**\n* `versedb.lists.mergeAListIntoThisOne()`:  `response.data.items[].entity.union(class (0)).isDigital` **Added**\n* `versedb.lists.addItemToList()`: \n  *  `response.data.entity.union(class (0)).isDigital` **Added**\n  *  `error.item.entity.union(class (0)).isDigital` **Added**\n* `versedb.lists.reorderItems()`:  `response.items[].entity.union(class (0)).isDigital` **Added**\n* `versedb.characters.getCharacterIssues()`:  `response.data[].isDigital` **Added**\n* `versedb.creators.getCreatorsIssues()`:  `response.data[].isDigital` **Added**\n* `versedb.teams.getIssuesForASpecificTeam()`:  `response.data[].isDigital` **Added**\n* `versedb.events.getAnEvent()`:  `response.data.issues[].isDigital` **Added**\n* `versedb.series.getSeriesIssues()`:  `response.data[].isDigital` **Added**\n* `versedb.series.getSeriesDetails()`:  `response.data` **Changed**\n* `versedb.issues.getIssueDetails()`:  `response.data` **Changed**\n* `versedb.issues.listIssues()`:  `response.data[].isDigital` **Added**\n* `versedb.barcodeLookup.lookupByUpc()`: \n  *  `response.data.isDigital` **Added**\n  *  `error.matches[].isDigital` **Added**\n* `versedb.barcodeLookup.lookupByIsbn()`:  `response.data.isDigital` **Added**\n* `versedb.barcodeLookup.lookupByDistributorCode()`: \n  *  `response.data.isDigital` **Added**\n  *  `error.matches[].isDigital` **Added**\n* `versedb.discovery.fOcDeadlines()`:  `response.data[].isDigital` **Added**\n* `versedb.discovery.followUpdates()`:  `response.data[].isDigital` **Added**\n* `versedb.discovery.upcoming1Issues()`:  `response.data[].isDigital` **Added**\n* `versedb.coverLookup.lookUpAnIssueByCoverPhoto()`:  `response.candidates[].issue.isDigital` **Added**\n"

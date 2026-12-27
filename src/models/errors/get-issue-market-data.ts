@@ -34,14 +34,14 @@ export class GetIssueMarketDataNotFoundError extends VerseDbError {
 }
 
 /**
- * Available only to VerseDB Developers plans ([see plans](https://versedb.com/developers)). The token is not a VerseDB Developers key.
+ * Available only to VerseDB Developers plans ([see plans](https://developers.versedb.com/#plans)). The token is not a VerseDB Developers key.
  */
 export type GetIssueMarketDataForbiddenErrorData = {
   message: string;
 };
 
 /**
- * Available only to VerseDB Developers plans ([see plans](https://versedb.com/developers)). The token is not a VerseDB Developers key.
+ * Available only to VerseDB Developers plans ([see plans](https://developers.versedb.com/#plans)). The token is not a VerseDB Developers key.
  */
 export class GetIssueMarketDataForbiddenError extends VerseDbError {
   /** The original data that was passed to this error instance. */

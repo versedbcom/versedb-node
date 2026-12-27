@@ -30,7 +30,7 @@ import { Result } from "../types/fp.js";
  * Get a variant's market data.
  *
  * @remarks
- * Available only to VerseDB Developers plans ([see plans](https://versedb.com/developers)).
+ * Available only to VerseDB Developers plans ([see plans](https://developers.versedb.com/#plans)).
  *
  * Returns one variant's aggregate market figures: its sale figures and prices by grade for its own sales. Only aggregates: no individual sale or marketplace listing is returned. Amounts are in USD, rounded to the cent. `values` is null for a variant with no sales, and `prices_by_grade` is empty when nothing prices it. The estimated value, census and price history belong to the issue: read them from the issue's market data with `issue_id`. A variant whose issue has no market data returns `market_enabled: false`.
  */
