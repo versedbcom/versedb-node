@@ -82,7 +82,7 @@ Scopes are chosen when creating a token at `/my/apps/custom`; a missing scope su
 
 ## API reference
 
-- Interactive docs: [versedb.com/api/docs](https://versedb.com/api/docs)
+- Interactive docs: [developers.versedb.com/docs/api](https://developers.versedb.com/docs/api)
 - OpenAPI 3.1 spec: [versedb.com/api/v1/openapi.json](https://versedb.com/api/v1/openapi.json)
 
 ## Showcase
