@@ -65,6 +65,7 @@ export * from "./list-all-publishers-with-optional-search.js";
 export * from "./list-all-story-arcs-with-optional-search.js";
 export * from "./list-all-teams-with-optional-search.js";
 export * from "./list-characters.js";
+export * from "./list-collection-fields.js";
 export * from "./list-collection.js";
 export * from "./list-comic-shops.js";
 export * from "./list-creators.js";

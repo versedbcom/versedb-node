@@ -154,16 +154,25 @@ export type UpdateCollectionItemNotFound =
   | UpdateCollectionItemResponseBodyNotFoundError2;
 
 /**
- * The token holds neither write:collection nor write:lists.
+ * The token holds neither write:collection nor write:lists, or `custom_fields` sets a value and the user has no PRO (`pro_required`).
  */
 export type UpdateCollectionItemForbiddenErrorData = {
   message: string;
+  /**
+   * `pro_required` when the write needs PRO; left out when the token lacks the ability.
+   */
+  error?: string | undefined;
 };
 
 /**
- * The token holds neither write:collection nor write:lists.
+ * The token holds neither write:collection nor write:lists, or `custom_fields` sets a value and the user has no PRO (`pro_required`).
  */
 export class UpdateCollectionItemForbiddenError extends VerseDbError {
+  /**
+   * `pro_required` when the write needs PRO; left out when the token lacks the ability.
+   */
+  error?: string | undefined;
+
   /** The original data that was passed to this error instance. */
   data$: UpdateCollectionItemForbiddenErrorData;
 
@@ -174,6 +183,7 @@ export class UpdateCollectionItemForbiddenError extends VerseDbError {
     const message = err.message || `API error occurred: ${JSON.stringify(err)}`;
     super(message, httpMeta);
     this.data$ = err;
+    if (err.error != null) this.error = err.error;
 
     this.name = "UpdateCollectionItemForbiddenError";
   }
@@ -361,6 +371,7 @@ export const UpdateCollectionItemForbiddenError$inboundSchema: z.ZodMiniType<
   z.pipe(
     z.object({
       message: types.string(),
+      error: types.optional(types.string()),
       request$: z.custom<Request>(x => x instanceof Request),
       response$: z.custom<Response>(x => x instanceof Response),
       body$: z.string(),

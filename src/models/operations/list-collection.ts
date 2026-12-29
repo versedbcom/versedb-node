@@ -9,6 +9,7 @@ import * as openEnums from "../../types/enums.js";
 import { OpenEnum } from "../../types/enums.js";
 import { Result as SafeParseResult } from "../../types/fp.js";
 import * as types from "../../types/primitives.js";
+import { smartUnion } from "../../types/smart-union.js";
 import { SDKValidationError } from "../errors/sdk-validation-error.js";
 
 export type ListCollectionRequest = {
@@ -68,6 +69,14 @@ export type ListCollectionRequest = {
    * Filter to copies of issues in a series.
    */
   seriesId?: number | undefined;
+  /**
+   * Filter to key issues (yes) or every other issue (no). A key issue has at least one key reason.
+   */
+  keyIssues?: string | undefined;
+  /**
+   * Filter to key issues of any of these kinds, comma-separated. One or more of: appearance, first, first_cameo, first_full, first_team, story, origin, death, creator, market, media.
+   */
+  keyKinds?: string | undefined;
   /**
    * Filter to copies with a numeric grade at or above this value. PRO; ignored for other members.
    */
@@ -221,6 +230,28 @@ export type ListCollectionCollectable = {
   keyIssueReasons: Array<ListCollectionKeyIssueReason>;
 };
 
+/**
+ * A number for `number`, true or false for `boolean`, YYYY-MM-DD for `date`, the choice's name for `choice`, else text. Always text, a number or a boolean, whatever type is added.
+ */
+export type ListCollectionValue = string | number | boolean;
+
+export type ListCollectionCustomField = {
+  id: number;
+  name: string;
+  /**
+   * `text`, `long_text`, `number`, `date`, `boolean` or `choice`. More may be added: skip a field whose type you don't know.
+   */
+  type: string;
+  /**
+   * A number for `number`, true or false for `boolean`, YYYY-MM-DD for `date`, the choice's name for `choice`, else text. Always text, a number or a boolean, whatever type is added.
+   */
+  value: string | number | boolean;
+  /**
+   * The ID of the choice, which outlasts a rename; null for every other type.
+   */
+  choiceId: string | null;
+};
+
 export type ListCollectionData = {
   id: number;
   userId: number;
@@ -249,6 +280,10 @@ export type ListCollectionData = {
    * Left out for a `read:showcase` token.
    */
   storageLocation?: string | null | undefined;
+  /**
+   * Left out for a `read:showcase` token.
+   */
+  belongsTo?: string | null | undefined;
   /**
    * Left out for a `read:showcase` token.
    */
@@ -343,6 +378,10 @@ export type ListCollectionData = {
    * Null once the issue is gone.
    */
   collectable: ListCollectionCollectable | null;
+  /**
+   * The user's own custom fields that hold a value on this copy, in the user's order; empty when none does. Left out for a token without `read:user`. Renaming a field or a choice does not change the copy's `updated_at`: `GET /user/collection-fields` has the current names, and the IDs never change.
+   */
+  customFields?: Array<ListCollectionCustomField> | undefined;
 };
 
 export type ListCollectionLinks = {
@@ -400,6 +439,8 @@ export type ListCollectionRequest$Outbound = {
   read_status?: string | undefined;
   publisher_id?: number | undefined;
   series_id?: number | undefined;
+  key_issues?: string | undefined;
+  key_kinds?: string | undefined;
   grade_min?: number | undefined;
   grade_max?: number | undefined;
   sort_by?: string | undefined;
@@ -428,6 +469,8 @@ export const ListCollectionRequest$outboundSchema: z.ZodMiniType<
       readStatus: z.optional(z.string()),
       publisherId: z.optional(z.int()),
       seriesId: z.optional(z.int()),
+      keyIssues: z.optional(z.string()),
+      keyKinds: z.optional(z.string()),
       gradeMin: z.optional(z.number()),
       gradeMax: z.optional(z.number()),
       sortBy: z.optional(z.string()),
@@ -444,6 +487,8 @@ export const ListCollectionRequest$outboundSchema: z.ZodMiniType<
         readStatus: "read_status",
         publisherId: "publisher_id",
         seriesId: "series_id",
+        keyIssues: "key_issues",
+        keyKinds: "key_kinds",
         gradeMin: "grade_min",
         gradeMax: "grade_max",
         sortBy: "sort_by",
@@ -796,6 +841,55 @@ export function listCollectionCollectableFromJSON(
 }
 
 /** @internal */
+export const ListCollectionValue$inboundSchema: z.ZodMiniType<
+  ListCollectionValue,
+  unknown
+> = /* @__PURE__ */ lazySchema$(() =>
+  smartUnion([types.string(), types.number(), types.boolean()])
+);
+
+export function listCollectionValueFromJSON(
+  jsonString: string,
+): SafeParseResult<ListCollectionValue, SDKValidationError> {
+  return safeParse(
+    jsonString,
+    (x) => ListCollectionValue$inboundSchema.parse(JSON.parse(x)),
+    `Failed to parse 'ListCollectionValue' from JSON`,
+  );
+}
+
+/** @internal */
+export const ListCollectionCustomField$inboundSchema: z.ZodMiniType<
+  ListCollectionCustomField,
+  unknown
+> = /* @__PURE__ */ lazySchema$(() =>
+  z.pipe(
+    z.object({
+      id: types.number(),
+      name: types.string(),
+      type: types.string(),
+      value: smartUnion([types.string(), types.number(), types.boolean()]),
+      choice_id: types.nullable(types.string()),
+    }),
+    z.transform((v) => {
+      return remap$(v, {
+        "choice_id": "choiceId",
+      });
+    }),
+  )
+);
+
+export function listCollectionCustomFieldFromJSON(
+  jsonString: string,
+): SafeParseResult<ListCollectionCustomField, SDKValidationError> {
+  return safeParse(
+    jsonString,
+    (x) => ListCollectionCustomField$inboundSchema.parse(JSON.parse(x)),
+    `Failed to parse 'ListCollectionCustomField' from JSON`,
+  );
+}
+
+/** @internal */
 export const ListCollectionData$inboundSchema: z.ZodMiniType<
   ListCollectionData,
   unknown
@@ -816,6 +910,7 @@ export const ListCollectionData$inboundSchema: z.ZodMiniType<
       notes: z.optional(z.nullable(types.string())),
       format: types.nullable(types.string()),
       storage_location: z.optional(z.nullable(types.string())),
+      belongs_to: z.optional(z.nullable(types.string())),
       price_paid: z.optional(z.nullable(types.string())),
       is_variant: types.nullable(types.boolean()),
       variant_description: types.nullable(types.string()),
@@ -862,6 +957,9 @@ export const ListCollectionData$inboundSchema: z.ZodMiniType<
       collectable: types.nullable(
         z.lazy(() => ListCollectionCollectable$inboundSchema),
       ),
+      custom_fields: types.optional(
+        z.array(z.lazy(() => ListCollectionCustomField$inboundSchema)),
+      ),
     }),
     z.transform((v) => {
       return remap$(v, {
@@ -872,6 +970,7 @@ export const ListCollectionData$inboundSchema: z.ZodMiniType<
         "cover_kind": "coverKind",
         "purchased_at": "purchasedAt",
         "storage_location": "storageLocation",
+        "belongs_to": "belongsTo",
         "price_paid": "pricePaid",
         "is_variant": "isVariant",
         "variant_description": "variantDescription",
@@ -907,6 +1006,7 @@ export const ListCollectionData$inboundSchema: z.ZodMiniType<
         "cover_scan_uploaded_at": "coverScanUploadedAt",
         "created_at": "createdAt",
         "updated_at": "updatedAt",
+        "custom_fields": "customFields",
       });
     }),
   )

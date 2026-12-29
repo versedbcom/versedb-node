@@ -12,6 +12,22 @@ import * as types from "../../types/primitives.js";
 import { smartUnion } from "../../types/smart-union.js";
 import { SDKValidationError } from "../errors/sdk-validation-error.js";
 
+/**
+ * The value, or null to clear it. A choice takes its ID, or its name whatever the capitals, as text; an archived choice is taken only where the copy holds it.
+ */
+export type AddIssueToCollectionValueRequest = string | number | boolean;
+
+export type AddIssueToCollectionCustomFieldRequest = {
+  /**
+   * The field's ID, from `GET /user/collection-fields`.
+   */
+  id: number;
+  /**
+   * The value, or null to clear it. A choice takes its ID, or its name whatever the capitals, as text; an archived choice is taken only where the copy holds it.
+   */
+  value: string | number | boolean | null;
+};
+
 export type AddIssueToCollectionRequestBody = {
   /**
    * The catalog variant the copy is of. Must be a live variant of the issue. A copy with a `variant_id` is always saved with `is_variant: true`, whatever `is_variant` the request sends. On an update, leave it out to keep the copy on its variant; `null` unlinks the copy, which then keeps `is_variant` only if it has a `variant_description` or a `variant_type` other than `standard`, unless the same request sends `is_variant`.
@@ -22,7 +38,7 @@ export type AddIssueToCollectionRequestBody = {
    */
   condition?: string | null | undefined;
   /**
-   * User notes about this copy. Must not be greater than 1000 characters.
+   * User notes about this copy. Must not be greater than 5000 characters.
    */
   notes?: string | null | undefined;
   /**
@@ -54,7 +70,7 @@ export type AddIssueToCollectionRequestBody = {
    */
   personalRating?: number | null | undefined;
   /**
-   * The collector's own labels for this copy. Private to the account — one user's tags are never visible to another. Must not be greater than 100 characters.
+   * The collector's own labels for this copy. Private to the account — one user's tags are never visible to another. At most 20 tags, each at most 100 characters.
    */
   tags?: Array<string> | undefined;
   /**
@@ -73,6 +89,10 @@ export type AddIssueToCollectionRequestBody = {
    * Where the comic is stored. Must not be greater than 255 characters.
    */
   storageLocation?: string | null | undefined;
+  /**
+   * Whose book this copy is, such as someone in your household. A name you type; it links to no account and only you see it. Must not be greater than 255 characters.
+   */
+  belongsTo?: string | null | undefined;
   /**
    * Whether the comic is signed.
    */
@@ -102,7 +122,7 @@ export type AddIssueToCollectionRequestBody = {
    */
   gradeScore?: string | null | undefined;
   /**
-   * Grading company (CGC, CBCS, PGX, other, self_graded). One of: `CGC`, `CBCS`, `PGX`, `other`, `self_graded`.
+   * Grading company (CGC, CBCS, PSA, PGX, other, self_graded). One of: `CGC`, `CBCS`, `PSA`, `PGX`, `other`, `self_graded`.
    */
   gradingCompany?: string | null | undefined;
   /**
@@ -110,7 +130,7 @@ export type AddIssueToCollectionRequestBody = {
    */
   gradingNumber?: string | null | undefined;
   /**
-   * Slab label tier (e.g. universal, signature_series, restored, qualified). One of: `universal`, `signature_series`, `qualified`, `restored`, `cgcxjsa`, `standard`, `verified_signature`, `signed`, `conserved`.
+   * Slab label tier (e.g. universal, signature_series, restored, qualified). One of: `universal`, `signature_series`, `qualified`, `restored`, `cgcxjsa`, `standard`, `verified_signature`, `signed`, `conserved`, `pedigree`.
    */
   labelType?: string | null | undefined;
   /**
@@ -153,6 +173,10 @@ export type AddIssueToCollectionRequestBody = {
    * Whether the item is available for trade.
    */
   forTrade?: boolean | undefined;
+  /**
+   * Values for the user's own custom fields, read from the body alone. Unlike `tags`, these merge: a field left out keeps its value, and `null` or blank text clears it. Any other key in an entry is ignored. Setting a value needs PRO; clearing one, or sending back the value the copy holds, does not. A refused entry is a 422 on `custom_fields.N.id` (not one of the user's fields, or listed twice) or `custom_fields.N.value` (no `value`, or one that does not fit the field's type), N being its place in the list from 0.
+   */
+  customFields?: Array<AddIssueToCollectionCustomFieldRequest> | undefined;
 };
 
 export type AddIssueToCollectionRequest = {
@@ -305,6 +329,28 @@ export type AddIssueToCollectionCollectable = {
   series?: AddIssueToCollectionSeries | null | undefined;
 };
 
+/**
+ * A number for `number`, true or false for `boolean`, YYYY-MM-DD for `date`, the choice's name for `choice`, else text. Always text, a number or a boolean, whatever type is added.
+ */
+export type AddIssueToCollectionValueResponse = string | number | boolean;
+
+export type AddIssueToCollectionCustomFieldResponse = {
+  id: number;
+  name: string;
+  /**
+   * `text`, `long_text`, `number`, `date`, `boolean` or `choice`. More may be added: skip a field whose type you don't know.
+   */
+  type: string;
+  /**
+   * A number for `number`, true or false for `boolean`, YYYY-MM-DD for `date`, the choice's name for `choice`, else text. Always text, a number or a boolean, whatever type is added.
+   */
+  value: string | number | boolean;
+  /**
+   * The ID of the choice, which outlasts a rename; null for every other type.
+   */
+  choiceId: string | null;
+};
+
 export type AddIssueToCollectionData = {
   id: number;
   userId: number;
@@ -336,6 +382,10 @@ export type AddIssueToCollectionData = {
    * Left out for a `read:showcase` token.
    */
   storageLocation?: string | null | undefined;
+  /**
+   * Left out for a `read:showcase` token.
+   */
+  belongsTo?: string | null | undefined;
   /**
    * Left out for a `read:showcase` token.
    */
@@ -430,6 +480,10 @@ export type AddIssueToCollectionData = {
    * The issue.
    */
   collectable: AddIssueToCollectionCollectable | null;
+  /**
+   * The user's own custom fields that hold a value on this copy, in the user's order; empty when none does. Left out for a token without `read:user`. Renaming a field or a choice does not change the copy's `updated_at`: `GET /user/collection-fields` has the current names, and the IDs never change.
+   */
+  customFields?: Array<AddIssueToCollectionCustomFieldResponse> | undefined;
 };
 
 export type FollowUp = {
@@ -457,6 +511,59 @@ export type AddIssueToCollectionResponse = {
 };
 
 /** @internal */
+export type AddIssueToCollectionValueRequest$Outbound =
+  | string
+  | number
+  | boolean;
+
+/** @internal */
+export const AddIssueToCollectionValueRequest$outboundSchema: z.ZodMiniType<
+  AddIssueToCollectionValueRequest$Outbound,
+  AddIssueToCollectionValueRequest
+> = /* @__PURE__ */ lazySchema$(() =>
+  smartUnion([z.string(), z.number(), z.boolean()])
+);
+
+export function addIssueToCollectionValueRequestToJSON(
+  addIssueToCollectionValueRequest: AddIssueToCollectionValueRequest,
+): string {
+  return JSON.stringify(
+    AddIssueToCollectionValueRequest$outboundSchema.parse(
+      addIssueToCollectionValueRequest,
+    ),
+  );
+}
+
+/** @internal */
+export type AddIssueToCollectionCustomFieldRequest$Outbound = {
+  id: number;
+  value: string | number | boolean | null;
+};
+
+/** @internal */
+export const AddIssueToCollectionCustomFieldRequest$outboundSchema:
+  z.ZodMiniType<
+    AddIssueToCollectionCustomFieldRequest$Outbound,
+    AddIssueToCollectionCustomFieldRequest
+  > = /* @__PURE__ */ lazySchema$(() =>
+    z.object({
+      id: z.int(),
+      value: z.nullable(smartUnion([z.string(), z.number(), z.boolean()])),
+    })
+  );
+
+export function addIssueToCollectionCustomFieldRequestToJSON(
+  addIssueToCollectionCustomFieldRequest:
+    AddIssueToCollectionCustomFieldRequest,
+): string {
+  return JSON.stringify(
+    AddIssueToCollectionCustomFieldRequest$outboundSchema.parse(
+      addIssueToCollectionCustomFieldRequest,
+    ),
+  );
+}
+
+/** @internal */
 export type AddIssueToCollectionRequestBody$Outbound = {
   variant_id?: number | null | undefined;
   condition?: string | null | undefined;
@@ -473,6 +580,7 @@ export type AddIssueToCollectionRequestBody$Outbound = {
   acquisition_method?: string | null | undefined;
   purchased_at?: string | null | undefined;
   storage_location?: string | null | undefined;
+  belongs_to?: string | null | undefined;
   is_signed?: boolean | undefined;
   signed_by?: string | null | undefined;
   is_variant?: boolean | undefined;
@@ -493,6 +601,9 @@ export type AddIssueToCollectionRequestBody$Outbound = {
   sold_at?: string | null | undefined;
   price_sold?: number | null | undefined;
   for_trade?: boolean | undefined;
+  custom_fields?:
+    | Array<AddIssueToCollectionCustomFieldRequest$Outbound>
+    | undefined;
 };
 
 /** @internal */
@@ -517,6 +628,7 @@ export const AddIssueToCollectionRequestBody$outboundSchema: z.ZodMiniType<
       acquisitionMethod: z.optional(z.nullable(z.string())),
       purchasedAt: z.optional(z.nullable(z.string())),
       storageLocation: z.optional(z.nullable(z.string())),
+      belongsTo: z.optional(z.nullable(z.string())),
       isSigned: z.optional(z.boolean()),
       signedBy: z.optional(z.nullable(z.string())),
       isVariant: z.optional(z.boolean()),
@@ -537,6 +649,11 @@ export const AddIssueToCollectionRequestBody$outboundSchema: z.ZodMiniType<
       soldAt: z.optional(z.nullable(z.string())),
       priceSold: z.optional(z.nullable(z.number())),
       forTrade: z.optional(z.boolean()),
+      customFields: z.optional(
+        z.array(z.lazy(() =>
+          AddIssueToCollectionCustomFieldRequest$outboundSchema
+        )),
+      ),
     }),
     z.transform((v) => {
       return remap$(v, {
@@ -551,6 +668,7 @@ export const AddIssueToCollectionRequestBody$outboundSchema: z.ZodMiniType<
         acquisitionMethod: "acquisition_method",
         purchasedAt: "purchased_at",
         storageLocation: "storage_location",
+        belongsTo: "belongs_to",
         isSigned: "is_signed",
         signedBy: "signed_by",
         isVariant: "is_variant",
@@ -569,6 +687,7 @@ export const AddIssueToCollectionRequestBody$outboundSchema: z.ZodMiniType<
         soldAt: "sold_at",
         priceSold: "price_sold",
         forTrade: "for_trade",
+        customFields: "custom_fields",
       });
     }),
   )
@@ -965,6 +1084,60 @@ export function addIssueToCollectionCollectableFromJSON(
 }
 
 /** @internal */
+export const AddIssueToCollectionValueResponse$inboundSchema: z.ZodMiniType<
+  AddIssueToCollectionValueResponse,
+  unknown
+> = /* @__PURE__ */ lazySchema$(() =>
+  smartUnion([types.string(), types.number(), types.boolean()])
+);
+
+export function addIssueToCollectionValueResponseFromJSON(
+  jsonString: string,
+): SafeParseResult<AddIssueToCollectionValueResponse, SDKValidationError> {
+  return safeParse(
+    jsonString,
+    (x) => AddIssueToCollectionValueResponse$inboundSchema.parse(JSON.parse(x)),
+    `Failed to parse 'AddIssueToCollectionValueResponse' from JSON`,
+  );
+}
+
+/** @internal */
+export const AddIssueToCollectionCustomFieldResponse$inboundSchema:
+  z.ZodMiniType<AddIssueToCollectionCustomFieldResponse, unknown> =
+    /* @__PURE__ */ lazySchema$(() =>
+      z.pipe(
+        z.object({
+          id: types.number(),
+          name: types.string(),
+          type: types.string(),
+          value: smartUnion([types.string(), types.number(), types.boolean()]),
+          choice_id: types.nullable(types.string()),
+        }),
+        z.transform((v) => {
+          return remap$(v, {
+            "choice_id": "choiceId",
+          });
+        }),
+      )
+    );
+
+export function addIssueToCollectionCustomFieldResponseFromJSON(
+  jsonString: string,
+): SafeParseResult<
+  AddIssueToCollectionCustomFieldResponse,
+  SDKValidationError
+> {
+  return safeParse(
+    jsonString,
+    (x) =>
+      AddIssueToCollectionCustomFieldResponse$inboundSchema.parse(
+        JSON.parse(x),
+      ),
+    `Failed to parse 'AddIssueToCollectionCustomFieldResponse' from JSON`,
+  );
+}
+
+/** @internal */
 export const AddIssueToCollectionData$inboundSchema: z.ZodMiniType<
   AddIssueToCollectionData,
   unknown
@@ -985,6 +1158,7 @@ export const AddIssueToCollectionData$inboundSchema: z.ZodMiniType<
       notes: z.optional(z.nullable(types.string())),
       format: types.nullable(types.string()),
       storage_location: z.optional(z.nullable(types.string())),
+      belongs_to: z.optional(z.nullable(types.string())),
       price_paid: z.optional(z.nullable(types.string())),
       is_variant: types.nullable(types.boolean()),
       variant_description: types.nullable(types.string()),
@@ -1035,6 +1209,11 @@ export const AddIssueToCollectionData$inboundSchema: z.ZodMiniType<
       collectable: types.nullable(
         z.lazy(() => AddIssueToCollectionCollectable$inboundSchema),
       ),
+      custom_fields: types.optional(
+        z.array(z.lazy(() =>
+          AddIssueToCollectionCustomFieldResponse$inboundSchema
+        )),
+      ),
     }),
     z.transform((v) => {
       return remap$(v, {
@@ -1045,6 +1224,7 @@ export const AddIssueToCollectionData$inboundSchema: z.ZodMiniType<
         "cover_kind": "coverKind",
         "purchased_at": "purchasedAt",
         "storage_location": "storageLocation",
+        "belongs_to": "belongsTo",
         "price_paid": "pricePaid",
         "is_variant": "isVariant",
         "variant_description": "variantDescription",
@@ -1080,6 +1260,7 @@ export const AddIssueToCollectionData$inboundSchema: z.ZodMiniType<
         "cover_scan_uploaded_at": "coverScanUploadedAt",
         "created_at": "createdAt",
         "updated_at": "updatedAt",
+        "custom_fields": "customFields",
       });
     }),
   )

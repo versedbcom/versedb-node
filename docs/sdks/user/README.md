@@ -20,6 +20,7 @@ All endpoints in this group require authentication with a Bearer API token.
 * [listPullList](#listpulllist) - List pull list.
 * [getPullListIssueCovers](#getpulllistissuecovers) - Get the covers of a pull list issue.
 * [setPullListIssueCovers](#setpulllistissuecovers) - Set the covers of a pull list issue.
+* [listCollectionFields](#listcollectionfields) - List custom fields.
 * [markAsRead](#markasread) - Mark as read.
 * [markAsUnread](#markasunread) - Mark as unread.
 * [editReadingDate](#editreadingdate) - Edit reading date.
@@ -527,8 +528,8 @@ Returns the issues in the user's collection, newest added first, each with its i
 Needs `read:user` or `read:showcase`. A `read:showcase` token gets each copy without
 `price_paid`, `estimated_value`, `value_last_updated`, `price_sold`, `sold_at`,
 `purchased_at`, `purchase_source`, `purchase_store`, `acquisition_method`,
-`comic_shop_id`, `comic_shop`, `notes`, `grader_notes`, `storage_location`,
-`custom_label`, `bagged_at`, `personal_rating`, `tags` or `loan`, and the `estimated_value`
+`comic_shop_id`, `comic_shop`, `notes`, `grader_notes`, `storage_location`, `belongs_to`,
+`custom_label`, `bagged_at`, `personal_rating`, `tags`, `loan` or `custom_fields`, and the `estimated_value`
 and `price_paid` sorts fall back to `date_added`.
 
 ### Example Usage
@@ -557,6 +558,8 @@ async function run() {
     readStatus: "unread",
     publisherId: 1,
     seriesId: 123,
+    keyIssues: "yes",
+    keyKinds: "first,death",
     gradeMin: 9,
     gradeMax: 9.8,
     sortBy: "title",
@@ -600,6 +603,8 @@ async function run() {
     readStatus: "unread",
     publisherId: 1,
     seriesId: 123,
+    keyIssues: "yes",
+    keyKinds: "first,death",
     gradeMin: 9,
     gradeMax: 9.8,
     sortBy: "title",
@@ -975,6 +980,79 @@ run();
 | errors.SetPullListIssueCoversUnprocessableEntityError | 422                                                   | application/json                                      |
 | errors.TooManyRequestsError                           | 429                                                   | application/json                                      |
 | errors.VerseDbDefaultError                            | 4XX, 5XX                                              | \*/\*                                                 |
+
+## listCollectionFields
+
+Returns the user's own custom fields for the copies in their collection, in the user's order. This list is the authority for the names: renaming a field or a choice does not change a copy's `updated_at`. Fields are made and changed on versedb.com and in the app, not here.
+
+Needs `read:user`.
+
+### Example Usage
+
+<!-- UsageSnippet language="typescript" operationID="listCollectionFields" method="get" path="/api/v1/user/collection-fields" -->
+```typescript
+import { VerseDB } from "@versedbcom/sdk";
+
+const verseDB = new VerseDB({
+  token: "<YOUR_BEARER_TOKEN_HERE>",
+});
+
+async function run() {
+  const result = await verseDB.user.listCollectionFields();
+
+  console.log(result);
+}
+
+run();
+```
+
+### Standalone function
+
+The standalone function version of this method:
+
+```typescript
+import { VerseDBCore } from "@versedbcom/sdk/core.js";
+import { userListCollectionFields } from "@versedbcom/sdk/funcs/user-list-collection-fields.js";
+
+// Use `VerseDBCore` for best tree-shaking performance.
+// You can create one instance of it to use across an application.
+const verseDB = new VerseDBCore({
+  token: "<YOUR_BEARER_TOKEN_HERE>",
+});
+
+async function run() {
+  const res = await userListCollectionFields(verseDB);
+  if (res.ok) {
+    const { value: result } = res;
+    console.log(result);
+  } else {
+    console.log("userListCollectionFields failed:", res.error);
+  }
+}
+
+run();
+```
+
+### Parameters
+
+| Parameter                                                                                                                                                                      | Type                                                                                                                                                                           | Required                                                                                                                                                                       | Description                                                                                                                                                                    |
+| ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| `options`                                                                                                                                                                      | RequestOptions                                                                                                                                                                 | :heavy_minus_sign:                                                                                                                                                             | Used to set various options for making HTTP requests.                                                                                                                          |
+| `options.fetchOptions`                                                                                                                                                         | [RequestInit](https://developer.mozilla.org/en-US/docs/Web/API/Request/Request#options)                                                                                        | :heavy_minus_sign:                                                                                                                                                             | Options that are passed to the underlying HTTP request. This can be used to inject extra headers for examples. All `Request` options, except `method` and `body`, are allowed. |
+| `options.retries`                                                                                                                                                              | [RetryConfig](../../lib/utils/retryconfig.md)                                                                                                                                  | :heavy_minus_sign:                                                                                                                                                             | Enables retrying HTTP requests under certain failure conditions.                                                                                                               |
+
+### Response
+
+**Promise\<[operations.ListCollectionFieldsResponse](../../models/operations/list-collection-fields-response.md)\>**
+
+### Errors
+
+| Error Type                                | Status Code                               | Content Type                              |
+| ----------------------------------------- | ----------------------------------------- | ----------------------------------------- |
+| errors.UnauthorizedErrorError             | 401                                       | application/json                          |
+| errors.ListCollectionFieldsForbiddenError | 403                                       | application/json                          |
+| errors.TooManyRequestsError               | 429                                       | application/json                          |
+| errors.VerseDbDefaultError                | 4XX, 5XX                                  | \*/\*                                     |
 
 ## markAsRead
 
@@ -1693,6 +1771,7 @@ async function run() {
       acquisitionMethod: "purchase",
       purchasedAt: "2024-06-15",
       storageLocation: "Long box #3",
+      belongsTo: "Alex",
       isSigned: false,
       signedBy: "Stan Lee",
       isVariant: false,
@@ -1713,6 +1792,12 @@ async function run() {
       soldAt: "2026-08-14",
       priceSold: 40,
       forTrade: false,
+      customFields: [
+        {
+          id: 12,
+          value: "Sent",
+        },
+      ],
     },
   });
 
@@ -1758,6 +1843,7 @@ async function run() {
       acquisitionMethod: "purchase",
       purchasedAt: "2024-06-15",
       storageLocation: "Long box #3",
+      belongsTo: "Alex",
       isSigned: false,
       signedBy: "Stan Lee",
       isVariant: false,
@@ -1778,6 +1864,12 @@ async function run() {
       soldAt: "2026-08-14",
       priceSold: 40,
       forTrade: false,
+      customFields: [
+        {
+          id: 12,
+          value: "Sent",
+        },
+      ],
     },
   });
   if (res.ok) {
@@ -1939,6 +2031,7 @@ async function run() {
       acquisitionMethod: "purchase",
       purchasedAt: "2024-06-15",
       storageLocation: "Long box #3",
+      belongsTo: "Alex",
       isSigned: false,
       signedBy: "Stan Lee",
       isVariant: true,
@@ -1962,6 +2055,12 @@ async function run() {
       isRead: true,
       readAt: "2024-06-15",
       readUndated: true,
+      customFields: [
+        {
+          id: 12,
+          value: "Sent",
+        },
+      ],
     },
   });
 
@@ -2008,6 +2107,7 @@ async function run() {
       acquisitionMethod: "purchase",
       purchasedAt: "2024-06-15",
       storageLocation: "Long box #3",
+      belongsTo: "Alex",
       isSigned: false,
       signedBy: "Stan Lee",
       isVariant: true,
@@ -2031,6 +2131,12 @@ async function run() {
       isRead: true,
       readAt: "2024-06-15",
       readUndated: true,
+      customFields: [
+        {
+          id: 12,
+          value: "Sent",
+        },
+      ],
     },
   });
   if (res.ok) {

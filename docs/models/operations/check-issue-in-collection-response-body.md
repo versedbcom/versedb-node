@@ -36,6 +36,7 @@ let value: CheckIssueInCollectionResponseBody = {
     notes: "First print",
     format: "single",
     storageLocation: "Long box 3",
+    belongsTo: "Alex",
     pricePaid: "3.99",
     isVariant: false,
     variantDescription: "Cover B",
@@ -127,6 +128,15 @@ let value: CheckIssueInCollectionResponseBody = {
         publisherName: "Marvel",
       },
     },
+    customFields: [
+      {
+        id: 12,
+        name: "Submission Status",
+        type: "choice",
+        value: "Sent",
+        choiceId: "c_8f3k2m1q",
+      },
+    ],
   },
 };
 ```

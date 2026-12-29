@@ -30,6 +30,7 @@ let value: AddIssueToCollectionResponse = {
       notes: "First print",
       format: "single",
       storageLocation: "Long box 3",
+      belongsTo: "Alex",
       pricePaid: "3.99",
       isVariant: true,
       variantDescription: "Cover B",
@@ -129,6 +130,15 @@ let value: AddIssueToCollectionResponse = {
           publisherName: "Marvel",
         },
       },
+      customFields: [
+        {
+          id: 12,
+          name: "Submission Status",
+          type: "choice",
+          value: "Sent",
+          choiceId: "c_8f3k2m1q",
+        },
+      ],
     },
     wasOnWishlist: true,
     followUp: {

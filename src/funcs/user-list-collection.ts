@@ -36,8 +36,8 @@ import { Result } from "../types/fp.js";
  * Needs `read:user` or `read:showcase`. A `read:showcase` token gets each copy without
  * `price_paid`, `estimated_value`, `value_last_updated`, `price_sold`, `sold_at`,
  * `purchased_at`, `purchase_source`, `purchase_store`, `acquisition_method`,
- * `comic_shop_id`, `comic_shop`, `notes`, `grader_notes`, `storage_location`,
- * `custom_label`, `bagged_at`, `personal_rating`, `tags` or `loan`, and the `estimated_value`
+ * `comic_shop_id`, `comic_shop`, `notes`, `grader_notes`, `storage_location`, `belongs_to`,
+ * `custom_label`, `bagged_at`, `personal_rating`, `tags`, `loan` or `custom_fields`, and the `estimated_value`
  * and `price_paid` sorts fall back to `date_added`.
  */
 export function userListCollection(
@@ -117,6 +117,8 @@ async function $do(
     "grade_min": payload?.grade_min,
     "graded": payload?.graded,
     "is_signed": payload?.is_signed,
+    "key_issues": payload?.key_issues,
+    "key_kinds": payload?.key_kinds,
     "languages": payload?.languages,
     "page": payload?.page,
     "per_page": payload?.per_page,

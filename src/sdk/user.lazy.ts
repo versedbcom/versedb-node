@@ -209,6 +209,24 @@ const userSetPullListIssueCovers =
       ),
     )) as typeof import("../funcs/user-set-pull-list-issue-covers.js").userSetPullListIssueCovers;
 
+let userListCollectionFields$module:
+  | Promise<typeof import("../funcs/user-list-collection-fields.js")>
+  | undefined;
+const userListCollectionFields =
+  ((
+    ...args: Parameters<
+      typeof import("../funcs/user-list-collection-fields.js").userListCollectionFields
+    >
+  ) =>
+    new APIPromise(
+      (userListCollectionFields$module ??= import(
+        "../funcs/user-list-collection-fields.js"
+      ).catch((error: unknown) => {
+        userListCollectionFields$module = undefined;
+        throw error;
+      })).then((module) => module.userListCollectionFields(...args).$inspect()),
+    )) as typeof import("../funcs/user-list-collection-fields.js").userListCollectionFields;
+
 let userMarkAsRead$module:
   | Promise<typeof import("../funcs/user-mark-as-read.js")>
   | undefined;
@@ -604,8 +622,8 @@ export class User extends ClientSDK {
    * Needs `read:user` or `read:showcase`. A `read:showcase` token gets each copy without
    * `price_paid`, `estimated_value`, `value_last_updated`, `price_sold`, `sold_at`,
    * `purchased_at`, `purchase_source`, `purchase_store`, `acquisition_method`,
-   * `comic_shop_id`, `comic_shop`, `notes`, `grader_notes`, `storage_location`,
-   * `custom_label`, `bagged_at`, `personal_rating`, `tags` or `loan`, and the `estimated_value`
+   * `comic_shop_id`, `comic_shop`, `notes`, `grader_notes`, `storage_location`, `belongs_to`,
+   * `custom_label`, `bagged_at`, `personal_rating`, `tags`, `loan` or `custom_fields`, and the `estimated_value`
    * and `price_paid` sorts fall back to `date_added`.
    */
   async listCollection(
@@ -692,6 +710,23 @@ export class User extends ClientSDK {
     return unwrapAsync(userSetPullListIssueCovers(
       this,
       request,
+      options,
+    ));
+  }
+
+  /**
+   * List custom fields.
+   *
+   * @remarks
+   * Returns the user's own custom fields for the copies in their collection, in the user's order. This list is the authority for the names: renaming a field or a choice does not change a copy's `updated_at`. Fields are made and changed on versedb.com and in the app, not here.
+   *
+   * Needs `read:user`.
+   */
+  async listCollectionFields(
+    options?: RequestOptions,
+  ): Promise<operations.ListCollectionFieldsResponse> {
+    return unwrapAsync(userListCollectionFields(
+      this,
       options,
     ));
   }

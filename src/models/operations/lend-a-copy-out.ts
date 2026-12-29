@@ -169,6 +169,28 @@ export type LendACopyOutCollectable = {
   series?: LendACopyOutSeries | null | undefined;
 };
 
+/**
+ * A number for `number`, true or false for `boolean`, YYYY-MM-DD for `date`, the choice's name for `choice`, else text. Always text, a number or a boolean, whatever type is added.
+ */
+export type LendACopyOutValue = string | number | boolean;
+
+export type LendACopyOutCustomField = {
+  id: number;
+  name: string;
+  /**
+   * `text`, `long_text`, `number`, `date`, `boolean` or `choice`. More may be added: skip a field whose type you don't know.
+   */
+  type: string;
+  /**
+   * A number for `number`, true or false for `boolean`, YYYY-MM-DD for `date`, the choice's name for `choice`, else text. Always text, a number or a boolean, whatever type is added.
+   */
+  value: string | number | boolean;
+  /**
+   * The ID of the choice, which outlasts a rename; null for every other type.
+   */
+  choiceId: string | null;
+};
+
 export type LendACopyOutData = {
   id: number;
   userId: number;
@@ -200,6 +222,10 @@ export type LendACopyOutData = {
    * Left out for a `read:showcase` token.
    */
   storageLocation?: string | null | undefined;
+  /**
+   * Left out for a `read:showcase` token.
+   */
+  belongsTo?: string | null | undefined;
   /**
    * Left out for a `read:showcase` token.
    */
@@ -294,6 +320,10 @@ export type LendACopyOutData = {
    * The issue.
    */
   collectable: LendACopyOutCollectable | null;
+  /**
+   * The user's own custom fields that hold a value on this copy, in the user's order; empty when none does. Left out for a token without `read:user`. Renaming a field or a choice does not change the copy's `updated_at`: `GET /user/collection-fields` has the current names, and the IDs never change.
+   */
+  customFields?: Array<LendACopyOutCustomField> | undefined;
 };
 
 /**
@@ -713,6 +743,55 @@ export function lendACopyOutCollectableFromJSON(
 }
 
 /** @internal */
+export const LendACopyOutValue$inboundSchema: z.ZodMiniType<
+  LendACopyOutValue,
+  unknown
+> = /* @__PURE__ */ lazySchema$(() =>
+  smartUnion([types.string(), types.number(), types.boolean()])
+);
+
+export function lendACopyOutValueFromJSON(
+  jsonString: string,
+): SafeParseResult<LendACopyOutValue, SDKValidationError> {
+  return safeParse(
+    jsonString,
+    (x) => LendACopyOutValue$inboundSchema.parse(JSON.parse(x)),
+    `Failed to parse 'LendACopyOutValue' from JSON`,
+  );
+}
+
+/** @internal */
+export const LendACopyOutCustomField$inboundSchema: z.ZodMiniType<
+  LendACopyOutCustomField,
+  unknown
+> = /* @__PURE__ */ lazySchema$(() =>
+  z.pipe(
+    z.object({
+      id: types.number(),
+      name: types.string(),
+      type: types.string(),
+      value: smartUnion([types.string(), types.number(), types.boolean()]),
+      choice_id: types.nullable(types.string()),
+    }),
+    z.transform((v) => {
+      return remap$(v, {
+        "choice_id": "choiceId",
+      });
+    }),
+  )
+);
+
+export function lendACopyOutCustomFieldFromJSON(
+  jsonString: string,
+): SafeParseResult<LendACopyOutCustomField, SDKValidationError> {
+  return safeParse(
+    jsonString,
+    (x) => LendACopyOutCustomField$inboundSchema.parse(JSON.parse(x)),
+    `Failed to parse 'LendACopyOutCustomField' from JSON`,
+  );
+}
+
+/** @internal */
 export const LendACopyOutData$inboundSchema: z.ZodMiniType<
   LendACopyOutData,
   unknown
@@ -731,6 +810,7 @@ export const LendACopyOutData$inboundSchema: z.ZodMiniType<
       notes: z.optional(z.nullable(types.string())),
       format: types.nullable(types.string()),
       storage_location: z.optional(z.nullable(types.string())),
+      belongs_to: z.optional(z.nullable(types.string())),
       price_paid: z.optional(z.nullable(types.string())),
       is_variant: types.nullable(types.boolean()),
       variant_description: types.nullable(types.string()),
@@ -781,6 +861,9 @@ export const LendACopyOutData$inboundSchema: z.ZodMiniType<
       collectable: types.nullable(
         z.lazy(() => LendACopyOutCollectable$inboundSchema),
       ),
+      custom_fields: types.optional(
+        z.array(z.lazy(() => LendACopyOutCustomField$inboundSchema)),
+      ),
     }),
     z.transform((v) => {
       return remap$(v, {
@@ -791,6 +874,7 @@ export const LendACopyOutData$inboundSchema: z.ZodMiniType<
         "cover_kind": "coverKind",
         "purchased_at": "purchasedAt",
         "storage_location": "storageLocation",
+        "belongs_to": "belongsTo",
         "price_paid": "pricePaid",
         "is_variant": "isVariant",
         "variant_description": "variantDescription",
@@ -826,6 +910,7 @@ export const LendACopyOutData$inboundSchema: z.ZodMiniType<
         "cover_scan_uploaded_at": "coverScanUploadedAt",
         "created_at": "createdAt",
         "updated_at": "updatedAt",
+        "custom_fields": "customFields",
       });
     }),
   )

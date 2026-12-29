@@ -30,6 +30,7 @@ let value: UpdateCollectionItemResponseBody = {
     notes: "First print",
     format: "single",
     storageLocation: "Long box 3",
+    belongsTo: "Alex",
     pricePaid: "3.99",
     isVariant: false,
     variantDescription: "Cover B",
@@ -85,6 +86,15 @@ let value: UpdateCollectionItemResponseBody = {
     createdAt: "2024-01-15T10:30:00.000000Z",
     updatedAt: "2024-01-15T10:30:00.000000Z",
     collectable: null,
+    customFields: [
+      {
+        id: 12,
+        name: "Submission Status",
+        type: "choice",
+        value: "Sent",
+        choiceId: "c_8f3k2m1q",
+      },
+    ],
   },
 };
 ```
