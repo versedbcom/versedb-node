@@ -5,6 +5,8 @@
 import * as z from "zod/v4-mini";
 import { remap as remap$ } from "../../lib/primitives.js";
 import { lazySchema as lazySchema$, safeParse } from "../../lib/schemas.js";
+import * as openEnums from "../../types/enums.js";
+import { OpenEnum } from "../../types/enums.js";
 import { Result as SafeParseResult } from "../../types/fp.js";
 import * as types from "../../types/primitives.js";
 import { SDKValidationError } from "../errors/sdk-validation-error.js";
@@ -75,7 +77,18 @@ export type GetSeriesDetailsForeignEdition = {
   language: string | null;
 };
 
+export const GetSeriesDetailsTargetType = {
+  Issue: "Issue",
+  IssueVariant: "IssueVariant",
+} as const;
+export type GetSeriesDetailsTargetType = OpenEnum<
+  typeof GetSeriesDetailsTargetType
+>;
+
 export type GetSeriesDetailsAvailability = {
+  targetType?: GetSeriesDetailsTargetType | undefined;
+  targetId?: string | undefined;
+  editionLabel?: string | undefined;
   id: number | null;
   provider: string;
   providerLabel: string;
@@ -539,12 +552,23 @@ export function getSeriesDetailsForeignEditionFromJSON(
 }
 
 /** @internal */
+export const GetSeriesDetailsTargetType$inboundSchema: z.ZodMiniType<
+  GetSeriesDetailsTargetType,
+  unknown
+> = /* @__PURE__ */ lazySchema$(() =>
+  openEnums.inboundSchema(GetSeriesDetailsTargetType)
+);
+
+/** @internal */
 export const GetSeriesDetailsAvailability$inboundSchema: z.ZodMiniType<
   GetSeriesDetailsAvailability,
   unknown
 > = /* @__PURE__ */ lazySchema$(() =>
   z.pipe(
     z.object({
+      target_type: types.optional(GetSeriesDetailsTargetType$inboundSchema),
+      target_id: types.optional(types.string()),
+      edition_label: types.optional(types.string()),
       id: types.nullable(types.number()),
       provider: types.string(),
       provider_label: types.string(),
@@ -565,6 +589,9 @@ export const GetSeriesDetailsAvailability$inboundSchema: z.ZodMiniType<
     }),
     z.transform((v) => {
       return remap$(v, {
+        "target_type": "targetType",
+        "target_id": "targetId",
+        "edition_label": "editionLabel",
         "provider_label": "providerLabel",
         "store_name": "storeName",
         "custom_name": "customName",

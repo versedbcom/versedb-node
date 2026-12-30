@@ -2,7 +2,7 @@
 
 {
   "name": "@versedbcom/sdk",
-  "version": "3.0.44",
+  "version": "3.0.45",
   "exports": {
     ".": "./src/index.ts",
     "./node": "./src/node.ts",
