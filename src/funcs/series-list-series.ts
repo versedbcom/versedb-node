@@ -106,6 +106,7 @@ async function $do(
     "format": payload?.format,
     "genre_ids": payload?.genre_ids,
     "hide_unreleased": payload?.hide_unreleased,
+    "is_webtoon": payload?.is_webtoon,
     "languages": payload?.languages,
     "limit": payload?.limit,
     "medium": payload?.medium,

@@ -250,6 +250,10 @@ export type GetSeriesDetailsData = {
   images: GetSeriesDetailsImages | null;
   publisherDescription: string | null;
   medium: string | null;
+  /**
+   * Whether the series was originally published as vertical-scroll episodes, regardless of platform, current digital or print status, or later collections. Its issues are episodes. False on a print edition that collects those episodes: its issues are volumes.
+   */
+  isWebtoon: boolean;
   adaptedFrom: string | null;
   publicationType: string | null;
   format: string | null;
@@ -1031,6 +1035,7 @@ export const GetSeriesDetailsData$inboundSchema: z.ZodMiniType<
       ),
       publisher_description: types.nullable(types.string()),
       medium: types.nullable(types.string()),
+      is_webtoon: types.boolean(),
       adapted_from: types.nullable(types.string()),
       publication_type: types.nullable(types.string()),
       format: types.nullable(types.string()),
@@ -1100,6 +1105,7 @@ export const GetSeriesDetailsData$inboundSchema: z.ZodMiniType<
         "end_year": "endYear",
         "cover_url": "coverUrl",
         "publisher_description": "publisherDescription",
+        "is_webtoon": "isWebtoon",
         "adapted_from": "adaptedFrom",
         "publication_type": "publicationType",
         "original_language": "originalLanguage",

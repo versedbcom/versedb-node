@@ -12,6 +12,6 @@ import { GetASpecificTeamNotFoundError } from "@versedbcom/sdk/models/errors";
 
 ## Fields
 
-| Field                                           | Type                                            | Required                                        | Description                                     | Example                                         |
-| ----------------------------------------------- | ----------------------------------------------- | ----------------------------------------------- | ----------------------------------------------- | ----------------------------------------------- |
-| `message`                                       | *string*                                        | :heavy_check_mark:                              | N/A                                             | No query results for model [App\Models\Team] 78 |
+| Field              | Type               | Required           | Description        | Example            |
+| ------------------ | ------------------ | ------------------ | ------------------ | ------------------ |
+| `message`          | *string*           | :heavy_check_mark: | N/A                | Team 78 not found. |

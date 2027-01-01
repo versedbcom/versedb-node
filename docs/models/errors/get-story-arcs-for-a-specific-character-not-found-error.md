@@ -12,6 +12,6 @@ import { GetStoryArcsForASpecificCharacterNotFoundError } from "@versedbcom/sdk/
 
 ## Fields
 
-| Field                                                 | Type                                                  | Required                                              | Description                                           | Example                                               |
-| ----------------------------------------------------- | ----------------------------------------------------- | ----------------------------------------------------- | ----------------------------------------------------- | ----------------------------------------------------- |
-| `message`                                             | *string*                                              | :heavy_check_mark:                                    | N/A                                                   | No query results for model [App\Models\Character] 456 |
+| Field                    | Type                     | Required                 | Description              | Example                  |
+| ------------------------ | ------------------------ | ------------------------ | ------------------------ | ------------------------ |
+| `message`                | *string*                 | :heavy_check_mark:       | N/A                      | Character 456 not found. |

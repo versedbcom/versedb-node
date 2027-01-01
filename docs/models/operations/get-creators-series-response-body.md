@@ -25,6 +25,7 @@ let value: GetCreatorsSeriesResponseBody = {
         coverLg: "https://...-cover_lg.webp",
       },
       medium: "comic",
+      isWebtoon: false,
       publicationType: "regular_series",
       format: "Standard",
       status: "Ongoing",

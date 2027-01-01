@@ -51,6 +51,10 @@ export type ListSeriesRequest = {
    */
   medium?: string | undefined;
   /**
+   * Return only webtoons, whose issues are episodes (true), or only the series that are not (false).
+   */
+  isWebtoon?: boolean | undefined;
+  /**
    * Filter by publication type (regular_series, limited_series, one_shot, graphic_novel, graphic_novel_series, collected_edition, special).
    */
   publicationType?: string | undefined;
@@ -117,6 +121,10 @@ export type ListSeriesData = {
   coverUrl: string | null;
   images: ListSeriesImages | null;
   medium: string | null;
+  /**
+   * Whether the series was originally published as vertical-scroll episodes, regardless of platform, current digital or print status, or later collections. Its issues are episodes. False on a print edition that collects those episodes: its issues are volumes.
+   */
+  isWebtoon: boolean;
   publicationType: string | null;
   format: string | null;
   status: string | null;
@@ -197,6 +205,7 @@ export type ListSeriesRequest$Outbound = {
   character_ids?: string | undefined;
   languages?: string | undefined;
   medium?: string | undefined;
+  is_webtoon?: boolean | undefined;
   publication_type?: string | undefined;
   format?: string | undefined;
   start_year?: number | undefined;
@@ -226,6 +235,7 @@ export const ListSeriesRequest$outboundSchema: z.ZodMiniType<
       characterIds: z.optional(z.string()),
       languages: z.optional(z.string()),
       medium: z.optional(z.string()),
+      isWebtoon: z.optional(z.boolean()),
       publicationType: z.optional(z.string()),
       format: z.optional(z.string()),
       startYear: z.optional(z.int()),
@@ -245,6 +255,7 @@ export const ListSeriesRequest$outboundSchema: z.ZodMiniType<
         publisherIds: "publisher_ids",
         creatorIds: "creator_ids",
         characterIds: "character_ids",
+        isWebtoon: "is_webtoon",
         publicationType: "publication_type",
         startYear: "start_year",
         endYear: "end_year",
@@ -334,6 +345,7 @@ export const ListSeriesData$inboundSchema: z.ZodMiniType<
       cover_url: types.nullable(types.string()),
       images: types.nullable(z.lazy(() => ListSeriesImages$inboundSchema)),
       medium: types.nullable(types.string()),
+      is_webtoon: types.boolean(),
       publication_type: types.nullable(types.string()),
       format: types.nullable(types.string()),
       status: types.nullable(types.string()),
@@ -363,6 +375,7 @@ export const ListSeriesData$inboundSchema: z.ZodMiniType<
         "start_year": "startYear",
         "end_year": "endYear",
         "cover_url": "coverUrl",
+        "is_webtoon": "isWebtoon",
         "publication_type": "publicationType",
         "original_name": "originalName",
         "original_language": "originalLanguage",

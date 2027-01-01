@@ -12,6 +12,6 @@ import { LendACopyOutNotFoundError } from "@versedbcom/sdk/models/errors";
 
 ## Fields
 
-| Field                                                       | Type                                                        | Required                                                    | Description                                                 | Example                                                     |
-| ----------------------------------------------------------- | ----------------------------------------------------------- | ----------------------------------------------------------- | ----------------------------------------------------------- | ----------------------------------------------------------- |
-| `message`                                                   | *string*                                                    | :heavy_check_mark:                                          | N/A                                                         | No query results for model [App\Models\UserCollection] 1001 |
+| Field                           | Type                            | Required                        | Description                     | Example                         |
+| ------------------------------- | ------------------------------- | ------------------------------- | ------------------------------- | ------------------------------- |
+| `message`                       | *string*                        | :heavy_check_mark:              | N/A                             | Collection item 1001 not found. |

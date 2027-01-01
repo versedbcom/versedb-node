@@ -9,7 +9,7 @@ No live issue has this ID (`message`), or the user holds no such copy of it (`er
 
 ```typescript
 const value: errors.UpdateCollectionItemResponseBodyNotFoundError1 = {
-  message: "No query results for model [App\\Models\\Issue] 5432",
+  message: "Issue 5432 not found.",
 };
 ```
 

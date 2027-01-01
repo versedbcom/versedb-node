@@ -12,6 +12,6 @@ import { GetCreatorDetailsNotFoundError } from "@versedbcom/sdk/models/errors";
 
 ## Fields
 
-| Field                                               | Type                                                | Required                                            | Description                                         | Example                                             |
-| --------------------------------------------------- | --------------------------------------------------- | --------------------------------------------------- | --------------------------------------------------- | --------------------------------------------------- |
-| `message`                                           | *string*                                            | :heavy_check_mark:                                  | N/A                                                 | No query results for model [App\Models\Creator] 789 |
+| Field                  | Type                   | Required               | Description            | Example                |
+| ---------------------- | ---------------------- | ---------------------- | ---------------------- | ---------------------- |
+| `message`              | *string*               | :heavy_check_mark:     | N/A                    | Creator 789 not found. |

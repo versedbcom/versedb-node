@@ -71,6 +71,10 @@ export type LookupByISBNSeries = {
   publicationType: string | null;
   cachedIssuesCount: number | null;
   medium: string;
+  /**
+   * Whether the series was originally published as vertical-scroll episodes, regardless of platform, current digital or print status, or later collections. Its issues are episodes. False on a print edition that collects those episodes: its issues are volumes.
+   */
+  isWebtoon: boolean;
   format: string | null;
   contentRatingLabel: string | null;
   minAge: number | null;
@@ -483,6 +487,7 @@ export const LookupByISBNSeries$inboundSchema: z.ZodMiniType<
       publication_type: types.nullable(types.string()),
       cached_issues_count: types.nullable(types.number()),
       medium: types.string(),
+      is_webtoon: types.boolean(),
       format: types.nullable(types.string()),
       content_rating_label: types.nullable(types.string()),
       min_age: types.nullable(types.number()),
@@ -508,6 +513,7 @@ export const LookupByISBNSeries$inboundSchema: z.ZodMiniType<
         "volume_number": "volumeNumber",
         "publication_type": "publicationType",
         "cached_issues_count": "cachedIssuesCount",
+        "is_webtoon": "isWebtoon",
         "content_rating_label": "contentRatingLabel",
         "min_age": "minAge",
         "is_nsfw": "isNsfw",

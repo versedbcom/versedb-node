@@ -12,6 +12,6 @@ import { GetVariantMarketDataNotFoundError } from "@versedbcom/sdk/models/errors
 
 ## Fields
 
-| Field                                                    | Type                                                     | Required                                                 | Description                                              | Example                                                  |
-| -------------------------------------------------------- | -------------------------------------------------------- | -------------------------------------------------------- | -------------------------------------------------------- | -------------------------------------------------------- |
-| `message`                                                | *string*                                                 | :heavy_check_mark:                                       | N/A                                                      | No query results for model [App\Models\IssueVariant] 991 |
+| Field                        | Type                         | Required                     | Description                  | Example                      |
+| ---------------------------- | ---------------------------- | ---------------------------- | ---------------------------- | ---------------------------- |
+| `message`                    | *string*                     | :heavy_check_mark:           | N/A                          | Issue variant 991 not found. |

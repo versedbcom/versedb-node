@@ -72,6 +72,7 @@ let value: LookupByDistributorCodeResponse = {
         publicationType: "regular_series",
         cachedIssuesCount: 93,
         medium: "comic",
+        isWebtoon: false,
         format: "Standard",
         contentRatingLabel: "Teen",
         minAge: 13,

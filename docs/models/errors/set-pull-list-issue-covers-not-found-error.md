@@ -12,6 +12,6 @@ import { SetPullListIssueCoversNotFoundError } from "@versedbcom/sdk/models/erro
 
 ## Fields
 
-| Field                                              | Type                                               | Required                                           | Description                                        | Example                                            |
-| -------------------------------------------------- | -------------------------------------------------- | -------------------------------------------------- | -------------------------------------------------- | -------------------------------------------------- |
-| `message`                                          | *string*                                           | :heavy_check_mark:                                 | N/A                                                | No query results for model [App\Models\Issue] 5432 |
+| Field                 | Type                  | Required              | Description           | Example               |
+| --------------------- | --------------------- | --------------------- | --------------------- | --------------------- |
+| `message`             | *string*              | :heavy_check_mark:    | N/A                   | Issue 5432 not found. |

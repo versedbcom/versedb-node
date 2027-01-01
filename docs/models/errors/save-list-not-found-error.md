@@ -12,6 +12,6 @@ import { SaveListNotFoundError } from "@versedbcom/sdk/models/errors";
 
 ## Fields
 
-| Field                                                | Type                                                 | Required                                             | Description                                          | Example                                              |
-| ---------------------------------------------------- | ---------------------------------------------------- | ---------------------------------------------------- | ---------------------------------------------------- | ---------------------------------------------------- |
-| `message`                                            | *string*                                             | :heavy_check_mark:                                   | N/A                                                  | No query results for model [App\Models\UserList] 101 |
+| Field               | Type                | Required            | Description         | Example             |
+| ------------------- | ------------------- | ------------------- | ------------------- | ------------------- |
+| `message`           | *string*            | :heavy_check_mark:  | N/A                 | List 101 not found. |

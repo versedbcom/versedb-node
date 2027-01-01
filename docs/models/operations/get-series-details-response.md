@@ -35,6 +35,7 @@ let value: GetSeriesDetailsResponse = {
       },
       publisherDescription: "The publisher's own words.",
       medium: "comic",
+      isWebtoon: false,
       adaptedFrom: "anime",
       publicationType: "regular_series",
       format: "Standard",
