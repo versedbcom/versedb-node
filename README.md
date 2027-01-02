@@ -369,6 +369,7 @@ run();
 
 * [listAllStoryArcsWithOptionalSearch](docs/sdks/storyarcs/README.md#listallstoryarcswithoptionalsearch) - List all story arcs with optional search
 * [getStoryArcsForASpecificIssue](docs/sdks/storyarcs/README.md#getstoryarcsforaspecificissue) - Get story arcs for a specific issue
+* [getIssuesForAStoryArc](docs/sdks/storyarcs/README.md#getissuesforastoryarc) - Get issues in story arc reading order
 * [getStoryArcDetail](docs/sdks/storyarcs/README.md#getstoryarcdetail) - Get story arc detail.
 * [getStoryArcsForASpecificCharacter](docs/sdks/storyarcs/README.md#getstoryarcsforaspecificcharacter) - Get story arcs for a specific character
 * [getStoryArcsForASpecificUniverse](docs/sdks/storyarcs/README.md#getstoryarcsforaspecificuniverse) - Get story arcs for a specific universe
@@ -503,6 +504,7 @@ To read more about standalone functions, check [FUNCTIONS.md](./FUNCTIONS.md).
 - [`seriesGetSeriesDetails`](docs/sdks/series/README.md#getseriesdetails) - Get series details.
 - [`seriesGetSeriesIssues`](docs/sdks/series/README.md#getseriesissues) - Get series issues.
 - [`seriesListSeries`](docs/sdks/series/README.md#listseries) - List series.
+- [`storyArcsGetIssuesForAStoryArc`](docs/sdks/storyarcs/README.md#getissuesforastoryarc) - Get issues in story arc reading order
 - [`storyArcsGetStoryArcDetail`](docs/sdks/storyarcs/README.md#getstoryarcdetail) - Get story arc detail.
 - [`storyArcsGetStoryArcsForASpecificCharacter`](docs/sdks/storyarcs/README.md#getstoryarcsforaspecificcharacter) - Get story arcs for a specific character
 - [`storyArcsGetStoryArcsForASpecificIssue`](docs/sdks/storyarcs/README.md#getstoryarcsforaspecificissue) - Get story arcs for a specific issue
@@ -700,7 +702,7 @@ run();
   * [`TooManyRequestsError`](./src/models/errors/too-many-requests-error.ts): Status code `429`.
   * [`UnauthorizedErrorError`](./src/models/errors/unauthorized-error-error.ts): Unauthenticated. The bearer token is missing, invalid, or revoked. Status code `401`. *
 
-<details><summary>Less common errors (218)</summary>
+<details><summary>Less common errors (221)</summary>
 
 <br />
 
@@ -713,218 +715,221 @@ run();
 
 
 **Inherit from [`VerseDbError`](./src/models/errors/verse-db-error.ts)**:
-* [`CheckFollowStatusBadRequestError`](./src/models/errors/check-follow-status-bad-request-error.ts): A type that is not followable. Status code `400`. Applicable to 1 of 105 methods.*
-* [`AddIssueToCollectionBadRequestError`](./src/models/errors/add-issue-to-collection-bad-request-error.ts): An `Idempotency-Key` that is not a UUID. Status code `400`. Applicable to 1 of 105 methods.*
-* [`UnfollowContentBadRequestError`](./src/models/errors/unfollow-content-bad-request-error.ts): A type that is not followable. Status code `400`. Applicable to 1 of 105 methods.*
-* [`ExchangeAConnectCodeForATokenBadRequestError`](./src/models/errors/exchange-a-connect-code-for-a-token-bad-request-error.ts): The request could not be processed: an OAuth error and its description. Status code `400`. Applicable to 1 of 105 methods.*
-* [`ViewYourReadingGoalUnauthorizedError`](./src/models/errors/view-your-reading-goal-unauthorized-error.ts): The request could not be processed. Status code `401`. Applicable to 1 of 105 methods.*
-* [`ViewYearlyReadingStatisticsUnauthorizedError`](./src/models/errors/view-yearly-reading-statistics-unauthorized-error.ts): The request could not be processed. Status code `401`. Applicable to 1 of 105 methods.*
-* [`ViewYourMonthlyReadingCalendarUnauthorizedError`](./src/models/errors/view-your-monthly-reading-calendar-unauthorized-error.ts): The request could not be processed. Status code `401`. Applicable to 1 of 105 methods.*
-* [`GetTheAuthenticatedUserForbiddenError`](./src/models/errors/get-the-authenticated-user-forbidden-error.ts): The token holds neither read:user nor read:showcase. Status code `403`. Applicable to 1 of 105 methods.*
-* [`ListFollowsForbiddenError`](./src/models/errors/list-follows-forbidden-error.ts): The token lacks the read:user ability. Status code `403`. Applicable to 1 of 105 methods.*
-* [`GetActivityFeedForbiddenError`](./src/models/errors/get-activity-feed-forbidden-error.ts): The token lacks the read:user ability. Status code `403`. Applicable to 1 of 105 methods.*
-* [`CheckFollowStatusForbiddenError`](./src/models/errors/check-follow-status-forbidden-error.ts): The token lacks the read:public ability. Status code `403`. Applicable to 1 of 105 methods.*
-* [`ListReadStatusForbiddenError`](./src/models/errors/list-read-status-forbidden-error.ts): The token holds neither read:user nor read:showcase. Status code `403`. Applicable to 1 of 105 methods.*
-* [`ListWishlistForbiddenError`](./src/models/errors/list-wishlist-forbidden-error.ts): The token holds neither read:user nor read:showcase. Status code `403`. Applicable to 1 of 105 methods.*
-* [`ListCollectionForbiddenError`](./src/models/errors/list-collection-forbidden-error.ts): The token holds neither read:user nor read:showcase. Status code `403`. Applicable to 1 of 105 methods.*
-* [`CheckIssueInCollectionForbiddenError`](./src/models/errors/check-issue-in-collection-forbidden-error.ts): The token does not hold read:user. Status code `403`. Applicable to 1 of 105 methods.*
-* [`ListPullListForbiddenError`](./src/models/errors/list-pull-list-forbidden-error.ts): The token holds neither read:user nor read:showcase. Status code `403`. Applicable to 1 of 105 methods.*
-* [`GetPullListIssueCoversForbiddenError`](./src/models/errors/get-pull-list-issue-covers-forbidden-error.ts): The token does not hold read:user. Status code `403`. Applicable to 1 of 105 methods.*
-* [`SetPullListIssueCoversForbiddenError`](./src/models/errors/set-pull-list-issue-covers-forbidden-error.ts): The token holds neither write:pull-list nor write:lists. Status code `403`. Applicable to 1 of 105 methods.*
-* [`ListCollectionFieldsForbiddenError`](./src/models/errors/list-collection-fields-forbidden-error.ts): The token does not hold read:user. Status code `403`. Applicable to 1 of 105 methods.*
-* [`MarkAsReadForbiddenError`](./src/models/errors/mark-as-read-forbidden-error.ts): The token holds neither write:read-status nor write:lists. Status code `403`. Applicable to 1 of 105 methods.*
-* [`MarkAsUnreadForbiddenError`](./src/models/errors/mark-as-unread-forbidden-error.ts): The token holds neither write:read-status nor write:lists. Status code `403`. Applicable to 1 of 105 methods.*
-* [`EditReadingDateForbiddenError`](./src/models/errors/edit-reading-date-forbidden-error.ts): The token holds neither write:read-status nor write:lists. Status code `403`. Applicable to 1 of 105 methods.*
-* [`AddToWishlistForbiddenError`](./src/models/errors/add-to-wishlist-forbidden-error.ts): The token holds neither write:wishlist nor write:lists. Status code `403`. Applicable to 1 of 105 methods.*
-* [`RemoveFromWishlistForbiddenError`](./src/models/errors/remove-from-wishlist-forbidden-error.ts): The token holds neither write:wishlist nor write:lists. Status code `403`. Applicable to 1 of 105 methods.*
-* [`AddToPullListForbiddenError`](./src/models/errors/add-to-pull-list-forbidden-error.ts): The token holds neither write:pull-list nor write:lists. Status code `403`. Applicable to 1 of 105 methods.*
-* [`RemoveFromPullListForbiddenError`](./src/models/errors/remove-from-pull-list-forbidden-error.ts): The token holds neither write:pull-list nor write:lists. Status code `403`. Applicable to 1 of 105 methods.*
-* [`UpdatePullListItemForbiddenError`](./src/models/errors/update-pull-list-item-forbidden-error.ts): The token holds neither write:pull-list nor write:lists. Status code `403`. Applicable to 1 of 105 methods.*
-* [`AddIssueToCollectionForbiddenError`](./src/models/errors/add-issue-to-collection-forbidden-error.ts): The token holds neither write:collection nor write:lists, or `custom_fields` sets a value and the user has no PRO (`pro_required`). Status code `403`. Applicable to 1 of 105 methods.*
-* [`RemoveIssueFromCollectionForbiddenError`](./src/models/errors/remove-issue-from-collection-forbidden-error.ts): The token holds neither write:collection nor write:lists. Status code `403`. Applicable to 1 of 105 methods.*
-* [`UpdateCollectionItemForbiddenError`](./src/models/errors/update-collection-item-forbidden-error.ts): The token holds neither write:collection nor write:lists, or `custom_fields` sets a value and the user has no PRO (`pro_required`). Status code `403`. Applicable to 1 of 105 methods.*
-* [`LendACopyOutForbiddenError`](./src/models/errors/lend-a-copy-out-forbidden-error.ts): The token holds neither write:collection nor write:lists. Status code `403`. Applicable to 1 of 105 methods.*
-* [`MarkTheCopysOpenLoanReturnedForbiddenError`](./src/models/errors/mark-the-copys-open-loan-returned-forbidden-error.ts): The token holds neither write:collection nor write:lists. Status code `403`. Applicable to 1 of 105 methods.*
-* [`FollowContentForbiddenError`](./src/models/errors/follow-content-forbidden-error.ts): The token holds neither write:follows nor write:lists, or the profile is private or a block stands between the two members (the body names `code`). Status code `403`. Applicable to 1 of 105 methods.*
-* [`UnfollowContentForbiddenError`](./src/models/errors/unfollow-content-forbidden-error.ts): The token holds neither write:follows nor write:lists. Status code `403`. Applicable to 1 of 105 methods.*
-* [`ViewYourReadingGoalForbiddenError`](./src/models/errors/view-your-reading-goal-forbidden-error.ts): The token holds neither read:user nor read:showcase. Status code `403`. Applicable to 1 of 105 methods.*
-* [`ViewYearlyReadingStatisticsForbiddenError`](./src/models/errors/view-yearly-reading-statistics-forbidden-error.ts): The token holds neither read:user nor read:showcase, or the member has no Pro. Status code `403`. Applicable to 1 of 105 methods.*
-* [`ViewYourMonthlyReadingCalendarForbiddenError`](./src/models/errors/view-your-monthly-reading-calendar-forbidden-error.ts): The token holds neither read:user nor read:showcase, or the member has no Pro. Status code `403`. Applicable to 1 of 105 methods.*
-* [`ViewYourUnfinishedComicsFromTheVerseDBReaderForbiddenError`](./src/models/errors/view-your-unfinished-comics-from-the-verse-db-reader-forbidden-error.ts): The token holds neither read:user nor read:showcase. Status code `403`. Applicable to 1 of 105 methods.*
-* [`BrowseListsForbiddenError`](./src/models/errors/browse-lists-forbidden-error.ts): The token lacks the read:public ability. Status code `403`. Applicable to 1 of 105 methods.*
-* [`CreateListForbiddenError`](./src/models/errors/create-list-forbidden-error.ts): The token holds neither write:list nor write:lists, or a free account already has its ten lists. Status code `403`. Applicable to 1 of 105 methods.*
-* [`BrowseSystemListsForbiddenError`](./src/models/errors/browse-system-lists-forbidden-error.ts): The token lacks the read:public ability. Status code `403`. Applicable to 1 of 105 methods.*
-* [`GetUsersListsForbiddenError`](./src/models/errors/get-users-lists-forbidden-error.ts): The token lacks the read:public ability. Status code `403`. Applicable to 1 of 105 methods.*
-* [`GetListForbiddenError`](./src/models/errors/get-list-forbidden-error.ts): The token lacks the read:public ability; the list is private or a draft and the token may not read its owner's private data (`read:user` on the owner's own token); the list is for Pro members; or the request sent `owned`, `read`, `reviewed`, `alert_filter`, `item_ids` or `alert_id`, which only the app's own API reads. Status code `403`. Applicable to 1 of 105 methods.*
-* [`UpdateListForbiddenError`](./src/models/errors/update-list-forbidden-error.ts): The list is not yours to update, or the token holds neither write:list nor write:lists. Status code `403`. Applicable to 1 of 105 methods.*
-* [`DeleteListForbiddenError`](./src/models/errors/delete-list-forbidden-error.ts): The token holds neither write:list nor write:lists, the list is not yours, or it is your wishlist. Status code `403`. Applicable to 1 of 105 methods.*
-* [`SaveListForbiddenError`](./src/models/errors/save-list-forbidden-error.ts): The token holds neither write:list nor write:lists, or the list is your own or private. Status code `403`. Applicable to 1 of 105 methods.*
-* [`UnsaveListForbiddenError`](./src/models/errors/unsave-list-forbidden-error.ts): The token holds neither write:list nor write:lists. Status code `403`. Applicable to 1 of 105 methods.*
-* [`LikeListOrReactToItForbiddenError`](./src/models/errors/like-list-or-react-to-it-forbidden-error.ts): The token holds neither write:list nor write:lists, or the list is your own or private. Status code `403`. Applicable to 1 of 105 methods.*
-* [`UnlikeListForbiddenError`](./src/models/errors/unlike-list-forbidden-error.ts): The token holds neither write:list nor write:lists. Status code `403`. Applicable to 1 of 105 methods.*
-* [`OpenAListToAnyTypeForbiddenError`](./src/models/errors/open-a-list-to-any-type-forbidden-error.ts): The token holds neither write:list nor write:lists, or the list is not yours. Status code `403`. Applicable to 1 of 105 methods.*
-* [`StopAListUpdatingItselfForbiddenError`](./src/models/errors/stop-a-list-updating-itself-forbidden-error.ts): The token holds neither write:list nor write:lists, or the list is not yours. Status code `403`. Applicable to 1 of 105 methods.*
-* [`MergeAListIntoThisOneForbiddenError`](./src/models/errors/merge-a-list-into-this-one-forbidden-error.ts): The token holds neither write:list nor write:lists, or either list is not yours to merge. Status code `403`. Applicable to 1 of 105 methods.*
-* [`AddItemToListForbiddenError`](./src/models/errors/add-item-to-list-forbidden-error.ts): The list is not yours to change or is built by a rule, the token holds neither write:list nor write:lists, or the list is at its item limit. Status code `403`. Applicable to 1 of 105 methods.*
-* [`RemoveItemFromListForbiddenError`](./src/models/errors/remove-item-from-list-forbidden-error.ts): The token holds neither write:list nor write:lists, or the list is not yours to change. Status code `403`. Applicable to 1 of 105 methods.*
-* [`ReorderItemsForbiddenError`](./src/models/errors/reorder-items-forbidden-error.ts): The list is not yours, is not ranked or is built by a rule, or the token holds neither write:list nor write:lists. Status code `403`. Applicable to 1 of 105 methods.*
-* [`ListKeyIssueReasonsForbiddenError`](./src/models/errors/list-key-issue-reasons-forbidden-error.ts): The token lacks the read:public ability. Status code `403`. Applicable to 1 of 105 methods.*
-* [`ListUniversesForbiddenError`](./src/models/errors/list-universes-forbidden-error.ts): The token lacks the read:public ability. Status code `403`. Applicable to 1 of 105 methods.*
-* [`GetASpecificUniverseForbiddenError`](./src/models/errors/get-a-specific-universe-forbidden-error.ts): The token lacks the read:public ability. Status code `403`. Applicable to 1 of 105 methods.*
-* [`ListCharactersForbiddenError`](./src/models/errors/list-characters-forbidden-error.ts): The token lacks the read:public ability. Status code `403`. Applicable to 1 of 105 methods.*
-* [`GetCharacterDetailsForbiddenError`](./src/models/errors/get-character-details-forbidden-error.ts): The token lacks the read:public ability. Status code `403`. Applicable to 1 of 105 methods.*
-* [`GetCharacterSeriesForbiddenError`](./src/models/errors/get-character-series-forbidden-error.ts): The token lacks the read:public ability. Status code `403`. Applicable to 1 of 105 methods.*
-* [`GetCharacterIssuesForbiddenError`](./src/models/errors/get-character-issues-forbidden-error.ts): The token lacks the read:public ability. Status code `403`. Applicable to 1 of 105 methods.*
-* [`GetCharacterTeamsForbiddenError`](./src/models/errors/get-character-teams-forbidden-error.ts): The token lacks the read:public ability. Status code `403`. Applicable to 1 of 105 methods.*
-* [`ListCreatorsForbiddenError`](./src/models/errors/list-creators-forbidden-error.ts): The token lacks the read:public ability. Status code `403`. Applicable to 1 of 105 methods.*
-* [`GetCreatorDetailsForbiddenError`](./src/models/errors/get-creator-details-forbidden-error.ts): The token lacks the read:public ability. Status code `403`. Applicable to 1 of 105 methods.*
-* [`GetCreatorsIssuesForbiddenError`](./src/models/errors/get-creators-issues-forbidden-error.ts): The token lacks the read:public ability. Status code `403`. Applicable to 1 of 105 methods.*
-* [`GetCreatorsSeriesForbiddenError`](./src/models/errors/get-creators-series-forbidden-error.ts): The token lacks the read:public ability. Status code `403`. Applicable to 1 of 105 methods.*
-* [`GetCreatorsBlogPostsForbiddenError`](./src/models/errors/get-creators-blog-posts-forbidden-error.ts): The token lacks the read:public ability. Status code `403`. Applicable to 1 of 105 methods.*
-* [`ListAllStoryArcsWithOptionalSearchForbiddenError`](./src/models/errors/list-all-story-arcs-with-optional-search-forbidden-error.ts): The token lacks the read:public ability. Status code `403`. Applicable to 1 of 105 methods.*
-* [`GetStoryArcsForASpecificIssueForbiddenError`](./src/models/errors/get-story-arcs-for-a-specific-issue-forbidden-error.ts): The token lacks the read:public ability. Status code `403`. Applicable to 1 of 105 methods.*
-* [`GetStoryArcDetailForbiddenError`](./src/models/errors/get-story-arc-detail-forbidden-error.ts): The token lacks the read:public ability. Status code `403`. Applicable to 1 of 105 methods.*
-* [`GetStoryArcsForASpecificCharacterForbiddenError`](./src/models/errors/get-story-arcs-for-a-specific-character-forbidden-error.ts): The token lacks the read:public ability. Status code `403`. Applicable to 1 of 105 methods.*
-* [`GetStoryArcsForASpecificUniverseForbiddenError`](./src/models/errors/get-story-arcs-for-a-specific-universe-forbidden-error.ts): The token lacks the read:public ability. Status code `403`. Applicable to 1 of 105 methods.*
-* [`ListAllTeamsWithOptionalSearchForbiddenError`](./src/models/errors/list-all-teams-with-optional-search-forbidden-error.ts): The token lacks the read:public ability. Status code `403`. Applicable to 1 of 105 methods.*
-* [`GetASpecificTeamForbiddenError`](./src/models/errors/get-a-specific-team-forbidden-error.ts): The token lacks the read:public ability. Status code `403`. Applicable to 1 of 105 methods.*
-* [`GetCharactersForASpecificTeammembersForbiddenError`](./src/models/errors/get-characters-for-a-specific-teammembers-forbidden-error.ts): The token lacks the read:public ability. Status code `403`. Applicable to 1 of 105 methods.*
-* [`GetSeriesForASpecificTeamForbiddenError`](./src/models/errors/get-series-for-a-specific-team-forbidden-error.ts): The token lacks the read:public ability. Status code `403`. Applicable to 1 of 105 methods.*
-* [`GetIssuesForASpecificTeamForbiddenError`](./src/models/errors/get-issues-for-a-specific-team-forbidden-error.ts): The token lacks the read:public ability. Status code `403`. Applicable to 1 of 105 methods.*
-* [`ListEventsForbiddenError`](./src/models/errors/list-events-forbidden-error.ts): The token lacks the read:public ability. Status code `403`. Applicable to 1 of 105 methods.*
-* [`GetAnEventForbiddenError`](./src/models/errors/get-an-event-forbidden-error.ts): The token lacks the read:public ability. Status code `403`. Applicable to 1 of 105 methods.*
-* [`ListAllPodcastsWithOptionalSearchForbiddenError`](./src/models/errors/list-all-podcasts-with-optional-search-forbidden-error.ts): The token lacks the read:public ability. Status code `403`. Applicable to 1 of 105 methods.*
-* [`GetASpecificPodcastForbiddenError`](./src/models/errors/get-a-specific-podcast-forbidden-error.ts): The token lacks the read:public ability. Status code `403`. Applicable to 1 of 105 methods.*
-* [`GetImprintDetailsForbiddenError`](./src/models/errors/get-imprint-details-forbidden-error.ts): The token lacks the read:public ability. Status code `403`. Applicable to 1 of 105 methods.*
-* [`ListImprintsForbiddenError`](./src/models/errors/list-imprints-forbidden-error.ts): The token lacks the read:public ability. Status code `403`. Applicable to 1 of 105 methods.*
-* [`GetASpecificTitleForbiddenError`](./src/models/errors/get-a-specific-title-forbidden-error.ts): The token lacks the read:public ability. Status code `403`. Applicable to 1 of 105 methods.*
-* [`ListTitlesForbiddenError`](./src/models/errors/list-titles-forbidden-error.ts): The token lacks the read:public ability. Status code `403`. Applicable to 1 of 105 methods.*
-* [`GetPublisherDetailsForbiddenError`](./src/models/errors/get-publisher-details-forbidden-error.ts): The token lacks the read:public ability. Status code `403`. Applicable to 1 of 105 methods.*
-* [`ListAllPublishersWithOptionalSearchForbiddenError`](./src/models/errors/list-all-publishers-with-optional-search-forbidden-error.ts): The token lacks the read:public ability. Status code `403`. Applicable to 1 of 105 methods.*
-* [`ListSeriesForbiddenError`](./src/models/errors/list-series-forbidden-error.ts): The token lacks the read:public ability. Status code `403`. Applicable to 1 of 105 methods.*
-* [`GetSeriesIssuesForbiddenError`](./src/models/errors/get-series-issues-forbidden-error.ts): The token lacks the read:public ability. Status code `403`. Applicable to 1 of 105 methods.*
-* [`GetSeriesDetailsForbiddenError`](./src/models/errors/get-series-details-forbidden-error.ts): The token lacks the read:public ability. Status code `403`. Applicable to 1 of 105 methods.*
-* [`GetSeriesCreatorsForbiddenError`](./src/models/errors/get-series-creators-forbidden-error.ts): The token lacks the read:public ability. Status code `403`. Applicable to 1 of 105 methods.*
-* [`GetSeriesCharactersForbiddenError`](./src/models/errors/get-series-characters-forbidden-error.ts): The token lacks the read:public ability. Status code `403`. Applicable to 1 of 105 methods.*
-* [`GetIssueVariantsForbiddenError`](./src/models/errors/get-issue-variants-forbidden-error.ts): The token lacks the read:public ability. Status code `403`. Applicable to 1 of 105 methods.*
-* [`GetIssueDetailsForbiddenError`](./src/models/errors/get-issue-details-forbidden-error.ts): The token lacks the read:public ability. Status code `403`. Applicable to 1 of 105 methods.*
-* [`ListIssuesForbiddenError`](./src/models/errors/list-issues-forbidden-error.ts): The token lacks the read:public ability. Status code `403`. Applicable to 1 of 105 methods.*
-* [`GetVariantDetailsForbiddenError`](./src/models/errors/get-variant-details-forbidden-error.ts): The token lacks the read:public ability. Status code `403`. Applicable to 1 of 105 methods.*
-* [`GetKeyIssueReasonsForbiddenError`](./src/models/errors/get-key-issue-reasons-forbidden-error.ts): The token lacks the read:public ability. Status code `403`. Applicable to 1 of 105 methods.*
-* [`GetIssueCreatorsForbiddenError`](./src/models/errors/get-issue-creators-forbidden-error.ts): The token lacks the read:public ability. Status code `403`. Applicable to 1 of 105 methods.*
-* [`GetIssueCharactersForbiddenError`](./src/models/errors/get-issue-characters-forbidden-error.ts): The token lacks the read:public ability. Status code `403`. Applicable to 1 of 105 methods.*
-* [`LookupByUPCForbiddenError`](./src/models/errors/lookup-by-upc-forbidden-error.ts): The token lacks the `lookup:barcode` ability. Status code `403`. Applicable to 1 of 105 methods.*
-* [`LookupByISBNForbiddenError`](./src/models/errors/lookup-by-isbn-forbidden-error.ts): The token lacks the `lookup:barcode` ability. Status code `403`. Applicable to 1 of 105 methods.*
-* [`LookupByDistributorCodeForbiddenError`](./src/models/errors/lookup-by-distributor-code-forbidden-error.ts): The token lacks the `lookup:barcode` ability. Status code `403`. Applicable to 1 of 105 methods.*
-* [`ListComicShopsForbiddenError`](./src/models/errors/list-comic-shops-forbidden-error.ts): The token lacks the read:public ability. Status code `403`. Applicable to 1 of 105 methods.*
-* [`GetAComicShopForbiddenError`](./src/models/errors/get-a-comic-shop-forbidden-error.ts): The token lacks the read:public ability. Status code `403`. Applicable to 1 of 105 methods.*
-* [`FOCDeadlinesForbiddenError`](./src/models/errors/foc-deadlines-forbidden-error.ts): The token lacks the read:public ability. Status code `403`. Applicable to 1 of 105 methods.*
-* [`FollowUpdatesForbiddenError`](./src/models/errors/follow-updates-forbidden-error.ts): A token without `read:user`. Status code `403`. Applicable to 1 of 105 methods.*
-* [`Upcoming1IssuesForbiddenError`](./src/models/errors/upcoming1-issues-forbidden-error.ts): The token lacks the read:public ability. Status code `403`. Applicable to 1 of 105 methods.*
-* [`GetIssueMarketDataForbiddenError`](./src/models/errors/get-issue-market-data-forbidden-error.ts): Available only to VerseDB Developers plans ([see plans](https://developers.versedb.com/#plans)). The token is not a VerseDB Developers key. Status code `403`. Applicable to 1 of 105 methods.*
-* [`GetVariantMarketDataForbiddenError`](./src/models/errors/get-variant-market-data-forbidden-error.ts): Available only to VerseDB Developers plans ([see plans](https://developers.versedb.com/#plans)). The token is not a VerseDB Developers key. Status code `403`. Applicable to 1 of 105 methods.*
-* [`LookUpAnIssueByCoverPhotoForbiddenError`](./src/models/errors/look-up-an-issue-by-cover-photo-forbidden-error.ts): The token lacks the `read:public` ability. Status code `403`. Applicable to 1 of 105 methods.*
-* [`CheckFollowStatusNotFoundError`](./src/models/errors/check-follow-status-not-found-error.ts): No live entity of this type has this ID. Status code `404`. Applicable to 1 of 105 methods.*
-* [`GetPullListIssueCoversNotFoundError`](./src/models/errors/get-pull-list-issue-covers-not-found-error.ts): The issue's series is not on the user's pull list. Status code `404`. Applicable to 1 of 105 methods.*
-* [`SetPullListIssueCoversNotFoundError`](./src/models/errors/set-pull-list-issue-covers-not-found-error.ts): No live issue has this ID, or its series is not on the user's pull list (`This series is not in your pull list`). Status code `404`. Applicable to 1 of 105 methods.*
-* [`MarkAsReadNotFoundError`](./src/models/errors/mark-as-read-not-found-error.ts): No live issue has this ID. Status code `404`. Applicable to 1 of 105 methods.*
-* [`MarkAsUnreadNotFoundError`](./src/models/errors/mark-as-unread-not-found-error.ts): No live issue has this ID. Status code `404`. Applicable to 1 of 105 methods.*
-* [`EditReadingDateNotFoundError`](./src/models/errors/edit-reading-date-not-found-error.ts): No live issue has this ID. Status code `404`. Applicable to 1 of 105 methods.*
-* [`AddToWishlistNotFoundError`](./src/models/errors/add-to-wishlist-not-found-error.ts): No live issue has this ID. Status code `404`. Applicable to 1 of 105 methods.*
-* [`RemoveFromWishlistNotFoundError`](./src/models/errors/remove-from-wishlist-not-found-error.ts): No live issue has this ID. Status code `404`. Applicable to 1 of 105 methods.*
-* [`AddToPullListNotFoundError`](./src/models/errors/add-to-pull-list-not-found-error.ts): The series is deleted. Status code `404`. Applicable to 1 of 105 methods.*
-* [`RemoveFromPullListNotFoundError`](./src/models/errors/remove-from-pull-list-not-found-error.ts): No live series has this ID. Status code `404`. Applicable to 1 of 105 methods.*
-* [`UpdatePullListItemNotFoundError`](./src/models/errors/update-pull-list-item-not-found-error.ts): No live series has this ID, or it is not on the user's pull list (`Pull list entry not found.`). Status code `404`. Applicable to 1 of 105 methods.*
-* [`AddIssueToCollectionNotFoundError`](./src/models/errors/add-issue-to-collection-not-found-error.ts): No live issue has this ID. Status code `404`. Applicable to 1 of 105 methods.*
-* [`RemoveIssueFromCollectionResponseBodyError1`](./src/models/errors/remove-issue-from-collection-response-body-error1.ts): No live issue has this ID (`message`), or the user holds no such copy of it (`error`). Status code `404`. Applicable to 1 of 105 methods.*
-* [`RemoveIssueFromCollectionResponseBodyError2`](./src/models/errors/remove-issue-from-collection-response-body-error2.ts): No live issue has this ID (`message`), or the user holds no such copy of it (`error`). Status code `404`. Applicable to 1 of 105 methods.*
-* [`UpdateCollectionItemResponseBodyNotFoundError1`](./src/models/errors/update-collection-item-response-body-not-found-error1.ts): No live issue has this ID (`message`), or the user holds no such copy of it (`error`). Status code `404`. Applicable to 1 of 105 methods.*
-* [`UpdateCollectionItemResponseBodyNotFoundError2`](./src/models/errors/update-collection-item-response-body-not-found-error2.ts): No live issue has this ID (`message`), or the user holds no such copy of it (`error`). Status code `404`. Applicable to 1 of 105 methods.*
-* [`LendACopyOutNotFoundError`](./src/models/errors/lend-a-copy-out-not-found-error.ts): No collection item has this ID, or the user does not own it (`Collection item not found.`). Status code `404`. Applicable to 1 of 105 methods.*
-* [`MarkTheCopysOpenLoanReturnedNotFoundError`](./src/models/errors/mark-the-copys-open-loan-returned-not-found-error.ts): No collection item has this ID, the user does not own it, or it is not on loan. Status code `404`. Applicable to 1 of 105 methods.*
-* [`FollowContentNotFoundError`](./src/models/errors/follow-content-not-found-error.ts): No live entity of this type has this ID. Status code `404`. Applicable to 1 of 105 methods.*
-* [`UnfollowContentNotFoundError`](./src/models/errors/unfollow-content-not-found-error.ts): No live entity of this type has this ID. Status code `404`. Applicable to 1 of 105 methods.*
-* [`CreateListNotFoundError`](./src/models/errors/create-list-not-found-error.ts): No live issue has this ID. Status code `404`. Applicable to 1 of 105 methods.*
-* [`GetUsersListsNotFoundError`](./src/models/errors/get-users-lists-not-found-error.ts): You blocked this user, or they blocked you. Status code `404`. Applicable to 1 of 105 methods.*
-* [`GetListNotFoundError`](./src/models/errors/get-list-not-found-error.ts): No such list, or you blocked its owner, or they blocked you. Status code `404`. Applicable to 1 of 105 methods.*
-* [`UpdateListNotFoundError`](./src/models/errors/update-list-not-found-error.ts): No live list has this ID. Status code `404`. Applicable to 1 of 105 methods.*
-* [`DeleteListNotFoundError`](./src/models/errors/delete-list-not-found-error.ts): No live list has this ID. Status code `404`. Applicable to 1 of 105 methods.*
-* [`SaveListNotFoundError`](./src/models/errors/save-list-not-found-error.ts): No live list has this ID. Status code `404`. Applicable to 1 of 105 methods.*
-* [`UnsaveListNotFoundError`](./src/models/errors/unsave-list-not-found-error.ts): No live list has this ID. Status code `404`. Applicable to 1 of 105 methods.*
-* [`LikeListOrReactToItNotFoundError`](./src/models/errors/like-list-or-react-to-it-not-found-error.ts): No live list has this ID. Status code `404`. Applicable to 1 of 105 methods.*
-* [`UnlikeListNotFoundError`](./src/models/errors/unlike-list-not-found-error.ts): No live list has this ID. Status code `404`. Applicable to 1 of 105 methods.*
-* [`OpenAListToAnyTypeNotFoundError`](./src/models/errors/open-a-list-to-any-type-not-found-error.ts): No live list has this ID. Status code `404`. Applicable to 1 of 105 methods.*
-* [`StopAListUpdatingItselfNotFoundError`](./src/models/errors/stop-a-list-updating-itself-not-found-error.ts): No live list has this ID. Status code `404`. Applicable to 1 of 105 methods.*
-* [`MergeAListIntoThisOneNotFoundError`](./src/models/errors/merge-a-list-into-this-one-not-found-error.ts): No live list has this ID (`Source list not found.` when it is the source that is gone). Status code `404`. Applicable to 1 of 105 methods.*
-* [`AddItemToListNotFoundError`](./src/models/errors/add-item-to-list-not-found-error.ts): No live list has this ID. Status code `404`. Applicable to 1 of 105 methods.*
-* [`RemoveItemFromListNotFoundError`](./src/models/errors/remove-item-from-list-not-found-error.ts): No live list or no list item has this ID, or the item belongs to another list (`Item does not belong to this list.`). Status code `404`. Applicable to 1 of 105 methods.*
-* [`ReorderItemsNotFoundError`](./src/models/errors/reorder-items-not-found-error.ts): No live list has this ID. Status code `404`. Applicable to 1 of 105 methods.*
-* [`GetCharacterDetailsNotFoundError`](./src/models/errors/get-character-details-not-found-error.ts): Not Found. Status code `404`. Applicable to 1 of 105 methods.*
-* [`GetCharacterSeriesNotFoundError`](./src/models/errors/get-character-series-not-found-error.ts): Not Found. Status code `404`. Applicable to 1 of 105 methods.*
-* [`GetCharacterIssuesNotFoundError`](./src/models/errors/get-character-issues-not-found-error.ts): Not Found. Status code `404`. Applicable to 1 of 105 methods.*
-* [`GetCharacterTeamsNotFoundError`](./src/models/errors/get-character-teams-not-found-error.ts): Not Found. Status code `404`. Applicable to 1 of 105 methods.*
-* [`GetCreatorDetailsNotFoundError`](./src/models/errors/get-creator-details-not-found-error.ts): Not Found. Status code `404`. Applicable to 1 of 105 methods.*
-* [`GetStoryArcsForASpecificCharacterNotFoundError`](./src/models/errors/get-story-arcs-for-a-specific-character-not-found-error.ts): Not Found. Status code `404`. Applicable to 1 of 105 methods.*
-* [`GetASpecificTeamNotFoundError`](./src/models/errors/get-a-specific-team-not-found-error.ts): Not Found. Status code `404`. Applicable to 1 of 105 methods.*
-* [`GetAnEventNotFoundError`](./src/models/errors/get-an-event-not-found-error.ts): An archived event. Status code `404`. Applicable to 1 of 105 methods.*
-* [`GetASpecificPodcastNotFoundError`](./src/models/errors/get-a-specific-podcast-not-found-error.ts): Not Found. Status code `404`. Applicable to 1 of 105 methods.*
-* [`GetASpecificTitleNotFoundError`](./src/models/errors/get-a-specific-title-not-found-error.ts): Not Found. Status code `404`. Applicable to 1 of 105 methods.*
-* [`GetPublisherDetailsNotFoundError`](./src/models/errors/get-publisher-details-not-found-error.ts): Not Found. Status code `404`. Applicable to 1 of 105 methods.*
-* [`GetSeriesDetailsNotFoundError`](./src/models/errors/get-series-details-not-found-error.ts): Not Found. Status code `404`. Applicable to 1 of 105 methods.*
-* [`GetIssueDetailsNotFoundError`](./src/models/errors/get-issue-details-not-found-error.ts): Not Found. Status code `404`. Applicable to 1 of 105 methods.*
-* [`GetVariantDetailsNotFoundError`](./src/models/errors/get-variant-details-not-found-error.ts): Not Found. Status code `404`. Applicable to 1 of 105 methods.*
-* [`LookupByUPCNotFoundError`](./src/models/errors/lookup-by-upc-not-found-error.ts): Not Found. Status code `404`. Applicable to 1 of 105 methods.*
-* [`LookupByISBNNotFoundError`](./src/models/errors/lookup-by-isbn-not-found-error.ts): Not Found. Status code `404`. Applicable to 1 of 105 methods.*
-* [`LookupByDistributorCodeNotFoundError`](./src/models/errors/lookup-by-distributor-code-not-found-error.ts): Not Found. Status code `404`. Applicable to 1 of 105 methods.*
-* [`GetAComicShopNotFoundError`](./src/models/errors/get-a-comic-shop-not-found-error.ts): Not Found. Status code `404`. Applicable to 1 of 105 methods.*
-* [`GetIssueMarketDataNotFoundError`](./src/models/errors/get-issue-market-data-not-found-error.ts): Not Found. Status code `404`. Applicable to 1 of 105 methods.*
-* [`GetVariantMarketDataNotFoundError`](./src/models/errors/get-variant-market-data-not-found-error.ts): Not Found. Status code `404`. Applicable to 1 of 105 methods.*
-* [`AddIssueToCollectionConflictError`](./src/models/errors/add-issue-to-collection-conflict-error.ts): A request with the same `Idempotency-Key` is still adding the copy (`add_in_progress`; repeat it after a moment), or the copy that key added has since been removed (`copy_removed`). Status code `409`. Applicable to 1 of 105 methods.*
-* [`LendACopyOutConflictError`](./src/models/errors/lend-a-copy-out-conflict-error.ts): The copy is already on loan. Status code `409`. Applicable to 1 of 105 methods.*
-* [`AddItemToListConflictError`](./src/models/errors/add-item-to-list-conflict-error.ts): The entity (with the same cover) is already in the list. Status code `409`. Applicable to 1 of 105 methods.*
-* [`LookupByUPCConflictError`](./src/models/errors/lookup-by-upc-conflict-error.ts): Multiple Matches. Status code `409`. Applicable to 1 of 105 methods.*
-* [`LookupByDistributorCodeConflictError`](./src/models/errors/lookup-by-distributor-code-conflict-error.ts): Multiple Matches. Status code `409`. Applicable to 1 of 105 methods.*
-* [`ListFollowsUnprocessableEntityError`](./src/models/errors/list-follows-unprocessable-entity-error.ts): A type that is not followable, or a search past 100 characters. Status code `422`. Applicable to 1 of 105 methods.*
-* [`CheckIssueInCollectionUnprocessableEntityError`](./src/models/errors/check-issue-in-collection-unprocessable-entity-error.ts): A variant that does not exist. Status code `422`. Applicable to 1 of 105 methods.*
-* [`SetPullListIssueCoversUnprocessableEntityError`](./src/models/errors/set-pull-list-issue-covers-unprocessable-entity-error.ts): No cover chosen (`Choose at least one cover.`), or a body the rules refuse. Status code `422`. Applicable to 1 of 105 methods.*
-* [`MarkAsReadResponseBodyError1`](./src/models/errors/mark-as-read-response-body-error1.ts): Invalid Variant, a variant that does not exist, a `read_at` that is not a day up to today, or an issue not released yet. Status code `422`. Applicable to 1 of 105 methods.*
-* [`MarkAsReadResponseBodyError2`](./src/models/errors/mark-as-read-response-body-error2.ts): Invalid Variant, a variant that does not exist, a `read_at` that is not a day up to today, or an issue not released yet. Status code `422`. Applicable to 1 of 105 methods.*
-* [`MarkAsReadResponseBodyError3`](./src/models/errors/mark-as-read-response-body-error3.ts): Invalid Variant, a variant that does not exist, a `read_at` that is not a day up to today, or an issue not released yet. Status code `422`. Applicable to 1 of 105 methods.*
-* [`MarkAsUnreadUnprocessableEntityError`](./src/models/errors/mark-as-unread-unprocessable-entity-error.ts): A variant that does not exist. Status code `422`. Applicable to 1 of 105 methods.*
-* [`EditReadingDateResponseBodyError1`](./src/models/errors/edit-reading-date-response-body-error1.ts): Invalid Variant, a date after today, `undated` sent with `read_at`, or an issue not released yet. Status code `422`. Applicable to 1 of 105 methods.*
-* [`EditReadingDateResponseBodyError2`](./src/models/errors/edit-reading-date-response-body-error2.ts): Invalid Variant, a date after today, `undated` sent with `read_at`, or an issue not released yet. Status code `422`. Applicable to 1 of 105 methods.*
-* [`EditReadingDateResponseBodyError3`](./src/models/errors/edit-reading-date-response-body-error3.ts): Invalid Variant, a date after today, `undated` sent with `read_at`, or an issue not released yet. Status code `422`. Applicable to 1 of 105 methods.*
-* [`AddToWishlistResponseBodyError1`](./src/models/errors/add-to-wishlist-response-body-error1.ts): Wishlist Full, or a variant that is not one of the issue's. Status code `422`. Applicable to 1 of 105 methods.*
-* [`AddToWishlistResponseBodyError2`](./src/models/errors/add-to-wishlist-response-body-error2.ts): Wishlist Full, or a variant that is not one of the issue's. Status code `422`. Applicable to 1 of 105 methods.*
-* [`RemoveFromWishlistUnprocessableEntityError`](./src/models/errors/remove-from-wishlist-unprocessable-entity-error.ts): A variant that is not one of the issue's. Status code `422`. Applicable to 1 of 105 methods.*
-* [`AddToPullListUnprocessableEntityError`](./src/models/errors/add-to-pull-list-unprocessable-entity-error.ts): No series has this ID. Status code `422`. Applicable to 1 of 105 methods.*
-* [`UpdatePullListItemUnprocessableEntityError`](./src/models/errors/update-pull-list-item-unprocessable-entity-error.ts): No field sent (`No fields to update.`), or a body the rules refuse. Status code `422`. Applicable to 1 of 105 methods.*
-* [`AddIssueToCollectionResponseBodyError1`](./src/models/errors/add-issue-to-collection-response-body-error1.ts): A field the rules refuse, a variant of another issue, or an issue not released yet. Status code `422`. Applicable to 1 of 105 methods.*
-* [`AddIssueToCollectionResponseBodyError2`](./src/models/errors/add-issue-to-collection-response-body-error2.ts): A field the rules refuse, a variant of another issue, or an issue not released yet. Status code `422`. Applicable to 1 of 105 methods.*
-* [`AddIssueToCollectionResponseBodyError3`](./src/models/errors/add-issue-to-collection-response-body-error3.ts): A field the rules refuse, a variant of another issue, or an issue not released yet. Status code `422`. Applicable to 1 of 105 methods.*
-* [`RemoveIssueFromCollectionUnprocessableEntityError`](./src/models/errors/remove-issue-from-collection-unprocessable-entity-error.ts): A variant that does not exist, or a collection item ID that is not an integer. Status code `422`. Applicable to 1 of 105 methods.*
-* [`UpdateCollectionItemResponseBodyUnprocessableEntityError1`](./src/models/errors/update-collection-item-response-body-unprocessable-entity-error1.ts): A field the rules refuse, a variant of another issue, or `is_read` on an issue not released yet (the copy is still updated). Status code `422`. Applicable to 1 of 105 methods.*
-* [`UpdateCollectionItemResponseBodyUnprocessableEntityError2`](./src/models/errors/update-collection-item-response-body-unprocessable-entity-error2.ts): A field the rules refuse, a variant of another issue, or `is_read` on an issue not released yet (the copy is still updated). Status code `422`. Applicable to 1 of 105 methods.*
-* [`UpdateCollectionItemResponseBodyUnprocessableEntityError3`](./src/models/errors/update-collection-item-response-body-unprocessable-entity-error3.ts): A field the rules refuse, a variant of another issue, or `is_read` on an issue not released yet (the copy is still updated). Status code `422`. Applicable to 1 of 105 methods.*
-* [`LendACopyOutUnprocessableEntityError`](./src/models/errors/lend-a-copy-out-unprocessable-entity-error.ts): A field the rules refuse. Status code `422`. Applicable to 1 of 105 methods.*
-* [`MarkTheCopysOpenLoanReturnedUnprocessableEntityError`](./src/models/errors/mark-the-copys-open-loan-returned-unprocessable-entity-error.ts): A `returned_at` that is not a date. Status code `422`. Applicable to 1 of 105 methods.*
-* [`FollowContentUnprocessableEntityError`](./src/models/errors/follow-content-unprocessable-entity-error.ts): The body fails its rules, or the member is following themselves. Status code `422`. Applicable to 1 of 105 methods.*
-* [`CreateListUnprocessableEntityError`](./src/models/errors/create-list-unprocessable-entity-error.ts): The body failed validation. Status code `422`. Applicable to 1 of 105 methods.*
-* [`UpdateListUnprocessableEntityError`](./src/models/errors/update-list-unprocessable-entity-error.ts): The body failed validation. Status code `422`. Applicable to 1 of 105 methods.*
-* [`LikeListOrReactToItUnprocessableEntityError`](./src/models/errors/like-list-or-react-to-it-unprocessable-entity-error.ts): Unknown reaction. Status code `422`. Applicable to 1 of 105 methods.*
-* [`OpenAListToAnyTypeUnprocessableEntityError`](./src/models/errors/open-a-list-to-any-type-unprocessable-entity-error.ts): Not convertible. Status code `422`. Applicable to 1 of 105 methods.*
-* [`StopAListUpdatingItselfUnprocessableEntityError`](./src/models/errors/stop-a-list-updating-itself-unprocessable-entity-error.ts): Not rule-built. Status code `422`. Applicable to 1 of 105 methods.*
-* [`MergeAListIntoThisOneUnprocessableEntityError`](./src/models/errors/merge-a-list-into-this-one-unprocessable-entity-error.ts): The body failed validation, or the merge is refused (an empty source, the item cap). Status code `422`. Applicable to 1 of 105 methods.*
-* [`AddItemToListUnprocessableEntityError`](./src/models/errors/add-item-to-list-unprocessable-entity-error.ts): The body failed validation. Status code `422`. Applicable to 1 of 105 methods.*
-* [`ReorderItemsUnprocessableEntityError`](./src/models/errors/reorder-items-unprocessable-entity-error.ts): The body failed validation. Status code `422`. Applicable to 1 of 105 methods.*
-* [`LookupByUPCUnprocessableEntityError`](./src/models/errors/lookup-by-upc-unprocessable-entity-error.ts): Invalid UPC. Status code `422`. Applicable to 1 of 105 methods.*
-* [`LookupByISBNUnprocessableEntityError`](./src/models/errors/lookup-by-isbn-unprocessable-entity-error.ts): Invalid ISBN. Status code `422`. Applicable to 1 of 105 methods.*
-* [`LookupByDistributorCodeUnprocessableEntityError`](./src/models/errors/lookup-by-distributor-code-unprocessable-entity-error.ts): Not a Lunar or Universal Code. Status code `422`. Applicable to 1 of 105 methods.*
-* [`FOCDeadlinesUnprocessableEntityError`](./src/models/errors/foc-deadlines-unprocessable-entity-error.ts): A query parameter out of range. Status code `422`. Applicable to 1 of 105 methods.*
-* [`FollowUpdatesUnprocessableEntityError`](./src/models/errors/follow-updates-unprocessable-entity-error.ts): A query parameter out of range. Status code `422`. Applicable to 1 of 105 methods.*
-* [`Upcoming1IssuesUnprocessableEntityError`](./src/models/errors/upcoming1-issues-unprocessable-entity-error.ts): A query parameter out of range. Status code `422`. Applicable to 1 of 105 methods.*
-* [`LookUpAnIssueByCoverPhotoUnprocessableEntityError`](./src/models/errors/look-up-an-issue-by-cover-photo-unprocessable-entity-error.ts): No photo, not an image, not one of the listed types, over 5MB, or sent as a part with no file name, which is read as text. Status code `422`. Applicable to 1 of 105 methods.*
-* [`ServiceUnavailableError`](./src/models/errors/service-unavailable-error.ts): Cover matching is unavailable right now. Status code `503`. Applicable to 1 of 105 methods.*
+* [`CheckFollowStatusBadRequestError`](./src/models/errors/check-follow-status-bad-request-error.ts): A type that is not followable. Status code `400`. Applicable to 1 of 106 methods.*
+* [`AddIssueToCollectionBadRequestError`](./src/models/errors/add-issue-to-collection-bad-request-error.ts): An `Idempotency-Key` that is not a UUID. Status code `400`. Applicable to 1 of 106 methods.*
+* [`UnfollowContentBadRequestError`](./src/models/errors/unfollow-content-bad-request-error.ts): A type that is not followable. Status code `400`. Applicable to 1 of 106 methods.*
+* [`ExchangeAConnectCodeForATokenBadRequestError`](./src/models/errors/exchange-a-connect-code-for-a-token-bad-request-error.ts): The request could not be processed: an OAuth error and its description. Status code `400`. Applicable to 1 of 106 methods.*
+* [`ViewYourReadingGoalUnauthorizedError`](./src/models/errors/view-your-reading-goal-unauthorized-error.ts): The request could not be processed. Status code `401`. Applicable to 1 of 106 methods.*
+* [`ViewYearlyReadingStatisticsUnauthorizedError`](./src/models/errors/view-yearly-reading-statistics-unauthorized-error.ts): The request could not be processed. Status code `401`. Applicable to 1 of 106 methods.*
+* [`ViewYourMonthlyReadingCalendarUnauthorizedError`](./src/models/errors/view-your-monthly-reading-calendar-unauthorized-error.ts): The request could not be processed. Status code `401`. Applicable to 1 of 106 methods.*
+* [`GetTheAuthenticatedUserForbiddenError`](./src/models/errors/get-the-authenticated-user-forbidden-error.ts): The token holds neither read:user nor read:showcase. Status code `403`. Applicable to 1 of 106 methods.*
+* [`ListFollowsForbiddenError`](./src/models/errors/list-follows-forbidden-error.ts): The token lacks the read:user ability. Status code `403`. Applicable to 1 of 106 methods.*
+* [`GetActivityFeedForbiddenError`](./src/models/errors/get-activity-feed-forbidden-error.ts): The token lacks the read:user ability. Status code `403`. Applicable to 1 of 106 methods.*
+* [`CheckFollowStatusForbiddenError`](./src/models/errors/check-follow-status-forbidden-error.ts): The token lacks the read:public ability. Status code `403`. Applicable to 1 of 106 methods.*
+* [`ListReadStatusForbiddenError`](./src/models/errors/list-read-status-forbidden-error.ts): The token holds neither read:user nor read:showcase. Status code `403`. Applicable to 1 of 106 methods.*
+* [`ListWishlistForbiddenError`](./src/models/errors/list-wishlist-forbidden-error.ts): The token holds neither read:user nor read:showcase. Status code `403`. Applicable to 1 of 106 methods.*
+* [`ListCollectionForbiddenError`](./src/models/errors/list-collection-forbidden-error.ts): The token holds neither read:user nor read:showcase. Status code `403`. Applicable to 1 of 106 methods.*
+* [`CheckIssueInCollectionForbiddenError`](./src/models/errors/check-issue-in-collection-forbidden-error.ts): The token does not hold read:user. Status code `403`. Applicable to 1 of 106 methods.*
+* [`ListPullListForbiddenError`](./src/models/errors/list-pull-list-forbidden-error.ts): The token holds neither read:user nor read:showcase. Status code `403`. Applicable to 1 of 106 methods.*
+* [`GetPullListIssueCoversForbiddenError`](./src/models/errors/get-pull-list-issue-covers-forbidden-error.ts): The token does not hold read:user. Status code `403`. Applicable to 1 of 106 methods.*
+* [`SetPullListIssueCoversForbiddenError`](./src/models/errors/set-pull-list-issue-covers-forbidden-error.ts): The token holds neither write:pull-list nor write:lists. Status code `403`. Applicable to 1 of 106 methods.*
+* [`ListCollectionFieldsForbiddenError`](./src/models/errors/list-collection-fields-forbidden-error.ts): The token does not hold read:user. Status code `403`. Applicable to 1 of 106 methods.*
+* [`MarkAsReadForbiddenError`](./src/models/errors/mark-as-read-forbidden-error.ts): The token holds neither write:read-status nor write:lists. Status code `403`. Applicable to 1 of 106 methods.*
+* [`MarkAsUnreadForbiddenError`](./src/models/errors/mark-as-unread-forbidden-error.ts): The token holds neither write:read-status nor write:lists. Status code `403`. Applicable to 1 of 106 methods.*
+* [`EditReadingDateForbiddenError`](./src/models/errors/edit-reading-date-forbidden-error.ts): The token holds neither write:read-status nor write:lists. Status code `403`. Applicable to 1 of 106 methods.*
+* [`AddToWishlistForbiddenError`](./src/models/errors/add-to-wishlist-forbidden-error.ts): The token holds neither write:wishlist nor write:lists. Status code `403`. Applicable to 1 of 106 methods.*
+* [`RemoveFromWishlistForbiddenError`](./src/models/errors/remove-from-wishlist-forbidden-error.ts): The token holds neither write:wishlist nor write:lists. Status code `403`. Applicable to 1 of 106 methods.*
+* [`AddToPullListForbiddenError`](./src/models/errors/add-to-pull-list-forbidden-error.ts): The token holds neither write:pull-list nor write:lists. Status code `403`. Applicable to 1 of 106 methods.*
+* [`RemoveFromPullListForbiddenError`](./src/models/errors/remove-from-pull-list-forbidden-error.ts): The token holds neither write:pull-list nor write:lists. Status code `403`. Applicable to 1 of 106 methods.*
+* [`UpdatePullListItemForbiddenError`](./src/models/errors/update-pull-list-item-forbidden-error.ts): The token holds neither write:pull-list nor write:lists. Status code `403`. Applicable to 1 of 106 methods.*
+* [`AddIssueToCollectionForbiddenError`](./src/models/errors/add-issue-to-collection-forbidden-error.ts): The token holds neither write:collection nor write:lists, or `custom_fields` sets a value and the user has no PRO (`pro_required`). Status code `403`. Applicable to 1 of 106 methods.*
+* [`RemoveIssueFromCollectionForbiddenError`](./src/models/errors/remove-issue-from-collection-forbidden-error.ts): The token holds neither write:collection nor write:lists. Status code `403`. Applicable to 1 of 106 methods.*
+* [`UpdateCollectionItemForbiddenError`](./src/models/errors/update-collection-item-forbidden-error.ts): The token holds neither write:collection nor write:lists, or `custom_fields` sets a value and the user has no PRO (`pro_required`). Status code `403`. Applicable to 1 of 106 methods.*
+* [`LendACopyOutForbiddenError`](./src/models/errors/lend-a-copy-out-forbidden-error.ts): The token holds neither write:collection nor write:lists. Status code `403`. Applicable to 1 of 106 methods.*
+* [`MarkTheCopysOpenLoanReturnedForbiddenError`](./src/models/errors/mark-the-copys-open-loan-returned-forbidden-error.ts): The token holds neither write:collection nor write:lists. Status code `403`. Applicable to 1 of 106 methods.*
+* [`FollowContentForbiddenError`](./src/models/errors/follow-content-forbidden-error.ts): The token holds neither write:follows nor write:lists, or the profile is private or a block stands between the two members (the body names `code`). Status code `403`. Applicable to 1 of 106 methods.*
+* [`UnfollowContentForbiddenError`](./src/models/errors/unfollow-content-forbidden-error.ts): The token holds neither write:follows nor write:lists. Status code `403`. Applicable to 1 of 106 methods.*
+* [`ViewYourReadingGoalForbiddenError`](./src/models/errors/view-your-reading-goal-forbidden-error.ts): The token holds neither read:user nor read:showcase. Status code `403`. Applicable to 1 of 106 methods.*
+* [`ViewYearlyReadingStatisticsForbiddenError`](./src/models/errors/view-yearly-reading-statistics-forbidden-error.ts): The token holds neither read:user nor read:showcase, or the member has no Pro. Status code `403`. Applicable to 1 of 106 methods.*
+* [`ViewYourMonthlyReadingCalendarForbiddenError`](./src/models/errors/view-your-monthly-reading-calendar-forbidden-error.ts): The token holds neither read:user nor read:showcase, or the member has no Pro. Status code `403`. Applicable to 1 of 106 methods.*
+* [`ViewYourUnfinishedComicsFromTheVerseDBReaderForbiddenError`](./src/models/errors/view-your-unfinished-comics-from-the-verse-db-reader-forbidden-error.ts): The token holds neither read:user nor read:showcase. Status code `403`. Applicable to 1 of 106 methods.*
+* [`BrowseListsForbiddenError`](./src/models/errors/browse-lists-forbidden-error.ts): The token lacks the read:public ability. Status code `403`. Applicable to 1 of 106 methods.*
+* [`CreateListForbiddenError`](./src/models/errors/create-list-forbidden-error.ts): The token holds neither write:list nor write:lists, or a free account already has its ten lists. Status code `403`. Applicable to 1 of 106 methods.*
+* [`BrowseSystemListsForbiddenError`](./src/models/errors/browse-system-lists-forbidden-error.ts): The token lacks the read:public ability. Status code `403`. Applicable to 1 of 106 methods.*
+* [`GetUsersListsForbiddenError`](./src/models/errors/get-users-lists-forbidden-error.ts): The token lacks the read:public ability. Status code `403`. Applicable to 1 of 106 methods.*
+* [`GetListForbiddenError`](./src/models/errors/get-list-forbidden-error.ts): The token lacks the read:public ability; the list is private or a draft and the token may not read its owner's private data (`read:user` on the owner's own token); the list is for Pro members; or the request sent `owned`, `read`, `reviewed`, `alert_filter`, `item_ids` or `alert_id`, which only the app's own API reads. Status code `403`. Applicable to 1 of 106 methods.*
+* [`UpdateListForbiddenError`](./src/models/errors/update-list-forbidden-error.ts): The list is not yours to update, or the token holds neither write:list nor write:lists. Status code `403`. Applicable to 1 of 106 methods.*
+* [`DeleteListForbiddenError`](./src/models/errors/delete-list-forbidden-error.ts): The token holds neither write:list nor write:lists, the list is not yours, or it is your wishlist. Status code `403`. Applicable to 1 of 106 methods.*
+* [`SaveListForbiddenError`](./src/models/errors/save-list-forbidden-error.ts): The token holds neither write:list nor write:lists, or the list is your own or private. Status code `403`. Applicable to 1 of 106 methods.*
+* [`UnsaveListForbiddenError`](./src/models/errors/unsave-list-forbidden-error.ts): The token holds neither write:list nor write:lists. Status code `403`. Applicable to 1 of 106 methods.*
+* [`LikeListOrReactToItForbiddenError`](./src/models/errors/like-list-or-react-to-it-forbidden-error.ts): The token holds neither write:list nor write:lists, or the list is your own or private. Status code `403`. Applicable to 1 of 106 methods.*
+* [`UnlikeListForbiddenError`](./src/models/errors/unlike-list-forbidden-error.ts): The token holds neither write:list nor write:lists. Status code `403`. Applicable to 1 of 106 methods.*
+* [`OpenAListToAnyTypeForbiddenError`](./src/models/errors/open-a-list-to-any-type-forbidden-error.ts): The token holds neither write:list nor write:lists, or the list is not yours. Status code `403`. Applicable to 1 of 106 methods.*
+* [`StopAListUpdatingItselfForbiddenError`](./src/models/errors/stop-a-list-updating-itself-forbidden-error.ts): The token holds neither write:list nor write:lists, or the list is not yours. Status code `403`. Applicable to 1 of 106 methods.*
+* [`MergeAListIntoThisOneForbiddenError`](./src/models/errors/merge-a-list-into-this-one-forbidden-error.ts): The token holds neither write:list nor write:lists, or either list is not yours to merge. Status code `403`. Applicable to 1 of 106 methods.*
+* [`AddItemToListForbiddenError`](./src/models/errors/add-item-to-list-forbidden-error.ts): The list is not yours to change or is built by a rule, the token holds neither write:list nor write:lists, or the list is at its item limit. Status code `403`. Applicable to 1 of 106 methods.*
+* [`RemoveItemFromListForbiddenError`](./src/models/errors/remove-item-from-list-forbidden-error.ts): The token holds neither write:list nor write:lists, or the list is not yours to change. Status code `403`. Applicable to 1 of 106 methods.*
+* [`ReorderItemsForbiddenError`](./src/models/errors/reorder-items-forbidden-error.ts): The list is not yours, is not ranked or is built by a rule, or the token holds neither write:list nor write:lists. Status code `403`. Applicable to 1 of 106 methods.*
+* [`ListKeyIssueReasonsForbiddenError`](./src/models/errors/list-key-issue-reasons-forbidden-error.ts): The token lacks the read:public ability. Status code `403`. Applicable to 1 of 106 methods.*
+* [`ListUniversesForbiddenError`](./src/models/errors/list-universes-forbidden-error.ts): The token lacks the read:public ability. Status code `403`. Applicable to 1 of 106 methods.*
+* [`GetASpecificUniverseForbiddenError`](./src/models/errors/get-a-specific-universe-forbidden-error.ts): The token lacks the read:public ability. Status code `403`. Applicable to 1 of 106 methods.*
+* [`ListCharactersForbiddenError`](./src/models/errors/list-characters-forbidden-error.ts): The token lacks the read:public ability. Status code `403`. Applicable to 1 of 106 methods.*
+* [`GetCharacterDetailsForbiddenError`](./src/models/errors/get-character-details-forbidden-error.ts): The token lacks the read:public ability. Status code `403`. Applicable to 1 of 106 methods.*
+* [`GetCharacterSeriesForbiddenError`](./src/models/errors/get-character-series-forbidden-error.ts): The token lacks the read:public ability. Status code `403`. Applicable to 1 of 106 methods.*
+* [`GetCharacterIssuesForbiddenError`](./src/models/errors/get-character-issues-forbidden-error.ts): The token lacks the read:public ability. Status code `403`. Applicable to 1 of 106 methods.*
+* [`GetCharacterTeamsForbiddenError`](./src/models/errors/get-character-teams-forbidden-error.ts): The token lacks the read:public ability. Status code `403`. Applicable to 1 of 106 methods.*
+* [`ListCreatorsForbiddenError`](./src/models/errors/list-creators-forbidden-error.ts): The token lacks the read:public ability. Status code `403`. Applicable to 1 of 106 methods.*
+* [`GetCreatorDetailsForbiddenError`](./src/models/errors/get-creator-details-forbidden-error.ts): The token lacks the read:public ability. Status code `403`. Applicable to 1 of 106 methods.*
+* [`GetCreatorsIssuesForbiddenError`](./src/models/errors/get-creators-issues-forbidden-error.ts): The token lacks the read:public ability. Status code `403`. Applicable to 1 of 106 methods.*
+* [`GetCreatorsSeriesForbiddenError`](./src/models/errors/get-creators-series-forbidden-error.ts): The token lacks the read:public ability. Status code `403`. Applicable to 1 of 106 methods.*
+* [`GetCreatorsBlogPostsForbiddenError`](./src/models/errors/get-creators-blog-posts-forbidden-error.ts): The token lacks the read:public ability. Status code `403`. Applicable to 1 of 106 methods.*
+* [`ListAllStoryArcsWithOptionalSearchForbiddenError`](./src/models/errors/list-all-story-arcs-with-optional-search-forbidden-error.ts): The token lacks the read:public ability. Status code `403`. Applicable to 1 of 106 methods.*
+* [`GetStoryArcsForASpecificIssueForbiddenError`](./src/models/errors/get-story-arcs-for-a-specific-issue-forbidden-error.ts): The token lacks the read:public ability. Status code `403`. Applicable to 1 of 106 methods.*
+* [`GetIssuesForAStoryArcForbiddenError`](./src/models/errors/get-issues-for-a-story-arc-forbidden-error.ts): The token lacks the read:public ability. Status code `403`. Applicable to 1 of 106 methods.*
+* [`GetStoryArcDetailForbiddenError`](./src/models/errors/get-story-arc-detail-forbidden-error.ts): The token lacks the read:public ability. Status code `403`. Applicable to 1 of 106 methods.*
+* [`GetStoryArcsForASpecificCharacterForbiddenError`](./src/models/errors/get-story-arcs-for-a-specific-character-forbidden-error.ts): The token lacks the read:public ability. Status code `403`. Applicable to 1 of 106 methods.*
+* [`GetStoryArcsForASpecificUniverseForbiddenError`](./src/models/errors/get-story-arcs-for-a-specific-universe-forbidden-error.ts): The token lacks the read:public ability. Status code `403`. Applicable to 1 of 106 methods.*
+* [`ListAllTeamsWithOptionalSearchForbiddenError`](./src/models/errors/list-all-teams-with-optional-search-forbidden-error.ts): The token lacks the read:public ability. Status code `403`. Applicable to 1 of 106 methods.*
+* [`GetASpecificTeamForbiddenError`](./src/models/errors/get-a-specific-team-forbidden-error.ts): The token lacks the read:public ability. Status code `403`. Applicable to 1 of 106 methods.*
+* [`GetCharactersForASpecificTeammembersForbiddenError`](./src/models/errors/get-characters-for-a-specific-teammembers-forbidden-error.ts): The token lacks the read:public ability. Status code `403`. Applicable to 1 of 106 methods.*
+* [`GetSeriesForASpecificTeamForbiddenError`](./src/models/errors/get-series-for-a-specific-team-forbidden-error.ts): The token lacks the read:public ability. Status code `403`. Applicable to 1 of 106 methods.*
+* [`GetIssuesForASpecificTeamForbiddenError`](./src/models/errors/get-issues-for-a-specific-team-forbidden-error.ts): The token lacks the read:public ability. Status code `403`. Applicable to 1 of 106 methods.*
+* [`ListEventsForbiddenError`](./src/models/errors/list-events-forbidden-error.ts): The token lacks the read:public ability. Status code `403`. Applicable to 1 of 106 methods.*
+* [`GetAnEventForbiddenError`](./src/models/errors/get-an-event-forbidden-error.ts): The token lacks the read:public ability. Status code `403`. Applicable to 1 of 106 methods.*
+* [`ListAllPodcastsWithOptionalSearchForbiddenError`](./src/models/errors/list-all-podcasts-with-optional-search-forbidden-error.ts): The token lacks the read:public ability. Status code `403`. Applicable to 1 of 106 methods.*
+* [`GetASpecificPodcastForbiddenError`](./src/models/errors/get-a-specific-podcast-forbidden-error.ts): The token lacks the read:public ability. Status code `403`. Applicable to 1 of 106 methods.*
+* [`GetImprintDetailsForbiddenError`](./src/models/errors/get-imprint-details-forbidden-error.ts): The token lacks the read:public ability. Status code `403`. Applicable to 1 of 106 methods.*
+* [`ListImprintsForbiddenError`](./src/models/errors/list-imprints-forbidden-error.ts): The token lacks the read:public ability. Status code `403`. Applicable to 1 of 106 methods.*
+* [`GetASpecificTitleForbiddenError`](./src/models/errors/get-a-specific-title-forbidden-error.ts): The token lacks the read:public ability. Status code `403`. Applicable to 1 of 106 methods.*
+* [`ListTitlesForbiddenError`](./src/models/errors/list-titles-forbidden-error.ts): The token lacks the read:public ability. Status code `403`. Applicable to 1 of 106 methods.*
+* [`GetPublisherDetailsForbiddenError`](./src/models/errors/get-publisher-details-forbidden-error.ts): The token lacks the read:public ability. Status code `403`. Applicable to 1 of 106 methods.*
+* [`ListAllPublishersWithOptionalSearchForbiddenError`](./src/models/errors/list-all-publishers-with-optional-search-forbidden-error.ts): The token lacks the read:public ability. Status code `403`. Applicable to 1 of 106 methods.*
+* [`ListSeriesForbiddenError`](./src/models/errors/list-series-forbidden-error.ts): The token lacks the read:public ability. Status code `403`. Applicable to 1 of 106 methods.*
+* [`GetSeriesIssuesForbiddenError`](./src/models/errors/get-series-issues-forbidden-error.ts): The token lacks the read:public ability. Status code `403`. Applicable to 1 of 106 methods.*
+* [`GetSeriesDetailsForbiddenError`](./src/models/errors/get-series-details-forbidden-error.ts): The token lacks the read:public ability. Status code `403`. Applicable to 1 of 106 methods.*
+* [`GetSeriesCreatorsForbiddenError`](./src/models/errors/get-series-creators-forbidden-error.ts): The token lacks the read:public ability. Status code `403`. Applicable to 1 of 106 methods.*
+* [`GetSeriesCharactersForbiddenError`](./src/models/errors/get-series-characters-forbidden-error.ts): The token lacks the read:public ability. Status code `403`. Applicable to 1 of 106 methods.*
+* [`GetIssueVariantsForbiddenError`](./src/models/errors/get-issue-variants-forbidden-error.ts): The token lacks the read:public ability. Status code `403`. Applicable to 1 of 106 methods.*
+* [`GetIssueDetailsForbiddenError`](./src/models/errors/get-issue-details-forbidden-error.ts): The token lacks the read:public ability. Status code `403`. Applicable to 1 of 106 methods.*
+* [`ListIssuesForbiddenError`](./src/models/errors/list-issues-forbidden-error.ts): The token lacks the read:public ability. Status code `403`. Applicable to 1 of 106 methods.*
+* [`GetVariantDetailsForbiddenError`](./src/models/errors/get-variant-details-forbidden-error.ts): The token lacks the read:public ability. Status code `403`. Applicable to 1 of 106 methods.*
+* [`GetKeyIssueReasonsForbiddenError`](./src/models/errors/get-key-issue-reasons-forbidden-error.ts): The token lacks the read:public ability. Status code `403`. Applicable to 1 of 106 methods.*
+* [`GetIssueCreatorsForbiddenError`](./src/models/errors/get-issue-creators-forbidden-error.ts): The token lacks the read:public ability. Status code `403`. Applicable to 1 of 106 methods.*
+* [`GetIssueCharactersForbiddenError`](./src/models/errors/get-issue-characters-forbidden-error.ts): The token lacks the read:public ability. Status code `403`. Applicable to 1 of 106 methods.*
+* [`LookupByUPCForbiddenError`](./src/models/errors/lookup-by-upc-forbidden-error.ts): The token lacks the `lookup:barcode` ability. Status code `403`. Applicable to 1 of 106 methods.*
+* [`LookupByISBNForbiddenError`](./src/models/errors/lookup-by-isbn-forbidden-error.ts): The token lacks the `lookup:barcode` ability. Status code `403`. Applicable to 1 of 106 methods.*
+* [`LookupByDistributorCodeForbiddenError`](./src/models/errors/lookup-by-distributor-code-forbidden-error.ts): The token lacks the `lookup:barcode` ability. Status code `403`. Applicable to 1 of 106 methods.*
+* [`ListComicShopsForbiddenError`](./src/models/errors/list-comic-shops-forbidden-error.ts): The token lacks the read:public ability. Status code `403`. Applicable to 1 of 106 methods.*
+* [`GetAComicShopForbiddenError`](./src/models/errors/get-a-comic-shop-forbidden-error.ts): The token lacks the read:public ability. Status code `403`. Applicable to 1 of 106 methods.*
+* [`FOCDeadlinesForbiddenError`](./src/models/errors/foc-deadlines-forbidden-error.ts): The token lacks the read:public ability. Status code `403`. Applicable to 1 of 106 methods.*
+* [`FollowUpdatesForbiddenError`](./src/models/errors/follow-updates-forbidden-error.ts): A token without `read:user`. Status code `403`. Applicable to 1 of 106 methods.*
+* [`Upcoming1IssuesForbiddenError`](./src/models/errors/upcoming1-issues-forbidden-error.ts): The token lacks the read:public ability. Status code `403`. Applicable to 1 of 106 methods.*
+* [`GetIssueMarketDataForbiddenError`](./src/models/errors/get-issue-market-data-forbidden-error.ts): Available only to VerseDB Developers plans ([see plans](https://developers.versedb.com/#plans)). The token is not a VerseDB Developers key. Status code `403`. Applicable to 1 of 106 methods.*
+* [`GetVariantMarketDataForbiddenError`](./src/models/errors/get-variant-market-data-forbidden-error.ts): Available only to VerseDB Developers plans ([see plans](https://developers.versedb.com/#plans)). The token is not a VerseDB Developers key. Status code `403`. Applicable to 1 of 106 methods.*
+* [`LookUpAnIssueByCoverPhotoForbiddenError`](./src/models/errors/look-up-an-issue-by-cover-photo-forbidden-error.ts): The token lacks the `read:public` ability. Status code `403`. Applicable to 1 of 106 methods.*
+* [`CheckFollowStatusNotFoundError`](./src/models/errors/check-follow-status-not-found-error.ts): No live entity of this type has this ID. Status code `404`. Applicable to 1 of 106 methods.*
+* [`GetPullListIssueCoversNotFoundError`](./src/models/errors/get-pull-list-issue-covers-not-found-error.ts): The issue's series is not on the user's pull list. Status code `404`. Applicable to 1 of 106 methods.*
+* [`SetPullListIssueCoversNotFoundError`](./src/models/errors/set-pull-list-issue-covers-not-found-error.ts): No live issue has this ID, or its series is not on the user's pull list (`This series is not in your pull list`). Status code `404`. Applicable to 1 of 106 methods.*
+* [`MarkAsReadNotFoundError`](./src/models/errors/mark-as-read-not-found-error.ts): No live issue has this ID. Status code `404`. Applicable to 1 of 106 methods.*
+* [`MarkAsUnreadNotFoundError`](./src/models/errors/mark-as-unread-not-found-error.ts): No live issue has this ID. Status code `404`. Applicable to 1 of 106 methods.*
+* [`EditReadingDateNotFoundError`](./src/models/errors/edit-reading-date-not-found-error.ts): No live issue has this ID. Status code `404`. Applicable to 1 of 106 methods.*
+* [`AddToWishlistNotFoundError`](./src/models/errors/add-to-wishlist-not-found-error.ts): No live issue has this ID. Status code `404`. Applicable to 1 of 106 methods.*
+* [`RemoveFromWishlistNotFoundError`](./src/models/errors/remove-from-wishlist-not-found-error.ts): No live issue has this ID. Status code `404`. Applicable to 1 of 106 methods.*
+* [`AddToPullListNotFoundError`](./src/models/errors/add-to-pull-list-not-found-error.ts): The series is deleted. Status code `404`. Applicable to 1 of 106 methods.*
+* [`RemoveFromPullListNotFoundError`](./src/models/errors/remove-from-pull-list-not-found-error.ts): No live series has this ID. Status code `404`. Applicable to 1 of 106 methods.*
+* [`UpdatePullListItemNotFoundError`](./src/models/errors/update-pull-list-item-not-found-error.ts): No live series has this ID, or it is not on the user's pull list (`Pull list entry not found.`). Status code `404`. Applicable to 1 of 106 methods.*
+* [`AddIssueToCollectionNotFoundError`](./src/models/errors/add-issue-to-collection-not-found-error.ts): No live issue has this ID. Status code `404`. Applicable to 1 of 106 methods.*
+* [`RemoveIssueFromCollectionResponseBodyError1`](./src/models/errors/remove-issue-from-collection-response-body-error1.ts): No live issue has this ID (`message`), or the user holds no such copy of it (`error`). Status code `404`. Applicable to 1 of 106 methods.*
+* [`RemoveIssueFromCollectionResponseBodyError2`](./src/models/errors/remove-issue-from-collection-response-body-error2.ts): No live issue has this ID (`message`), or the user holds no such copy of it (`error`). Status code `404`. Applicable to 1 of 106 methods.*
+* [`UpdateCollectionItemResponseBodyNotFoundError1`](./src/models/errors/update-collection-item-response-body-not-found-error1.ts): No live issue has this ID (`message`), or the user holds no such copy of it (`error`). Status code `404`. Applicable to 1 of 106 methods.*
+* [`UpdateCollectionItemResponseBodyNotFoundError2`](./src/models/errors/update-collection-item-response-body-not-found-error2.ts): No live issue has this ID (`message`), or the user holds no such copy of it (`error`). Status code `404`. Applicable to 1 of 106 methods.*
+* [`LendACopyOutNotFoundError`](./src/models/errors/lend-a-copy-out-not-found-error.ts): No collection item has this ID, or the user does not own it (`Collection item not found.`). Status code `404`. Applicable to 1 of 106 methods.*
+* [`MarkTheCopysOpenLoanReturnedNotFoundError`](./src/models/errors/mark-the-copys-open-loan-returned-not-found-error.ts): No collection item has this ID, the user does not own it, or it is not on loan. Status code `404`. Applicable to 1 of 106 methods.*
+* [`FollowContentNotFoundError`](./src/models/errors/follow-content-not-found-error.ts): No live entity of this type has this ID. Status code `404`. Applicable to 1 of 106 methods.*
+* [`UnfollowContentNotFoundError`](./src/models/errors/unfollow-content-not-found-error.ts): No live entity of this type has this ID. Status code `404`. Applicable to 1 of 106 methods.*
+* [`CreateListNotFoundError`](./src/models/errors/create-list-not-found-error.ts): No live issue has this ID. Status code `404`. Applicable to 1 of 106 methods.*
+* [`GetUsersListsNotFoundError`](./src/models/errors/get-users-lists-not-found-error.ts): You blocked this user, or they blocked you. Status code `404`. Applicable to 1 of 106 methods.*
+* [`GetListNotFoundError`](./src/models/errors/get-list-not-found-error.ts): No such list, or you blocked its owner, or they blocked you. Status code `404`. Applicable to 1 of 106 methods.*
+* [`UpdateListNotFoundError`](./src/models/errors/update-list-not-found-error.ts): No live list has this ID. Status code `404`. Applicable to 1 of 106 methods.*
+* [`DeleteListNotFoundError`](./src/models/errors/delete-list-not-found-error.ts): No live list has this ID. Status code `404`. Applicable to 1 of 106 methods.*
+* [`SaveListNotFoundError`](./src/models/errors/save-list-not-found-error.ts): No live list has this ID. Status code `404`. Applicable to 1 of 106 methods.*
+* [`UnsaveListNotFoundError`](./src/models/errors/unsave-list-not-found-error.ts): No live list has this ID. Status code `404`. Applicable to 1 of 106 methods.*
+* [`LikeListOrReactToItNotFoundError`](./src/models/errors/like-list-or-react-to-it-not-found-error.ts): No live list has this ID. Status code `404`. Applicable to 1 of 106 methods.*
+* [`UnlikeListNotFoundError`](./src/models/errors/unlike-list-not-found-error.ts): No live list has this ID. Status code `404`. Applicable to 1 of 106 methods.*
+* [`OpenAListToAnyTypeNotFoundError`](./src/models/errors/open-a-list-to-any-type-not-found-error.ts): No live list has this ID. Status code `404`. Applicable to 1 of 106 methods.*
+* [`StopAListUpdatingItselfNotFoundError`](./src/models/errors/stop-a-list-updating-itself-not-found-error.ts): No live list has this ID. Status code `404`. Applicable to 1 of 106 methods.*
+* [`MergeAListIntoThisOneNotFoundError`](./src/models/errors/merge-a-list-into-this-one-not-found-error.ts): No live list has this ID (`Source list not found.` when it is the source that is gone). Status code `404`. Applicable to 1 of 106 methods.*
+* [`AddItemToListNotFoundError`](./src/models/errors/add-item-to-list-not-found-error.ts): No live list has this ID. Status code `404`. Applicable to 1 of 106 methods.*
+* [`RemoveItemFromListNotFoundError`](./src/models/errors/remove-item-from-list-not-found-error.ts): No live list or no list item has this ID, or the item belongs to another list (`Item does not belong to this list.`). Status code `404`. Applicable to 1 of 106 methods.*
+* [`ReorderItemsNotFoundError`](./src/models/errors/reorder-items-not-found-error.ts): No live list has this ID. Status code `404`. Applicable to 1 of 106 methods.*
+* [`GetCharacterDetailsNotFoundError`](./src/models/errors/get-character-details-not-found-error.ts): Not Found. Status code `404`. Applicable to 1 of 106 methods.*
+* [`GetCharacterSeriesNotFoundError`](./src/models/errors/get-character-series-not-found-error.ts): Not Found. Status code `404`. Applicable to 1 of 106 methods.*
+* [`GetCharacterIssuesNotFoundError`](./src/models/errors/get-character-issues-not-found-error.ts): Not Found. Status code `404`. Applicable to 1 of 106 methods.*
+* [`GetCharacterTeamsNotFoundError`](./src/models/errors/get-character-teams-not-found-error.ts): Not Found. Status code `404`. Applicable to 1 of 106 methods.*
+* [`GetCreatorDetailsNotFoundError`](./src/models/errors/get-creator-details-not-found-error.ts): Not Found. Status code `404`. Applicable to 1 of 106 methods.*
+* [`GetIssuesForAStoryArcNotFoundError`](./src/models/errors/get-issues-for-a-story-arc-not-found-error.ts): Not Found. Status code `404`. Applicable to 1 of 106 methods.*
+* [`GetStoryArcsForASpecificCharacterNotFoundError`](./src/models/errors/get-story-arcs-for-a-specific-character-not-found-error.ts): Not Found. Status code `404`. Applicable to 1 of 106 methods.*
+* [`GetASpecificTeamNotFoundError`](./src/models/errors/get-a-specific-team-not-found-error.ts): Not Found. Status code `404`. Applicable to 1 of 106 methods.*
+* [`GetAnEventNotFoundError`](./src/models/errors/get-an-event-not-found-error.ts): An archived event. Status code `404`. Applicable to 1 of 106 methods.*
+* [`GetASpecificPodcastNotFoundError`](./src/models/errors/get-a-specific-podcast-not-found-error.ts): Not Found. Status code `404`. Applicable to 1 of 106 methods.*
+* [`GetASpecificTitleNotFoundError`](./src/models/errors/get-a-specific-title-not-found-error.ts): Not Found. Status code `404`. Applicable to 1 of 106 methods.*
+* [`GetPublisherDetailsNotFoundError`](./src/models/errors/get-publisher-details-not-found-error.ts): Not Found. Status code `404`. Applicable to 1 of 106 methods.*
+* [`GetSeriesDetailsNotFoundError`](./src/models/errors/get-series-details-not-found-error.ts): Not Found. Status code `404`. Applicable to 1 of 106 methods.*
+* [`GetIssueDetailsNotFoundError`](./src/models/errors/get-issue-details-not-found-error.ts): Not Found. Status code `404`. Applicable to 1 of 106 methods.*
+* [`GetVariantDetailsNotFoundError`](./src/models/errors/get-variant-details-not-found-error.ts): Not Found. Status code `404`. Applicable to 1 of 106 methods.*
+* [`LookupByUPCNotFoundError`](./src/models/errors/lookup-by-upc-not-found-error.ts): Not Found. Status code `404`. Applicable to 1 of 106 methods.*
+* [`LookupByISBNNotFoundError`](./src/models/errors/lookup-by-isbn-not-found-error.ts): Not Found. Status code `404`. Applicable to 1 of 106 methods.*
+* [`LookupByDistributorCodeNotFoundError`](./src/models/errors/lookup-by-distributor-code-not-found-error.ts): Not Found. Status code `404`. Applicable to 1 of 106 methods.*
+* [`GetAComicShopNotFoundError`](./src/models/errors/get-a-comic-shop-not-found-error.ts): Not Found. Status code `404`. Applicable to 1 of 106 methods.*
+* [`GetIssueMarketDataNotFoundError`](./src/models/errors/get-issue-market-data-not-found-error.ts): Not Found. Status code `404`. Applicable to 1 of 106 methods.*
+* [`GetVariantMarketDataNotFoundError`](./src/models/errors/get-variant-market-data-not-found-error.ts): Not Found. Status code `404`. Applicable to 1 of 106 methods.*
+* [`AddIssueToCollectionConflictError`](./src/models/errors/add-issue-to-collection-conflict-error.ts): A request with the same `Idempotency-Key` is still adding the copy (`add_in_progress`; repeat it after a moment), or the copy that key added has since been removed (`copy_removed`). Status code `409`. Applicable to 1 of 106 methods.*
+* [`LendACopyOutConflictError`](./src/models/errors/lend-a-copy-out-conflict-error.ts): The copy is already on loan. Status code `409`. Applicable to 1 of 106 methods.*
+* [`AddItemToListConflictError`](./src/models/errors/add-item-to-list-conflict-error.ts): The entity (with the same cover) is already in the list. Status code `409`. Applicable to 1 of 106 methods.*
+* [`LookupByUPCConflictError`](./src/models/errors/lookup-by-upc-conflict-error.ts): Multiple Matches. Status code `409`. Applicable to 1 of 106 methods.*
+* [`LookupByDistributorCodeConflictError`](./src/models/errors/lookup-by-distributor-code-conflict-error.ts): Multiple Matches. Status code `409`. Applicable to 1 of 106 methods.*
+* [`ListFollowsUnprocessableEntityError`](./src/models/errors/list-follows-unprocessable-entity-error.ts): A type that is not followable, or a search past 100 characters. Status code `422`. Applicable to 1 of 106 methods.*
+* [`CheckIssueInCollectionUnprocessableEntityError`](./src/models/errors/check-issue-in-collection-unprocessable-entity-error.ts): A variant that does not exist. Status code `422`. Applicable to 1 of 106 methods.*
+* [`SetPullListIssueCoversUnprocessableEntityError`](./src/models/errors/set-pull-list-issue-covers-unprocessable-entity-error.ts): No cover chosen (`Choose at least one cover.`), or a body the rules refuse. Status code `422`. Applicable to 1 of 106 methods.*
+* [`MarkAsReadResponseBodyError1`](./src/models/errors/mark-as-read-response-body-error1.ts): Invalid Variant, a variant that does not exist, a `read_at` that is not a day up to today, or an issue not released yet. Status code `422`. Applicable to 1 of 106 methods.*
+* [`MarkAsReadResponseBodyError2`](./src/models/errors/mark-as-read-response-body-error2.ts): Invalid Variant, a variant that does not exist, a `read_at` that is not a day up to today, or an issue not released yet. Status code `422`. Applicable to 1 of 106 methods.*
+* [`MarkAsReadResponseBodyError3`](./src/models/errors/mark-as-read-response-body-error3.ts): Invalid Variant, a variant that does not exist, a `read_at` that is not a day up to today, or an issue not released yet. Status code `422`. Applicable to 1 of 106 methods.*
+* [`MarkAsUnreadUnprocessableEntityError`](./src/models/errors/mark-as-unread-unprocessable-entity-error.ts): A variant that does not exist. Status code `422`. Applicable to 1 of 106 methods.*
+* [`EditReadingDateResponseBodyError1`](./src/models/errors/edit-reading-date-response-body-error1.ts): Invalid Variant, a date after today, `undated` sent with `read_at`, or an issue not released yet. Status code `422`. Applicable to 1 of 106 methods.*
+* [`EditReadingDateResponseBodyError2`](./src/models/errors/edit-reading-date-response-body-error2.ts): Invalid Variant, a date after today, `undated` sent with `read_at`, or an issue not released yet. Status code `422`. Applicable to 1 of 106 methods.*
+* [`EditReadingDateResponseBodyError3`](./src/models/errors/edit-reading-date-response-body-error3.ts): Invalid Variant, a date after today, `undated` sent with `read_at`, or an issue not released yet. Status code `422`. Applicable to 1 of 106 methods.*
+* [`AddToWishlistResponseBodyError1`](./src/models/errors/add-to-wishlist-response-body-error1.ts): Wishlist Full, or a variant that is not one of the issue's. Status code `422`. Applicable to 1 of 106 methods.*
+* [`AddToWishlistResponseBodyError2`](./src/models/errors/add-to-wishlist-response-body-error2.ts): Wishlist Full, or a variant that is not one of the issue's. Status code `422`. Applicable to 1 of 106 methods.*
+* [`RemoveFromWishlistUnprocessableEntityError`](./src/models/errors/remove-from-wishlist-unprocessable-entity-error.ts): A variant that is not one of the issue's. Status code `422`. Applicable to 1 of 106 methods.*
+* [`AddToPullListUnprocessableEntityError`](./src/models/errors/add-to-pull-list-unprocessable-entity-error.ts): No series has this ID. Status code `422`. Applicable to 1 of 106 methods.*
+* [`UpdatePullListItemUnprocessableEntityError`](./src/models/errors/update-pull-list-item-unprocessable-entity-error.ts): No field sent (`No fields to update.`), or a body the rules refuse. Status code `422`. Applicable to 1 of 106 methods.*
+* [`AddIssueToCollectionResponseBodyError1`](./src/models/errors/add-issue-to-collection-response-body-error1.ts): A field the rules refuse, a variant of another issue, or an issue not released yet. Status code `422`. Applicable to 1 of 106 methods.*
+* [`AddIssueToCollectionResponseBodyError2`](./src/models/errors/add-issue-to-collection-response-body-error2.ts): A field the rules refuse, a variant of another issue, or an issue not released yet. Status code `422`. Applicable to 1 of 106 methods.*
+* [`AddIssueToCollectionResponseBodyError3`](./src/models/errors/add-issue-to-collection-response-body-error3.ts): A field the rules refuse, a variant of another issue, or an issue not released yet. Status code `422`. Applicable to 1 of 106 methods.*
+* [`RemoveIssueFromCollectionUnprocessableEntityError`](./src/models/errors/remove-issue-from-collection-unprocessable-entity-error.ts): A variant that does not exist, or a collection item ID that is not an integer. Status code `422`. Applicable to 1 of 106 methods.*
+* [`UpdateCollectionItemResponseBodyUnprocessableEntityError1`](./src/models/errors/update-collection-item-response-body-unprocessable-entity-error1.ts): A field the rules refuse, a variant of another issue, or `is_read` on an issue not released yet (the copy is still updated). Status code `422`. Applicable to 1 of 106 methods.*
+* [`UpdateCollectionItemResponseBodyUnprocessableEntityError2`](./src/models/errors/update-collection-item-response-body-unprocessable-entity-error2.ts): A field the rules refuse, a variant of another issue, or `is_read` on an issue not released yet (the copy is still updated). Status code `422`. Applicable to 1 of 106 methods.*
+* [`UpdateCollectionItemResponseBodyUnprocessableEntityError3`](./src/models/errors/update-collection-item-response-body-unprocessable-entity-error3.ts): A field the rules refuse, a variant of another issue, or `is_read` on an issue not released yet (the copy is still updated). Status code `422`. Applicable to 1 of 106 methods.*
+* [`LendACopyOutUnprocessableEntityError`](./src/models/errors/lend-a-copy-out-unprocessable-entity-error.ts): A field the rules refuse. Status code `422`. Applicable to 1 of 106 methods.*
+* [`MarkTheCopysOpenLoanReturnedUnprocessableEntityError`](./src/models/errors/mark-the-copys-open-loan-returned-unprocessable-entity-error.ts): A `returned_at` that is not a date. Status code `422`. Applicable to 1 of 106 methods.*
+* [`FollowContentUnprocessableEntityError`](./src/models/errors/follow-content-unprocessable-entity-error.ts): The body fails its rules, or the member is following themselves. Status code `422`. Applicable to 1 of 106 methods.*
+* [`CreateListUnprocessableEntityError`](./src/models/errors/create-list-unprocessable-entity-error.ts): The body failed validation. Status code `422`. Applicable to 1 of 106 methods.*
+* [`UpdateListUnprocessableEntityError`](./src/models/errors/update-list-unprocessable-entity-error.ts): The body failed validation. Status code `422`. Applicable to 1 of 106 methods.*
+* [`LikeListOrReactToItUnprocessableEntityError`](./src/models/errors/like-list-or-react-to-it-unprocessable-entity-error.ts): Unknown reaction. Status code `422`. Applicable to 1 of 106 methods.*
+* [`OpenAListToAnyTypeUnprocessableEntityError`](./src/models/errors/open-a-list-to-any-type-unprocessable-entity-error.ts): Not convertible. Status code `422`. Applicable to 1 of 106 methods.*
+* [`StopAListUpdatingItselfUnprocessableEntityError`](./src/models/errors/stop-a-list-updating-itself-unprocessable-entity-error.ts): Not rule-built. Status code `422`. Applicable to 1 of 106 methods.*
+* [`MergeAListIntoThisOneUnprocessableEntityError`](./src/models/errors/merge-a-list-into-this-one-unprocessable-entity-error.ts): The body failed validation, or the merge is refused (an empty source, the item cap). Status code `422`. Applicable to 1 of 106 methods.*
+* [`AddItemToListUnprocessableEntityError`](./src/models/errors/add-item-to-list-unprocessable-entity-error.ts): The body failed validation. Status code `422`. Applicable to 1 of 106 methods.*
+* [`ReorderItemsUnprocessableEntityError`](./src/models/errors/reorder-items-unprocessable-entity-error.ts): The body failed validation. Status code `422`. Applicable to 1 of 106 methods.*
+* [`GetIssuesForAStoryArcUnprocessableEntityError`](./src/models/errors/get-issues-for-a-story-arc-unprocessable-entity-error.ts): Invalid pagination query. Status code `422`. Applicable to 1 of 106 methods.*
+* [`LookupByUPCUnprocessableEntityError`](./src/models/errors/lookup-by-upc-unprocessable-entity-error.ts): Invalid UPC. Status code `422`. Applicable to 1 of 106 methods.*
+* [`LookupByISBNUnprocessableEntityError`](./src/models/errors/lookup-by-isbn-unprocessable-entity-error.ts): Invalid ISBN. Status code `422`. Applicable to 1 of 106 methods.*
+* [`LookupByDistributorCodeUnprocessableEntityError`](./src/models/errors/lookup-by-distributor-code-unprocessable-entity-error.ts): Not a Lunar or Universal Code. Status code `422`. Applicable to 1 of 106 methods.*
+* [`FOCDeadlinesUnprocessableEntityError`](./src/models/errors/foc-deadlines-unprocessable-entity-error.ts): A query parameter out of range. Status code `422`. Applicable to 1 of 106 methods.*
+* [`FollowUpdatesUnprocessableEntityError`](./src/models/errors/follow-updates-unprocessable-entity-error.ts): A query parameter out of range. Status code `422`. Applicable to 1 of 106 methods.*
+* [`Upcoming1IssuesUnprocessableEntityError`](./src/models/errors/upcoming1-issues-unprocessable-entity-error.ts): A query parameter out of range. Status code `422`. Applicable to 1 of 106 methods.*
+* [`LookUpAnIssueByCoverPhotoUnprocessableEntityError`](./src/models/errors/look-up-an-issue-by-cover-photo-unprocessable-entity-error.ts): No photo, not an image, not one of the listed types, over 5MB, or sent as a part with no file name, which is read as text. Status code `422`. Applicable to 1 of 106 methods.*
+* [`ServiceUnavailableError`](./src/models/errors/service-unavailable-error.ts): Cover matching is unavailable right now. Status code `503`. Applicable to 1 of 106 methods.*
 * [`ResponseValidationError`](./src/models/errors/response-validation-error.ts): Type mismatch between the data returned from the server and the structure expected by the SDK. See `error.rawValue` for the raw value and `error.pretty()` for a nicely formatted multi-line string.
 
 </details>

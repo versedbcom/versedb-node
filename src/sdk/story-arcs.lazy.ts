@@ -51,6 +51,26 @@ const storyArcsGetStoryArcsForASpecificIssue =
       ),
     )) as typeof import("../funcs/story-arcs-get-story-arcs-for-a-specific-issue.js").storyArcsGetStoryArcsForASpecificIssue;
 
+let storyArcsGetIssuesForAStoryArc$module:
+  | Promise<typeof import("../funcs/story-arcs-get-issues-for-a-story-arc.js")>
+  | undefined;
+const storyArcsGetIssuesForAStoryArc =
+  ((
+    ...args: Parameters<
+      typeof import("../funcs/story-arcs-get-issues-for-a-story-arc.js").storyArcsGetIssuesForAStoryArc
+    >
+  ) =>
+    new APIPromise(
+      (storyArcsGetIssuesForAStoryArc$module ??= import(
+        "../funcs/story-arcs-get-issues-for-a-story-arc.js"
+      ).catch((error: unknown) => {
+        storyArcsGetIssuesForAStoryArc$module = undefined;
+        throw error;
+      })).then((module) =>
+        module.storyArcsGetIssuesForAStoryArc(...args).$inspect()
+      ),
+    )) as typeof import("../funcs/story-arcs-get-issues-for-a-story-arc.js").storyArcsGetIssuesForAStoryArc;
+
 let storyArcsGetStoryArcDetail$module:
   | Promise<typeof import("../funcs/story-arcs-get-story-arc-detail.js")>
   | undefined;
@@ -144,6 +164,23 @@ export class StoryArcs extends ClientSDK {
     options?: RequestOptions,
   ): Promise<operations.GetStoryArcsForASpecificIssueResponse> {
     return unwrapAsync(storyArcsGetStoryArcsForASpecificIssue(
+      this,
+      request,
+      options,
+    ));
+  }
+
+  /**
+   * Get issues in story arc reading order
+   *
+   * @remarks
+   * Returns live issues in reading order. Ties in issue_order are sorted by release date, then issue ID. Missing positions and dates sort last. meta.ordered_count is the number of live issues with a stored position across all pages. It is zero for an unnumbered arc. meta.has_reading_order is true when the positions run from 1 through the total without gaps or duplicates. Requires read:public.
+   */
+  async getIssuesForAStoryArc(
+    request: operations.GetIssuesForAStoryArcRequest,
+    options?: RequestOptions,
+  ): Promise<operations.GetIssuesForAStoryArcResponse> {
+    return unwrapAsync(storyArcsGetIssuesForAStoryArc(
       this,
       request,
       options,

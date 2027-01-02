@@ -40,6 +40,7 @@ export * from "./get-issue-details.js";
 export * from "./get-issue-market-data.js";
 export * from "./get-issue-variants.js";
 export * from "./get-issues-for-a-specific-team.js";
+export * from "./get-issues-for-a-story-arc.js";
 export * from "./get-key-issue-reasons.js";
 export * from "./get-list.js";
 export * from "./get-publisher-details.js";

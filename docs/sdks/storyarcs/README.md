@@ -9,6 +9,7 @@ Endpoints for browsing story arcs and crossover events.
 
 * [listAllStoryArcsWithOptionalSearch](#listallstoryarcswithoptionalsearch) - List all story arcs with optional search
 * [getStoryArcsForASpecificIssue](#getstoryarcsforaspecificissue) - Get story arcs for a specific issue
+* [getIssuesForAStoryArc](#getissuesforastoryarc) - Get issues in story arc reading order
 * [getStoryArcDetail](#getstoryarcdetail) - Get story arc detail.
 * [getStoryArcsForASpecificCharacter](#getstoryarcsforaspecificcharacter) - Get story arcs for a specific character
 * [getStoryArcsForASpecificUniverse](#getstoryarcsforaspecificuniverse) - Get story arcs for a specific universe
@@ -186,6 +187,88 @@ run();
 | errors.GetStoryArcsForASpecificIssueForbiddenError | 403                                                | application/json                                   |
 | errors.TooManyRequestsError                        | 429                                                | application/json                                   |
 | errors.VerseDbDefaultError                         | 4XX, 5XX                                           | \*/\*                                              |
+
+## getIssuesForAStoryArc
+
+Returns live issues in reading order. Ties in issue_order are sorted by release date, then issue ID. Missing positions and dates sort last. meta.ordered_count is the number of live issues with a stored position across all pages. It is zero for an unnumbered arc. meta.has_reading_order is true when the positions run from 1 through the total without gaps or duplicates. Requires read:public.
+
+### Example Usage
+
+<!-- UsageSnippet language="typescript" operationID="getIssuesForAStoryArc" method="get" path="/api/v1/story-arcs/{storyArc_id}/issues" -->
+```typescript
+import { VerseDB } from "@versedbcom/sdk";
+
+const verseDB = new VerseDB({
+  token: "<YOUR_BEARER_TOKEN_HERE>",
+});
+
+async function run() {
+  const result = await verseDB.storyArcs.getIssuesForAStoryArc({
+    storyArcId: 16,
+    limit: 20,
+    page: 1,
+  });
+
+  console.log(result);
+}
+
+run();
+```
+
+### Standalone function
+
+The standalone function version of this method:
+
+```typescript
+import { VerseDBCore } from "@versedbcom/sdk/core.js";
+import { storyArcsGetIssuesForAStoryArc } from "@versedbcom/sdk/funcs/story-arcs-get-issues-for-a-story-arc.js";
+
+// Use `VerseDBCore` for best tree-shaking performance.
+// You can create one instance of it to use across an application.
+const verseDB = new VerseDBCore({
+  token: "<YOUR_BEARER_TOKEN_HERE>",
+});
+
+async function run() {
+  const res = await storyArcsGetIssuesForAStoryArc(verseDB, {
+    storyArcId: 16,
+    limit: 20,
+    page: 1,
+  });
+  if (res.ok) {
+    const { value: result } = res;
+    console.log(result);
+  } else {
+    console.log("storyArcsGetIssuesForAStoryArc failed:", res.error);
+  }
+}
+
+run();
+```
+
+### Parameters
+
+| Parameter                                                                                                                                                                      | Type                                                                                                                                                                           | Required                                                                                                                                                                       | Description                                                                                                                                                                    |
+| ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| `request`                                                                                                                                                                      | [operations.GetIssuesForAStoryArcRequest](../../models/operations/get-issues-for-a-story-arc-request.md)                                                                       | :heavy_check_mark:                                                                                                                                                             | The request object to use for the request.                                                                                                                                     |
+| `options`                                                                                                                                                                      | RequestOptions                                                                                                                                                                 | :heavy_minus_sign:                                                                                                                                                             | Used to set various options for making HTTP requests.                                                                                                                          |
+| `options.fetchOptions`                                                                                                                                                         | [RequestInit](https://developer.mozilla.org/en-US/docs/Web/API/Request/Request#options)                                                                                        | :heavy_minus_sign:                                                                                                                                                             | Options that are passed to the underlying HTTP request. This can be used to inject extra headers for examples. All `Request` options, except `method` and `body`, are allowed. |
+| `options.retries`                                                                                                                                                              | [RetryConfig](../../lib/utils/retryconfig.md)                                                                                                                                  | :heavy_minus_sign:                                                                                                                                                             | Enables retrying HTTP requests under certain failure conditions.                                                                                                               |
+
+### Response
+
+**Promise\<[operations.GetIssuesForAStoryArcResponse](../../models/operations/get-issues-for-a-story-arc-response.md)\>**
+
+### Errors
+
+| Error Type                                           | Status Code                                          | Content Type                                         |
+| ---------------------------------------------------- | ---------------------------------------------------- | ---------------------------------------------------- |
+| errors.UnauthorizedErrorError                        | 401                                                  | application/json                                     |
+| errors.GetIssuesForAStoryArcForbiddenError           | 403                                                  | application/json                                     |
+| errors.GetIssuesForAStoryArcNotFoundError            | 404                                                  | application/json                                     |
+| errors.GetIssuesForAStoryArcUnprocessableEntityError | 422                                                  | application/json                                     |
+| errors.TooManyRequestsError                          | 429                                                  | application/json                                     |
+| errors.VerseDbDefaultError                           | 4XX, 5XX                                             | \*/\*                                                |
 
 ## getStoryArcDetail
 

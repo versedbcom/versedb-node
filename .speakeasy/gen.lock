@@ -1,19 +1,19 @@
 lockVersion: 2.0.0
 id: d54ae284-e171-41f5-99d0-d4027d6f02b4
 management:
-  docChecksum: 7e7739f30a1532c55b2c7f14f958cb7c
+  docChecksum: edb64ce8a658adc26f9006fd498153c4
   docVersion: 1.0.0
   speakeasyVersion: 1.814.8
   generationVersion: 2.973.9
-  releaseVersion: 3.0.46
-  configChecksum: 6ff99f6b1191ffe8b3159859e1fda278
+  releaseVersion: 3.0.47
+  configChecksum: ed8e0d24f32e6fccca5654002c7ef8bf
   repoURL: https://github.com/versedbcom/versedb-node.git
   installationURL: https://github.com/versedbcom/versedb-node
   published: true
 persistentEdits:
-  generation_id: a44526f3-a59f-4b20-9a97-a15050f9b43f
-  pristine_commit_hash: dd9e73865e0e67ed7094cf136eeef151d48cb932
-  pristine_tree_hash: fd3451266f675be69f8437cd4584edfcc92354b5
+  generation_id: cb6c57f1-d4ec-48c2-ac06-c62477de31d6
+  pristine_commit_hash: e3063d10b600d6f1301249a1e51c5277b0a6cf4b
+  pristine_tree_hash: 961eb1d69fe65a479fae84869061fc7167d9adae
 features:
   typescript:
     additionalDependencies: 0.1.0
@@ -389,6 +389,18 @@ trackedFiles:
     id: db6d0b7f9444
     last_write_checksum: sha1:0620397e386ccb868123392b9ac29fd1c6a75d0f
     pristine_git_object: eb082924d8fbff9c9ce131635f7464cc6970f8ca
+  docs/models/errors/get-issues-for-a-story-arc-forbidden-error.md:
+    id: 80db716436d3
+    last_write_checksum: sha1:2828d089a8ccb3c875686b59ac297f651480621b
+    pristine_git_object: ed018cc9b159a1706223b92e8636de93350269f2
+  docs/models/errors/get-issues-for-a-story-arc-not-found-error.md:
+    id: 17333d15ca94
+    last_write_checksum: sha1:c7d8941a7b9c1c62740b671c0784830712bf84c9
+    pristine_git_object: d79ee1972239da6950c9ec82789b3141e97dce8c
+  docs/models/errors/get-issues-for-a-story-arc-unprocessable-entity-error.md:
+    id: 653ee7a71764
+    last_write_checksum: sha1:0c629143591dad5e9e3cc86304717f58d25cf996
+    pristine_git_object: 93d1994b0621a91017b0bdb2a2d5e3ce5edbb39c
   docs/models/errors/get-key-issue-reasons-forbidden-error.md:
     id: d0de9a2f4407
     last_write_checksum: sha1:4283a86afa194abade0728f6ccc6973b49884abe
@@ -2497,6 +2509,38 @@ trackedFiles:
     id: 510f0cc75e3a
     last_write_checksum: sha1:dba5f9d5f437a30f4f80ff7b9e103e801a79b3a1
     pristine_git_object: 026ef87be2d82cc7b5057552939628d91b85ed14
+  docs/models/operations/get-issues-for-a-story-arc-data.md:
+    id: 30d797ebca39
+    last_write_checksum: sha1:02c4ed7a74a5aa340bd38ee49535c42eb1ea6605
+    pristine_git_object: b43a423bfff4233f266e464163bf9071e7b32165
+  docs/models/operations/get-issues-for-a-story-arc-link.md:
+    id: f377d8472a88
+    last_write_checksum: sha1:288422f28f3128fb895860144ed5fa28050ddae8
+    pristine_git_object: 6d91615b5122edab2e3ef87f5db3257031a579fe
+  docs/models/operations/get-issues-for-a-story-arc-links.md:
+    id: e0498918b468
+    last_write_checksum: sha1:a341ada047db14d5ee6514665f78a6682a63bfa0
+    pristine_git_object: 9c120e4d356f0e731e9eaf4e069ea2556e55ee4a
+  docs/models/operations/get-issues-for-a-story-arc-meta.md:
+    id: 3a548f2bc052
+    last_write_checksum: sha1:096c51fcfed6087c1947bd01bbf53a8afbd3ef8a
+    pristine_git_object: 4492099d97b85a73651144d74f455a50a8413d4c
+  docs/models/operations/get-issues-for-a-story-arc-request.md:
+    id: ffc81dd4609d
+    last_write_checksum: sha1:7cebd987492becca8823fd686fd932b12c7fd913
+    pristine_git_object: af9bff9a78df87e481c3db171c88c6e659a866f7
+  docs/models/operations/get-issues-for-a-story-arc-response-body.md:
+    id: ce9f773a9967
+    last_write_checksum: sha1:0d0355dd7fb6ff0c0847ab7a844a5769a284f88a
+    pristine_git_object: 41cf20e55c789908881bb10d3b1fe46b404f789c
+  docs/models/operations/get-issues-for-a-story-arc-response.md:
+    id: bb306f6b9441
+    last_write_checksum: sha1:1c353c18e4e1d4cc4be83890535e3c78771d8902
+    pristine_git_object: 65355bbd37ebd6427d239a9fd93d52c2152e7a6e
+  docs/models/operations/get-issues-for-a-story-arc-series.md:
+    id: 8460863c0673
+    last_write_checksum: sha1:5eae742230bd07cd93bd6ce3363f3e9e7cd693d3
+    pristine_git_object: 0b0f213920df700b6ac70894068c8a2893975bfe
   docs/models/operations/get-key-issue-reasons-data.md:
     id: 4770bd8dc725
     last_write_checksum: sha1:1b94e7dfd1fbccc63b0ecf886c1c6b3648eb6a8e
@@ -5487,8 +5531,8 @@ trackedFiles:
     pristine_git_object: 1292e902181d46ebb564820d1a7870d7079d7501
   docs/sdks/storyarcs/README.md:
     id: 2d7885802da9
-    last_write_checksum: sha1:e6db4568ea149017d8ca1669a7cc41cc5a7b6af1
-    pristine_git_object: bbe978dfe7b590cf78f5104b6c08ef4d27d7c437
+    last_write_checksum: sha1:46dbab986681c882f2d6f79186cd04b8d138afe5
+    pristine_git_object: ada067e88d56e097d8a195aa9b3cd82a746ddb52
   docs/sdks/teams/README.md:
     id: aad657749b4d
     last_write_checksum: sha1:4b1fee737a11954e15df84b6e29b5cbbc6bdbb8a
@@ -5523,12 +5567,12 @@ trackedFiles:
     pristine_git_object: ecffeb89ec7a40b74d527168b2ecf23d81f8cc94
   jsr.json:
     id: 7f6ab7767282
-    last_write_checksum: sha1:68f1df17ed0c01cefae1f1f08142a6d09de614c1
-    pristine_git_object: d0c6a8453af647c310edabf55ddde20089fdf19d
+    last_write_checksum: sha1:2c91ab8d9d9520269bfdf1089691c271ef2b586c
+    pristine_git_object: 04cbeaffca575d9ac4c2c2d11990a9127c06b6bf
   package.json:
     id: 7030d0b2f71b
-    last_write_checksum: sha1:972c50ee6740130d5ba9aabbf09dd2f4a247f287
-    pristine_git_object: efb3ccabbb3efa72abb3b0e09be409908f7530cf
+    last_write_checksum: sha1:db4e098d1341f35037b6eae16dc0062a4eedd994
+    pristine_git_object: bde8d7b2dacabdf3707754f097f69abeb88667e0
   src/core.ts:
     id: f431fdbcd144
     last_write_checksum: sha1:ad0063bee03825028052e52cef3fa240c6101bdf
@@ -5789,6 +5833,10 @@ trackedFiles:
     id: 8c43a98373ff
     last_write_checksum: sha1:6c98a37eefdf6644a7620878e7c2416c07462c9d
     pristine_git_object: 194b2b5c0494ef23e79cb63e297b7923760c2ba7
+  src/funcs/story-arcs-get-issues-for-a-story-arc.ts:
+    id: 83adc30c3c7e
+    last_write_checksum: sha1:5cd425ada58d902c90186e2ff530ea6d67873423
+    pristine_git_object: d17e1b0671a571724a72345aba2fefd14907f58d
   src/funcs/story-arcs-get-story-arc-detail.ts:
     id: c20be75ef546
     last_write_checksum: sha1:25453a9d3a2b581a7432c39af7eb5590a2680135
@@ -5975,8 +6023,8 @@ trackedFiles:
     pristine_git_object: 44be0eae8246521b230e8e711a88eff738fc015d
   src/lib/config.ts:
     id: 320761608fb3
-    last_write_checksum: sha1:460d48756dccb8b7bb830f220972e9c053b3b0c8
-    pristine_git_object: 36d11ad1e70792c7d318f1cba9eaec17628b07b7
+    last_write_checksum: sha1:ffe5d37710e32a26ce2bcfd6a8079bc2dd42f414
+    pristine_git_object: 460cc95a1a6f193a34a00be3b47e8ed4f8d56eb3
   src/lib/encodings.ts:
     id: 3bd8ead98afd
     last_write_checksum: sha1:d49408b88c0328b6ff59dc02466fc956dfd3c706
@@ -6173,6 +6221,10 @@ trackedFiles:
     id: 6b520504a843
     last_write_checksum: sha1:15ff15d4ae4ee6e7b47677c26dde24ab236a9fc4
     pristine_git_object: 517c3a71c77cf76b1e703d4a859436740972595a
+  src/models/errors/get-issues-for-a-story-arc.ts:
+    id: 9bf8de691bee
+    last_write_checksum: sha1:8e8e1df5f7e9366c6be9efe664a4ad3e0cb39cfa
+    pristine_git_object: aa524d45937fdaf9dfd999db9a6875d9fa6187be
   src/models/errors/get-key-issue-reasons.ts:
     id: 5963d414cf51
     last_write_checksum: sha1:3b6f47ef8221559be014957dd5b528f7db2ac4a3
@@ -6247,8 +6299,8 @@ trackedFiles:
     pristine_git_object: b34f612124c797c2a1106b9735708f679a90b74f
   src/models/errors/index.ts:
     id: c4e22507cb83
-    last_write_checksum: sha1:437060cbeda0e367c9618350bbca71083014e208
-    pristine_git_object: 4dcd4fc286df5185853a12ff8c7c4426257129dc
+    last_write_checksum: sha1:9111a3a9a87cafbb9f04a342f03753fbe6fb99d7
+    pristine_git_object: 16f3061c8f25027695002625f02d6e8605d3f1ea
   src/models/errors/lend-a-copy-out.ts:
     id: 1855d6b53c6a
     last_write_checksum: sha1:e580d606fd91d013290b1d7190942c56144fa1f6
@@ -6629,6 +6681,10 @@ trackedFiles:
     id: febb0bf494cf
     last_write_checksum: sha1:c7c6113e180e276590552a1bd65bfa0f417fa753
     pristine_git_object: 0ef03fac6e467f447ac9863cca58ace5d1de6959
+  src/models/operations/get-issues-for-a-story-arc.ts:
+    id: 9f9a9700d0cf
+    last_write_checksum: sha1:5edda34d043741ecf1dc4780cbd7260d5726aaf5
+    pristine_git_object: 6d4694ce7e65b0025a891fcf44b5b8c5fea7e5b2
   src/models/operations/get-key-issue-reasons.ts:
     id: 5a805d439a70
     last_write_checksum: sha1:ee66d50df46aaae422d0f8127d559c751e1a559f
@@ -6699,8 +6755,8 @@ trackedFiles:
     pristine_git_object: 04b9cc09625bc29ff9814738b97c4d8bfa8edc02
   src/models/operations/index.ts:
     id: 0d9ffaf774d2
-    last_write_checksum: sha1:8e6d57c961acb94a2bebaaf09e23c96f73d21355
-    pristine_git_object: d44f202a95f58122e52c33f9d17eca541230b509
+    last_write_checksum: sha1:df0cc86285a69ad8c1ea45a179af159d73e39db0
+    pristine_git_object: da9ce78857aff77630379d0b486f430a9af43ae2
   src/models/operations/lend-a-copy-out.ts:
     id: 4d42e7c63948
     last_write_checksum: sha1:14db45080dd28af0ec3f26b60edd03386ebef816
@@ -7059,12 +7115,12 @@ trackedFiles:
     pristine_git_object: 24cc83f929f7d7ffd76010f463e79f8ad0dfe79a
   src/sdk/story-arcs.lazy.ts:
     id: 7df1a039c970
-    last_write_checksum: sha1:0959dc0d39179fe0c3b32874d6f5006d634bbd8a
-    pristine_git_object: e06702e369c32bb2511f93e16f337aa2c7fb2ff9
+    last_write_checksum: sha1:3aab66cf3194c8be3d118fce32c537de4a7f3833
+    pristine_git_object: ed4cdc543c382165080d5f50f9e6a0c21f648f28
   src/sdk/story-arcs.ts:
     id: d364371eb644
-    last_write_checksum: sha1:c956952e42e65d383f403178dbff3cdec262c07d
-    pristine_git_object: 13148d31d1b89dec81db07d864c4c8382d2f4015
+    last_write_checksum: sha1:0a80d6bc1c99ff40c51fe2bdf0070c3b7f6898c9
+    pristine_git_object: c8c274f403bebbf67c3e4eed58d0f9982e24ca67
   src/sdk/teams.lazy.ts:
     id: ba27b95b2942
     last_write_checksum: sha1:b57041fac26dce5fa22ccd0c7b38a3e07e3e31c0
@@ -9359,5 +9415,28 @@ examples:
           application/json: {"message": "Insufficient token scope."}
         "429":
           application/json: {"message": "Too Many Attempts."}
+  getIssuesForAStoryArc:
+    speakeasy-default-get-issues-for-A-story-arc:
+      parameters:
+        path:
+          storyArc_id: 16
+        query:
+          limit: 20
+          page: 1
+      responses:
+        "200":
+          application/json: {"data": [], "links": {"first": "<value>", "last": "<value>", "prev": "<value>", "next": "<value>"}, "meta": {"current_page": 1, "from": 1, "last_page": 25, "links": [{"url": "https://monumental-tributary.name", "label": "<value>", "active": true}], "path": "/opt", "per_page": 20, "to": 20, "total": 500, "has_reading_order": false, "ordered_count": 258691}}
+        "401":
+          application/json: {"message": "Unauthenticated."}
+        "403":
+          application/json: {"message": "Insufficient token scope."}
+        "404":
+          application/json: {"message": "<value>"}
+        "422":
+          application/json: {"message": "<value>", "errors": {"key": ["<value 1>", "<value 2>", "<value 3>"], "key1": ["<value 1>", "<value 2>"], "key2": ["<value 1>"]}}
+        "429":
+          application/json: {"message": "Too Many Attempts."}
 examplesVersion: 1.0.2
-releaseNotes: "## Typescript SDK Changes:\n* `versedb.user.listPullList()`:  `response.data[].series.isWebtoon` **Added**\n* `versedb.characters.getCharacterSeries()`:  `response.data[].isWebtoon` **Added**\n* `versedb.creators.getCreatorsSeries()`:  `response.data[].isWebtoon` **Added**\n* `versedb.teams.getSeriesForASpecificTeam()`:  `response.data[].isWebtoon` **Added**\n* `versedb.series.listSeries()`: \n  *  `request.isWebtoon` **Added**\n  *  `response.data[].isWebtoon` **Added**\n* `versedb.series.getSeriesDetails()`:  `response.data.isWebtoon` **Added**\n* `versedb.issues.getIssueDetails()`:  `response.data.series.isWebtoon` **Added**\n* `versedb.barcodeLookup.lookupByUpc()`:  `response.data.series.isWebtoon` **Added**\n* `versedb.barcodeLookup.lookupByIsbn()`:  `response.data.series.isWebtoon` **Added**\n* `versedb.barcodeLookup.lookupByDistributorCode()`:  `response.data.series.isWebtoon` **Added**\n"
+releaseNotes: |
+  ## Typescript SDK Changes:
+  * `versedb.storyArcs.getIssuesForAStoryArc()`: **Added**
